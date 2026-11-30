@@ -1,0 +1,299 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1839263401845075974",
+    "conversation_id": "2120959695993119205",
+    "created_at": "2026-11-21T08:27:32.000Z",
+    "display_text_range": [
+      27,
+      32
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T09:27:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124057108471779748"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2120509008029310976",
+          "start": 0,
+          "username": "bghtmqwq"
+        },
+        {
+          "end": 26,
+          "id": "2035882965671215104",
+          "start": 10,
+          "username": "amber_medusozoa"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124057108471779748",
+    "in_reply_to_user_id": "2120509008029310976",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121468111056511108",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@bghtmqwq @amber_medusozoa 账号咋没了"
+  },
+  "errors": [
+    {
+      "detail": "User has been suspended: [amber_medusozoa].",
+      "parameter": "entities.mentions.username",
+      "resource_id": "amber_medusozoa",
+      "resource_type": "user",
+      "title": "Forbidden",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "amber_medusozoa"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "height": 713,
+        "media_key": "3_2121468100608405504",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXD3_1sWMAA2EfP.jpg",
+        "width": 1056
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1839263401845075974",
+        "conversation_id": "2120959695993119205",
+        "created_at": "2026-11-21T08:27:32.000Z",
+        "display_text_range": [
+          27,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T09:27:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124057108471779748"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2120509008029310976",
+              "start": 0,
+              "username": "bghtmqwq"
+            },
+            {
+              "end": 26,
+              "id": "2035882965671215104",
+              "start": 10,
+              "username": "amber_medusozoa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124057108471779748",
+        "in_reply_to_user_id": "2120509008029310976",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121468111056511108",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@bghtmqwq @amber_medusozoa 账号咋没了"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121468100608405504"
+          ]
+        },
+        "author_id": "2120509008029310976",
+        "conversation_id": "2120959695993119205",
+        "created_at": "2026-11-14T04:59:47.000Z",
+        "display_text_range": [
+          16,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T05:59:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121468111056511108"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2035882965671215104",
+              "start": 0,
+              "username": "amber_medusozoa"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/eiVk0gx6NM",
+              "end": 40,
+              "expanded_url": "https://x.com/bghtmqwq/status/2121468111056511108/photo/1",
+              "media_key": "3_2121468100608405504",
+              "start": 17,
+              "url": "https://t.co/eiVk0gx6NM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121468111056511108",
+        "in_reply_to_user_id": "2035882965671215104",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2121468100608405504"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 101,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120959695993119205",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@amber_medusozoa https://t.co/eiVk0gx6NM"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-09-26T11:19:31.000Z",
+        "description": "Anime | Minecraft | GirlsBand | Game | NaturalScience | InfoTech | Journey | Aerospace | Plants vs. Zombies | Magical Girl Witch Trials | AmongUs",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "discord.gg/hVAh6DqcSt",
+                "end": 23,
+                "expanded_url": "https://discord.gg/hVAh6DqcSt",
+                "start": 0,
+                "url": "https://t.co/ZSXFRxfEp4"
+              }
+            ]
+          }
+        },
+        "id": "1839263401845075974",
+        "is_identity_verified": false,
+        "location": "Neoaurorium City",
+        "most_recent_tweet_id": "2124057108471779748",
+        "name": "𝓶𝓸𝓻𝓽𝓲𝓼ちゃんですわ",
+        "pinned_tweet_id": "2089409688328884515",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1839263401845075974/1738872464",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1971955303194546176/7EbSCYUF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2775,
+          "following_count": 4420,
+          "like_count": 98774,
+          "listed_count": 13,
+          "media_count": 858,
+          "tweet_count": 29121
+        },
+        "url": "https://t.co/ZSXFRxfEp4",
+        "username": "0Yowlry",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-11T13:30:52.000Z",
+        "description": "📖🖥 大一计算机 /  🍰**.** /  🧊🔥 冰棍必须是烫的！/  🍥 断续含糖  / 🏳‍⚧🏳️‍🌈  无性别or跨女同 / 🦋 INFP-A  /   Ⓐ☭ 无政府共产主义   /   🪨登越无人见闻顶，重置五岳三山名",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "space.bilibili.com/37475756938387…",
+                "end": 23,
+                "expanded_url": "https://space.bilibili.com/3747575693838729",
+                "start": 0,
+                "url": "https://t.co/ZQsVAGHFkG"
+              }
+            ]
+          }
+        },
+        "id": "2120509008029310976",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124056731609375099",
+        "name": "冰棍好烫喵qwq🍥🧊🍔🍟🍜🍣🍙🍧🍮🍩☕️💊🤤",
+        "pinned_tweet_id": "2122702352524390671",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2120509008029310976/1794749329",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120509702765461504/KwmllmSk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 952,
+          "following_count": 131,
+          "like_count": 1782,
+          "listed_count": 0,
+          "media_count": 74,
+          "tweet_count": 670
+        },
+        "url": "https://t.co/ZQsVAGHFkG",
+        "username": "bghtmqwq",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

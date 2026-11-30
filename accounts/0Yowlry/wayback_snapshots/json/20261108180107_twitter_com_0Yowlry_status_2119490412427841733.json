@@ -1,0 +1,204 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1839263401845075974",
+    "conversation_id": "2106954421687206400",
+    "created_at": "2026-11-08T18:01:07.000Z",
+    "display_text_range": [
+      12,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-08T19:01:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119490412427841733"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1706489705418588160",
+          "start": 0,
+          "username": "Mantou0618"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119490412427841733",
+    "in_reply_to_user_id": "1706489705418588160",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106954421687206400",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Mantou0618 😔"
+  },
+  "errors": [
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2106954421687206400].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "2106954421687206400",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "2106954421687206400"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1839263401845075974",
+        "conversation_id": "2106954421687206400",
+        "created_at": "2026-11-08T18:01:07.000Z",
+        "display_text_range": [
+          12,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T19:01:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119490412427841733"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1706489705418588160",
+              "start": 0,
+              "username": "Mantou0618"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119490412427841733",
+        "in_reply_to_user_id": "1706489705418588160",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106954421687206400",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Mantou0618 😔"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-09-26T11:19:31.000Z",
+        "description": "Anime | Minecraft | GirlsBand | Game | NaturalScience | InfoTech | Journey | Aerospace | Plants vs. Zombies | Magical Girl Witch Trials | AmongUs",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "discord.gg/hVAh6DqcSt",
+                "end": 23,
+                "expanded_url": "https://discord.gg/hVAh6DqcSt",
+                "start": 0,
+                "url": "https://t.co/ZSXFRxfEp4"
+              }
+            ]
+          }
+        },
+        "id": "1839263401845075974",
+        "is_identity_verified": false,
+        "location": "Neoaurorium City",
+        "most_recent_tweet_id": "2119490412427841733",
+        "name": "𝓶𝓸𝓻𝓽𝓲𝓼ちゃんですわ",
+        "pinned_tweet_id": "2089409688328884515",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1839263401845075974/1738872464",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1971955303194546176/7EbSCYUF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2756,
+          "following_count": 4331,
+          "like_count": 96442,
+          "listed_count": 13,
+          "media_count": 822,
+          "tweet_count": 28401
+        },
+        "url": "https://t.co/ZSXFRxfEp4",
+        "username": "0Yowlry",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-09-26T02:03:59.000Z",
+        "description": "😍",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/mantou0717",
+                "end": 23,
+                "expanded_url": "https://ngl.link/mantou0717",
+                "start": 0,
+                "url": "https://t.co/ZZFqBq9g7f"
+              }
+            ]
+          }
+        },
+        "id": "1706489705418588160",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2108125809420734515",
+        "name": "Mantou",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1706489705418588160/1784441368",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1867571702521376769/U7GUSsZE_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 1063,
+          "following_count": 778,
+          "like_count": 22156,
+          "listed_count": 1,
+          "media_count": 198,
+          "tweet_count": 5015
+        },
+        "url": "https://t.co/ZZFqBq9g7f",
+        "username": "Mantou0618",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

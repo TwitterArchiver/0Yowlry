@@ -1,0 +1,544 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1839263401845075974",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "id": "781974596752842752",
+          "name": "Services"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10026378521",
+          "name": "Google "
+        }
+      },
+      {
+        "domain": {
+          "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+          "id": "48",
+          "name": "Product"
+        },
+        "entity": {
+          "id": "1395474411180892160",
+          "name": "Google brand conversation"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "10026378521",
+          "name": "Google "
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1436053202835689485",
+          "name": "Events"
+        }
+      }
+    ],
+    "conversation_id": "2123227110190067755",
+    "created_at": "2026-11-20T00:31:17.000Z",
+    "display_text_range": [
+      21,
+      44
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-20T01:31:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123574869707428118"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2099059767536979968",
+          "start": 0,
+          "username": "Duskwood_1"
+        },
+        {
+          "end": 20,
+          "id": "1495741137193435140",
+          "start": 12,
+          "username": "klarkxy"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "x.com/ash_twtz/statu…",
+          "end": 44,
+          "expanded_url": "https://x.com/ash_twtz/status/2121233525835989187",
+          "start": 21,
+          "url": "https://t.co/MH8UwWKolm"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123574869707428118",
+    "in_reply_to_user_id": "2099059767536979968",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 1,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121233525835989187",
+        "type": "quoted"
+      },
+      {
+        "id": "2123231139812798950",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Duskwood_1 @klarkxy https://t.co/MH8UwWKolm"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1839263401845075974",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026378521",
+              "name": "Google "
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1395474411180892160",
+              "name": "Google brand conversation"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026378521",
+              "name": "Google "
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1436053202835689485",
+              "name": "Events"
+            }
+          }
+        ],
+        "conversation_id": "2123227110190067755",
+        "created_at": "2026-11-20T00:31:17.000Z",
+        "display_text_range": [
+          21,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T01:31:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123574869707428118"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2099059767536979968",
+              "start": 0,
+              "username": "Duskwood_1"
+            },
+            {
+              "end": 20,
+              "id": "1495741137193435140",
+              "start": 12,
+              "username": "klarkxy"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "x.com/ash_twtz/statu…",
+              "end": 44,
+              "expanded_url": "https://x.com/ash_twtz/status/2121233525835989187",
+              "start": 21,
+              "url": "https://t.co/MH8UwWKolm"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123574869707428118",
+        "in_reply_to_user_id": "2099059767536979968",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121233525835989187",
+            "type": "quoted"
+          },
+          {
+            "id": "2123231139812798950",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Duskwood_1 @klarkxy https://t.co/MH8UwWKolm"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2099059767536979968",
+        "conversation_id": "2123227110190067755",
+        "created_at": "2026-11-19T01:45:26.000Z",
+        "display_text_range": [
+          9,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T02:45:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123231139812798950"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1495741137193435140",
+              "start": 0,
+              "username": "klarkxy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123231139812798950",
+        "in_reply_to_user_id": "1495741137193435140",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 860,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123227110190067755",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@klarkxy 至今不知道谷歌囤了多少模型"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1540271646300577792",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026378521",
+              "name": "Google "
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1395474411180892160",
+              "name": "Google brand conversation"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026378521",
+              "name": "Google "
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1436053202835689485",
+              "name": "Events"
+            }
+          }
+        ],
+        "conversation_id": "2121233525835989187",
+        "created_at": "2026-11-13T13:27:37.000Z",
+        "display_text_range": [
+          0,
+          279
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T14:27:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121233525835989187"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2121233525835989187",
+        "lang": "in",
+        "note_tweet": {
+          "entities": {},
+          "text": "Google released AI models:\n\nGemini 4 Carbon\nGemini 4 Argon\nGemini 4 Hydrogen\n\nUpcoming Google AI models:\n\nGemini 4 Xenon\nGemini 4 Krypton\nGemini 4 Helium\nGemini 4 Lithium\nGemini 4 Beryllium\nGemini 4 Boron\nGemini 4 Nitrogen\nGemini 4 Oxygen\nGemini 4 Fluorine\nGemini 4 Neon\nGemini 4 Sodium\nGemini 4 Magnesium\nGemini 4 Aluminium\nGemini 4 Silicon\nGemini 4 Phosphorus\nGemini 4 Sulfur\nGemini 4 Chlorine\nGemini 4 Potassium\nGemini 4 Calcium\nGemini 4 Scandium\nGemini 4 Titanium\nGemini 4 Vanadium\nGemini 4 Chromium\nGemini 4 Manganese\nGemini 4 Iron\nGemini 4 Cobalt\nGemini 4 Nickel\nGemini 4 Copper\nGemini 4 Zinc\nGemini 4 Gallium\nGemini 4 Germanium\nGemini 4 Arsenic\nGemini 4 Selenium\nGemini 4 Bromine\nGemini 4 Rubidium\nGemini 4 Strontium\nGemini 4 Yttrium\nGemini 4 Zirconium\nGemini 4 Niobium\nGemini 4 Molybdenum\nGemini 4 Technetium\nGemini 4 Ruthenium\nGemini 4 Rhodium\nGemini 4 Palladium\nGemini 4 Silver\nGemini 4 Cadmium\nGemini 4 Indium\nGemini 4 Tin\nGemini 4 Antimony\nGemini 4 Tellurium\nGemini 4 Iodine\nGemini 4 Caesium\nGemini 4 Barium\nGemini 4 Lanthanum\nGemini 4 Cerium\nGemini 4 Praseodymium\nGemini 4 Neodymium\nGemini 4 Promethium\nGemini 4 Samarium\nGemini 4 Europium\nGemini 4 Gadolinium\nGemini 4 Terbium\nGemini 4 Dysprosium\nGemini 4 Holmium\nGemini 4 Erbium\nGemini 4 Thulium\nGemini 4 Ytterbium\nGemini 4 Lutetium\nGemini 4 Hafnium\nGemini 4 Tantalum\nGemini 4 Tungsten\nGemini 4 Rhenium\nGemini 4 Osmium\nGemini 4 Iridium\nGemini 4 Platinum\nGemini 4 Gold\nGemini 4 Mercury\nGemini 4 Thallium\nGemini 4 Lead\nGemini 4 Bismuth\nGemini 4 Polonium\nGemini 4 Astatine\nGemini 4 Radon\nGemini 4 Francium\nGemini 4 Radium\nGemini 4 Actinium\nGemini 4 Thorium\nGemini 4 Protactinium\nGemini 4 Uranium\nGemini 4 Neptunium\nGemini 4 Plutonium\nGemini 4 Americium\nGemini 4 Curium\nGemini 4 Berkelium\nGemini 4 Californium\nGemini 4 Einsteinium\nGemini 4 Fermium\nGemini 4 Mendelevium\nGemini 4 Nobelium\nGemini 4 Lawrencium\nGemini 4 Rutherfordium\nGemini 4 Dubnium\nGemini 4 Seaborgium\nGemini 4 Bohrium\nGemini 4 Hassium\nGemini 4 Meitnerium\nGemini 4 Darmstadtium\nGemini 4 Roentgenium\nGemini 4 Copernicium\nGemini 4 Nihonium\nGemini 4 Flerovium\nGemini 4 Moscovium\nGemini 4 Livermorium\nGemini 4 Tennessine\nGemini 4 Oganesson"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 20,
+          "impression_count": 14257,
+          "like_count": 284,
+          "quote_count": 6,
+          "reply_count": 81,
+          "retweet_count": 20
+        },
+        "reply_settings": "everyone",
+        "text": "Google released AI models:\n\nGemini 4 Carbon\nGemini 4 Argon\nGemini 4 Hydrogen\n\nUpcoming Google AI models:\n\nGemini 4 Xenon\nGemini 4 Krypton\nGemini 4 Helium\nGemini 4 Lithium\nGemini 4 Beryllium\nGemini 4 Boron\nGemini 4 Nitrogen\nGemini 4 Oxygen\nGemini 4 Fluorine\nGemini 4 Neon\nGemini 4"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-09-26T11:19:31.000Z",
+        "description": "Anime | Minecraft | GirlsBand | Game | NaturalScience | InfoTech | Journey | Aerospace | Plants vs. Zombies | Magical Girl Witch Trials | AmongUs",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "discord.gg/hVAh6DqcSt",
+                "end": 23,
+                "expanded_url": "https://discord.gg/hVAh6DqcSt",
+                "start": 0,
+                "url": "https://t.co/ZSXFRxfEp4"
+              }
+            ]
+          }
+        },
+        "id": "1839263401845075974",
+        "is_identity_verified": false,
+        "location": "Neoaurorium City",
+        "most_recent_tweet_id": "2123574869707428118",
+        "name": "𝓶𝓸𝓻𝓽𝓲𝓼ちゃんですわ",
+        "pinned_tweet_id": "2089409688328884515",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1839263401845075974/1738872464",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1971955303194546176/7EbSCYUF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2779,
+          "following_count": 4414,
+          "like_count": 98453,
+          "listed_count": 13,
+          "media_count": 850,
+          "tweet_count": 29009
+        },
+        "url": "https://t.co/ZSXFRxfEp4",
+        "username": "0Yowlry",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-13T08:58:36.000Z",
+        "description": "某AI专业学生 ｜ 重度社恐 ｜ 持续学习中\n把玩一些AI\n学习一些理论\n寻找一些资源\n关注一些热点\n尝试一些游戏",
+        "id": "2099059767536979968",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123462524905422908",
+        "name": "暮木森森",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2099059767536979968/1791869414",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110305084915478528/BTGwaCMR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 14,
+          "following_count": 63,
+          "like_count": 106,
+          "listed_count": 0,
+          "media_count": 15,
+          "tweet_count": 401
+        },
+        "url": "",
+        "username": "Duskwood_1",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-02-21T12:44:22.000Z",
+        "description": "欢迎来到，这行将终结，匆忙纷扰，并且完全看不到救赎的世界。\n\n🌼近期有发帖的会互fo\n📭习惯性胡言乱语\n✉️私信已读乱回\n🏆不万能的许愿机\n🦉左翼加速主义",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/klarkxy",
+                "end": 23,
+                "expanded_url": "https://github.com/klarkxy",
+                "start": 0,
+                "url": "https://t.co/wbSGgkGFxS"
+              }
+            ]
+          }
+        },
+        "id": "1495741137193435140",
+        "is_identity_verified": true,
+        "location": "68番岛の妖精仓库",
+        "most_recent_tweet_id": "2123574567205839051",
+        "name": "无能的艾薇娜",
+        "pinned_tweet_id": "2122887242196902260",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1495741137193435140/1788299057",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108553403760836608/KMrVP2Nu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3234,
+          "following_count": 3149,
+          "like_count": 37629,
+          "listed_count": 8,
+          "media_count": 909,
+          "tweet_count": 16504
+        },
+        "url": "https://t.co/wbSGgkGFxS",
+        "username": "klarkxy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-06-24T09:53:28.000Z",
+        "description": "Tech | YouTuber | AI Enthusiast",
+        "id": "1540271646300577792",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123503622894043586",
+        "name": "Mr Ash",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1540271646300577792/1764864682",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1986487669950717953/O5gzMqCg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7369,
+          "following_count": 3204,
+          "like_count": 105242,
+          "listed_count": 42,
+          "media_count": 858,
+          "tweet_count": 58868
+        },
+        "url": "",
+        "username": "ash_twtz",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

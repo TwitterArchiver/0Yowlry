@@ -1,0 +1,311 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1839263401845075974",
+    "conversation_id": "2111490921049272648",
+    "created_at": "2026-10-18T01:48:28.000Z",
+    "display_text_range": [
+      39,
+      44
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-18T02:48:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111635492597068069"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1734787475518943232",
+          "start": 0,
+          "username": "Uesugikumo"
+        },
+        {
+          "end": 21,
+          "id": "958946714643177472",
+          "start": 12,
+          "username": "enchenia"
+        },
+        {
+          "end": 38,
+          "id": "1602566421321379840",
+          "start": 22,
+          "username": "EnchenianForces"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111635492597068069",
+    "in_reply_to_user_id": "1734787475518943232",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111608429597061142",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Uesugikumo @enchenia @EnchenianForces Force"
+  },
+  "errors": [
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2111608429597061142].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "2111608429597061142",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "2111608429597061142"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1839263401845075974",
+        "conversation_id": "2111490921049272648",
+        "created_at": "2026-10-18T01:48:28.000Z",
+        "display_text_range": [
+          39,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T02:48:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111635492597068069"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1734787475518943232",
+              "start": 0,
+              "username": "Uesugikumo"
+            },
+            {
+              "end": 21,
+              "id": "958946714643177472",
+              "start": 12,
+              "username": "enchenia"
+            },
+            {
+              "end": 38,
+              "id": "1602566421321379840",
+              "start": 22,
+              "username": "EnchenianForces"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111635492597068069",
+        "in_reply_to_user_id": "1734787475518943232",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111608429597061142",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Uesugikumo @enchenia @EnchenianForces Force"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-09-26T11:19:31.000Z",
+        "description": "Anime | Minecraft | GirlsBand | Game | NaturalScience | InfoTech | Journey | Aerospace | Plants vs. Zombies | Magical Girl Witch Trials | AmongUs",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "mail.shungleemain.com",
+                "end": 23,
+                "expanded_url": "https://mail.shungleemain.com/",
+                "start": 0,
+                "url": "https://t.co/t6gS8jViy0"
+              }
+            ]
+          }
+        },
+        "id": "1839263401845075974",
+        "is_identity_verified": false,
+        "location": "Neoaurorium City",
+        "most_recent_tweet_id": "2111635492597068069",
+        "name": "𝓶𝓸𝓻𝓽𝓲𝓼ちゃんですわ",
+        "pinned_tweet_id": "2089409688328884515",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1839263401845075974/1738872464",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1971955303194546176/7EbSCYUF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2742,
+          "following_count": 4263,
+          "like_count": 92881,
+          "listed_count": 14,
+          "media_count": 762,
+          "tweet_count": 27223
+        },
+        "url": "https://t.co/t6gS8jViy0",
+        "username": "0Yowlry",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-12-13T04:09:10.000Z",
+        "description": "蜀と秦の境界があるところ出身，\n前世（中の人）は冉天元です ｡\nCCPの行政区画が大嫌い反対して，\n歴史的な行政区画を気に入る。\n歴史地理愛好家|JLPT→N2\n日本語⭕ 中文繁簡 ⭕ 巴蜀語（秦巴方言）⭕\n日本史と日本のアニメが大好き｡\n金沢大学大学院入試の準備をしている ｡",
+        "id": "1734787475518943232",
+        "is_identity_verified": false,
+        "location": "1823年6月27日以前的通江縣冉家灣冉天元家裡",
+        "most_recent_tweet_id": "2098384401889685885",
+        "name": "上杉くも",
+        "pinned_tweet_id": "2054058265642762588",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1734787475518943232/1739725951",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1891173803482632192/0NZqt3MJ_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 145,
+          "following_count": 222,
+          "like_count": 5641,
+          "listed_count": 1,
+          "media_count": 246,
+          "tweet_count": 1522
+        },
+        "url": "",
+        "username": "Uesugikumo",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-02-01T06:14:47.000Z",
+        "description": "Welcome to the Federation of Enchenia.\nMay the Flag of Enchenia bless you and whom you love.\nScientia potentia est.\nEnquiries: gov@enchenia.com",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "enchenia.com",
+                "end": 23,
+                "expanded_url": "http://www.enchenia.com",
+                "start": 0,
+                "url": "https://t.co/wtcmwZPMQE"
+              }
+            ]
+          }
+        },
+        "id": "958946714643177472",
+        "is_identity_verified": false,
+        "location": "Starlight Palace 星光宮",
+        "most_recent_tweet_id": "2110941581796631021",
+        "name": "Federation of Enchenia 英雪尼亞聯邦",
+        "pinned_tweet_id": "1670274776622047237",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/958946714643177472/1782094539",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2068448889338757120/A1bykDAB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 653,
+          "following_count": 319,
+          "like_count": 179,
+          "listed_count": 1,
+          "media_count": 149,
+          "tweet_count": 343
+        },
+        "url": "https://t.co/wtcmwZPMQE",
+        "username": "enchenia",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-12-13T07:29:50.000Z",
+        "description": "Armed Forces of @enchenia. Minister of Defence @Silent121_5; Chief of the AF @koiiok17; Comm. of the Army @PrinzEugenOwO; Comm. of the Navy @EnEn07739518",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 25,
+                "start": 16,
+                "username": "enchenia"
+              },
+              {
+                "end": 59,
+                "start": 47,
+                "username": "Silent121_5"
+              },
+              {
+                "end": 86,
+                "start": 77,
+                "username": "koiiok17"
+              },
+              {
+                "end": 120,
+                "start": 106,
+                "username": "PrinzEugenOwO"
+              },
+              {
+                "end": 153,
+                "start": 140,
+                "username": "EnEn07739518"
+              }
+            ]
+          }
+        },
+        "id": "1602566421321379840",
+        "is_identity_verified": false,
+        "location": "Naval Yard, Lau Sing",
+        "name": "Enchenian Armed Forces",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1602566421321379840/1705905917",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1749322320471293952/7jS-12H6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15,
+          "following_count": 14,
+          "like_count": 0,
+          "listed_count": 1,
+          "media_count": 0,
+          "tweet_count": 0
+        },
+        "url": "",
+        "username": "EnchenianForces",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

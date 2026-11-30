@@ -1,0 +1,1246 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1839263401845075974",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "id": "781974596752842752",
+          "name": "Services"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+          "id": "1557697333571112960",
+          "name": "Technology Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10026364281",
+          "name": "Apple"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10026378521",
+          "name": "Google "
+        }
+      },
+      {
+        "domain": {
+          "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+          "id": "48",
+          "name": "Product"
+        },
+        "entity": {
+          "id": "1395474411180892160",
+          "name": "Google brand conversation"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "10026364281",
+          "name": "Apple"
+        }
+      },
+      {
+        "domain": {
+          "description": "Top level entities that describe a Brands industry",
+          "id": "45",
+          "name": "Brand Vertical"
+        },
+        "entity": {
+          "id": "781974597226799105",
+          "name": "B2B"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "id": "781974597172203520",
+          "name": "Services - B2B"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10041893675",
+          "name": "Dropbox"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10043016388",
+          "name": "Box"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "description": "Technology and computing",
+          "id": "848920371311001600",
+          "name": "Technology"
+        }
+      },
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "description": "Enterprise software",
+          "id": "848959158082617344",
+          "name": "Enterprise software"
+        }
+      }
+    ],
+    "conversation_id": "2125553613791756420",
+    "created_at": "2026-11-25T17:26:02.000Z",
+    "display_text_range": [
+      10,
+      149
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T18:26:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125642178869518529"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2120509008029310976",
+          "start": 0,
+          "username": "bghtmqwq"
+        },
+        {
+          "end": 22,
+          "id": "4894154899",
+          "start": 10,
+          "username": "ProtonDrive"
+        },
+        {
+          "end": 28,
+          "id": "551224728",
+          "start": 23,
+          "username": "Sync"
+        },
+        {
+          "end": 38,
+          "id": "881264672837709824",
+          "start": 29,
+          "username": "Internxt"
+        },
+        {
+          "end": 51,
+          "id": "32468665",
+          "start": 39,
+          "username": "googledrive"
+        },
+        {
+          "end": 58,
+          "id": "380749300",
+          "start": 52,
+          "username": "Apple"
+        },
+        {
+          "end": 75,
+          "id": "14749606",
+          "start": 67,
+          "username": "Dropbox"
+        },
+        {
+          "end": 80,
+          "id": "14936846",
+          "start": 76,
+          "username": "Box"
+        },
+        {
+          "end": 92,
+          "id": "561863134",
+          "start": 81,
+          "username": "yandexdisk"
+        },
+        {
+          "end": 105,
+          "id": "994848091",
+          "start": 93,
+          "username": "MegaLimited"
+        },
+        {
+          "end": 115,
+          "id": "1270723495765270535",
+          "start": 106,
+          "username": "filen_io"
+        },
+        {
+          "end": 126,
+          "id": "728053009",
+          "start": 117,
+          "username": "Tresorit"
+        },
+        {
+          "end": 138,
+          "id": "1128196646154768384",
+          "start": 127,
+          "username": "NordLocker"
+        },
+        {
+          "end": 149,
+          "id": "1704780102",
+          "start": 139,
+          "username": "pCloudapp"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125642178869518529",
+    "in_reply_to_user_id": "1839263401845075974",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 1,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125631031831314514",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@bghtmqwq @ProtonDrive @Sync @Internxt @googledrive @Apple iCloud  @Dropbox @Box @yandexdisk @MegaLimited @filen_io  @Tresorit @NordLocker @pCloudapp"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1839263401845075974",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026378521",
+              "name": "Google "
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1395474411180892160",
+              "name": "Google brand conversation"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974597226799105",
+              "name": "B2B"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974597172203520",
+              "name": "Services - B2B"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10041893675",
+              "name": "Dropbox"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10043016388",
+              "name": "Box"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Enterprise software",
+              "id": "848959158082617344",
+              "name": "Enterprise software"
+            }
+          }
+        ],
+        "conversation_id": "2125553613791756420",
+        "created_at": "2026-11-25T17:26:02.000Z",
+        "display_text_range": [
+          10,
+          149
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T18:26:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125642178869518529"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2120509008029310976",
+              "start": 0,
+              "username": "bghtmqwq"
+            },
+            {
+              "end": 22,
+              "id": "4894154899",
+              "start": 10,
+              "username": "ProtonDrive"
+            },
+            {
+              "end": 28,
+              "id": "551224728",
+              "start": 23,
+              "username": "Sync"
+            },
+            {
+              "end": 38,
+              "id": "881264672837709824",
+              "start": 29,
+              "username": "Internxt"
+            },
+            {
+              "end": 51,
+              "id": "32468665",
+              "start": 39,
+              "username": "googledrive"
+            },
+            {
+              "end": 58,
+              "id": "380749300",
+              "start": 52,
+              "username": "Apple"
+            },
+            {
+              "end": 75,
+              "id": "14749606",
+              "start": 67,
+              "username": "Dropbox"
+            },
+            {
+              "end": 80,
+              "id": "14936846",
+              "start": 76,
+              "username": "Box"
+            },
+            {
+              "end": 92,
+              "id": "561863134",
+              "start": 81,
+              "username": "yandexdisk"
+            },
+            {
+              "end": 105,
+              "id": "994848091",
+              "start": 93,
+              "username": "MegaLimited"
+            },
+            {
+              "end": 115,
+              "id": "1270723495765270535",
+              "start": 106,
+              "username": "filen_io"
+            },
+            {
+              "end": 126,
+              "id": "728053009",
+              "start": 117,
+              "username": "Tresorit"
+            },
+            {
+              "end": 138,
+              "id": "1128196646154768384",
+              "start": 127,
+              "username": "NordLocker"
+            },
+            {
+              "end": 149,
+              "id": "1704780102",
+              "start": 139,
+              "username": "pCloudapp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125642178869518529",
+        "in_reply_to_user_id": "1839263401845075974",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125631031831314514",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@bghtmqwq @ProtonDrive @Sync @Internxt @googledrive @Apple iCloud  @Dropbox @Box @yandexdisk @MegaLimited @filen_io  @Tresorit @NordLocker @pCloudapp"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1839263401845075974",
+        "conversation_id": "2125553613791756420",
+        "created_at": "2026-11-25T16:41:44.000Z",
+        "display_text_range": [
+          10,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T17:41:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125631031831314514"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2120509008029310976",
+              "start": 0,
+              "username": "bghtmqwq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125631031831314514",
+        "in_reply_to_user_id": "2120509008029310976",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 29,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125553613791756420",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@bghtmqwq 把数据存到电脑/云盘里面"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-09-26T11:19:31.000Z",
+        "description": "Anime | Minecraft | GirlsBand | Game | NaturalScience | InfoTech | Journey | Aerospace | Plants vs. Zombies | Magical Girl Witch Trials | AmongUs",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "discord.gg/hVAh6DqcSt",
+                "end": 23,
+                "expanded_url": "https://discord.gg/hVAh6DqcSt",
+                "start": 0,
+                "url": "https://t.co/ZSXFRxfEp4"
+              }
+            ]
+          }
+        },
+        "id": "1839263401845075974",
+        "is_identity_verified": false,
+        "location": "Neoaurorium City",
+        "most_recent_tweet_id": "2125642178869518529",
+        "name": "𝓶𝓸𝓻𝓽𝓲𝓼ちゃんですわ",
+        "pinned_tweet_id": "2089409688328884515",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1839263401845075974/1738872464",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1971955303194546176/7EbSCYUF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2769,
+          "following_count": 4420,
+          "like_count": 99628,
+          "listed_count": 13,
+          "media_count": 868,
+          "tweet_count": 29387
+        },
+        "url": "https://t.co/ZSXFRxfEp4",
+        "username": "0Yowlry",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-11T13:30:52.000Z",
+        "description": "📖🖥 大一计算机 /  🍰**.** /  🧊🔥 冰棍必须是烫的！/  🍥 断续含糖  / 🏳‍⚧🏳️‍🌈  无性别or跨女同 / 🦋 INFP-A  /   Ⓐ☭ 无政府共产主义   /   🪨登越无人见闻顶，重置五岳三山名",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "space.bilibili.com/37475756938387…",
+                "end": 23,
+                "expanded_url": "https://space.bilibili.com/3747575693838729",
+                "start": 0,
+                "url": "https://t.co/ZQsVAGHFkG"
+              }
+            ]
+          }
+        },
+        "id": "2120509008029310976",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125637241582260333",
+        "name": "冰棍好烫喵qwq🍥🧊🍔🍟🍜🍣🍙🍧🍮🍩☕️💊🤤",
+        "pinned_tweet_id": "2122702352524390671",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2120509008029310976/1794749329",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120509702765461504/KwmllmSk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1524,
+          "following_count": 160,
+          "like_count": 2994,
+          "listed_count": 1,
+          "media_count": 93,
+          "tweet_count": 1159
+        },
+        "url": "https://t.co/ZQsVAGHFkG",
+        "username": "bghtmqwq",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-02-11T20:17:26.000Z",
+        "description": "Backup, share, and edit your files with #E2E encrypted cloud storage from @ProtonPrivacy.\n\n🔍 Open-source | 🧐 Audited | 🇨🇭Swiss | 🎁 5GB free",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 44,
+                "start": 40,
+                "tag": "E2E"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 88,
+                "start": 74,
+                "username": "ProtonPrivacy"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "proton.me/drive",
+                "end": 23,
+                "expanded_url": "https://proton.me/drive",
+                "start": 0,
+                "url": "https://t.co/H3m6RpRGh8"
+              }
+            ]
+          }
+        },
+        "id": "4894154899",
+        "is_identity_verified": false,
+        "location": "Geneva, Switzerland",
+        "most_recent_tweet_id": "2125246193039265855",
+        "name": "Proton Drive",
+        "pinned_tweet_id": "2123708868920217934",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/4894154899/1764846560",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1995455584246595584/KYzIDpQX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 76018,
+          "following_count": 32,
+          "like_count": 1762,
+          "listed_count": 363,
+          "media_count": 480,
+          "tweet_count": 2858
+        },
+        "url": "https://t.co/H3m6RpRGh8",
+        "username": "ProtonDrive",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2012-04-11T16:51:57.000Z",
+        "description": "Keep your team safe, secure, and connected in the cloud with Sync. Get your team in Sync absolutely free. Need support? Go to https://t.co/jtOBqzcB6n.",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "sync.com/support/",
+                "end": 149,
+                "expanded_url": "https://www.sync.com/support/",
+                "start": 126,
+                "url": "https://t.co/jtOBqzcB6n"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "Sync.com",
+                "end": 23,
+                "expanded_url": "https://Sync.com",
+                "start": 0,
+                "url": "https://t.co/uLXywAVsJr"
+              }
+            ]
+          }
+        },
+        "id": "551224728",
+        "is_identity_verified": false,
+        "location": "Toronto, Ontario, Canada",
+        "most_recent_tweet_id": "2125608931078648046",
+        "name": "Sync.com",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/551224728/1438691108",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1404492645624340481/zf3zjPK5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12870,
+          "following_count": 1323,
+          "like_count": 2465,
+          "listed_count": 246,
+          "media_count": 362,
+          "tweet_count": 2694
+        },
+        "url": "https://t.co/uLXywAVsJr",
+        "username": "Sync",
+        "verified": true,
+        "verified_type": "business"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-07-01T21:34:05.000Z",
+        "description": "Securing the world's data. Private by default, secure by design, and free as in freedom.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "internxt.com",
+                "end": 23,
+                "expanded_url": "https://internxt.com/",
+                "start": 0,
+                "url": "https://t.co/O1m5cFPpwC"
+              }
+            ]
+          }
+        },
+        "id": "881264672837709824",
+        "is_identity_verified": false,
+        "location": "Valencia, Spain",
+        "most_recent_tweet_id": "2125590087220281407",
+        "name": "Internxt",
+        "pinned_tweet_id": "2008132721395351873",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/881264672837709824/1760725562",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1824361436115554304/Wz-hNDHa_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 16783,
+          "following_count": 0,
+          "like_count": 7542,
+          "listed_count": 33,
+          "media_count": 1106,
+          "tweet_count": 4409
+        },
+        "url": "https://t.co/O1m5cFPpwC",
+        "username": "Internxt",
+        "verified": true,
+        "verified_type": "business"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2009-04-17T16:30:28.000Z",
+        "description": "Google Drive is a safe place for all your files. Use Drive on all your devices. Visit https://t.co/72uNN6nMuF to get started.",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "g.co/getdrive",
+                "end": 109,
+                "expanded_url": "http://g.co/getdrive",
+                "start": 86,
+                "url": "https://t.co/72uNN6nMuF"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "google.com/drive",
+                "end": 23,
+                "expanded_url": "http://www.google.com/drive",
+                "start": 0,
+                "url": "https://t.co/HrFTxseclK"
+              }
+            ]
+          }
+        },
+        "id": "32468665",
+        "is_identity_verified": false,
+        "location": "Mountain View, CA",
+        "most_recent_tweet_id": "2120836437553676778",
+        "name": "Google Drive",
+        "pinned_tweet_id": "1976690440779808958",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/32468665/1780343059",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2056830979881222144/wKp16rLA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1969703,
+          "following_count": 98,
+          "like_count": 623,
+          "listed_count": 9824,
+          "media_count": 703,
+          "tweet_count": 44235
+        },
+        "url": "https://t.co/HrFTxseclK",
+        "username": "googledrive",
+        "verified": true,
+        "verified_type": "business"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2011-09-27T05:02:03.000Z",
+        "description": "https://t.co/4dZx1rwvgY",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "Apple.com",
+                "end": 23,
+                "expanded_url": "http://Apple.com",
+                "start": 0,
+                "url": "https://t.co/4dZx1rwvgY"
+              }
+            ]
+          }
+        },
+        "id": "380749300",
+        "is_identity_verified": false,
+        "location": "Cupertino, CA",
+        "most_recent_tweet_id": "2125596250250842128",
+        "name": "Apple",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/380749300/1793208730",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1892248257516224513/SzZdRSkx_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10006466,
+          "following_count": 1,
+          "like_count": 0,
+          "listed_count": 15414,
+          "media_count": 0,
+          "tweet_count": 0
+        },
+        "url": "",
+        "username": "Apple",
+        "verified": true,
+        "verified_type": "business"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2008-05-12T20:54:34.000Z",
+        "description": "Share more with Dropbox. Need support? Head to @DropboxSupport.",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 62,
+                "start": 47,
+                "username": "DropboxSupport"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "dropbox.com/share-more",
+                "end": 23,
+                "expanded_url": "https://www.dropbox.com/share-more",
+                "start": 0,
+                "url": "https://t.co/TWBBLs8ZTE"
+              }
+            ]
+          }
+        },
+        "id": "14749606",
+        "is_identity_verified": false,
+        "location": "San Francisco, CA",
+        "most_recent_tweet_id": "2124925949384810784",
+        "name": "Dropbox",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/14749606/1776867414",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1412502625350676480/VEKgUKGn_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3258578,
+          "following_count": 104,
+          "like_count": 5535,
+          "listed_count": 20900,
+          "media_count": 1136,
+          "tweet_count": 7463
+        },
+        "url": "https://t.co/TWBBLs8ZTE",
+        "username": "Dropbox",
+        "verified": true,
+        "verified_type": "business"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2008-05-28T19:11:10.000Z",
+        "description": "Helping devs build the future of intelligent, content-driven apps using @Box. Check out our docs and sign-up for a free developer account on https://t.co/oDLXCnem9S",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 76,
+                "start": 72,
+                "username": "Box"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "box.dev",
+                "end": 164,
+                "expanded_url": "https://box.dev",
+                "start": 141,
+                "url": "https://t.co/oDLXCnem9S"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "developer.box.com",
+                "end": 23,
+                "expanded_url": "https://developer.box.com",
+                "start": 0,
+                "url": "https://t.co/LcXIA52ann"
+              }
+            ]
+          }
+        },
+        "id": "14936846",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125640541891440698",
+        "name": "Box",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/14936846/1788547059",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095961122147008512/lZm3p6aN_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 80418,
+          "following_count": 3149,
+          "like_count": 4931,
+          "listed_count": 2021,
+          "media_count": 3781,
+          "tweet_count": 13719
+        },
+        "url": "https://t.co/LcXIA52ann",
+        "username": "Box",
+        "verified": true,
+        "verified_type": "business"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2012-04-24T09:10:27.000Z",
+        "description": "Официальный аккаунт Яндекс.Диска",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "disk.yandex.ru",
+                "end": 20,
+                "expanded_url": "http://disk.yandex.ru",
+                "start": 0,
+                "url": "http://t.co/qbkvfC3E"
+              }
+            ]
+          }
+        },
+        "id": "561863134",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "905735484462256128",
+        "name": "Yandex.Disk",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/588282044326621184/f25PyoPn_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8982,
+          "following_count": 15,
+          "like_count": 2,
+          "listed_count": 102,
+          "media_count": 32,
+          "tweet_count": 615
+        },
+        "url": "http://t.co/qbkvfC3E",
+        "username": "yandexdisk",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2012-12-07T11:18:30.000Z",
+        "description": "",
+        "id": "994848091",
+        "is_identity_verified": false,
+        "name": "Mega Limited",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/994848091/1358036020",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/3100905319/9891acfe48c55ee72f4a9b23a59deb34_normal.jpeg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11,
+          "following_count": 0,
+          "like_count": 1,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 0
+        },
+        "url": "",
+        "username": "MegaLimited",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-06-10T14:24:45.000Z",
+        "description": "Affordable zero-knowledge end to end encrypted cloudstorage made in Germany.\n\nFor support inquiries please use https://t.co/H0oOCaCNxY",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "filen.io/support",
+                "end": 134,
+                "expanded_url": "http://filen.io/support",
+                "start": 111,
+                "url": "https://t.co/H0oOCaCNxY"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "filen.io",
+                "end": 23,
+                "expanded_url": "https://filen.io",
+                "start": 0,
+                "url": "https://t.co/bYT70JCqUU"
+              }
+            ]
+          }
+        },
+        "id": "1270723495765270535",
+        "is_identity_verified": false,
+        "location": "Recklinghausen, Germany",
+        "most_recent_tweet_id": "2087489133400789038",
+        "name": "Filen",
+        "pinned_tweet_id": "1992733355734114669",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1270723495765270535/1720039154",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1514552734963408896/AocoMOPg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5251,
+          "following_count": 0,
+          "like_count": 276,
+          "listed_count": 50,
+          "media_count": 7,
+          "tweet_count": 197
+        },
+        "url": "https://t.co/bYT70JCqUU",
+        "username": "filen_io",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2012-07-31T10:05:57.000Z",
+        "description": "Keep your files safe while storing, sharing, and signing — the simple way",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "tresorit.com",
+                "end": 23,
+                "expanded_url": "https://tresorit.com",
+                "start": 0,
+                "url": "https://t.co/x59ALUWIiw"
+              }
+            ]
+          }
+        },
+        "id": "728053009",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "1884607627591561438",
+        "name": "Tresorit",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/728053009/1655363913",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1471472704217833486/u_MXoaRn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7374,
+          "following_count": 1535,
+          "like_count": 1404,
+          "listed_count": 243,
+          "media_count": 551,
+          "tweet_count": 4433
+        },
+        "url": "https://t.co/x59ALUWIiw",
+        "username": "Tresorit",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-05-14T07:13:36.000Z",
+        "description": "Encrypt any file in a blink and store it securely on your computer or the cloud. Get 3 GB of secure cloud storage for free. Friends with @NordVPN and @NordPass.",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 145,
+                "start": 137,
+                "username": "NordVPN"
+              },
+              {
+                "end": 159,
+                "start": 150,
+                "username": "NordPass"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "nordlocker.com",
+                "end": 23,
+                "expanded_url": "https://nordlocker.com",
+                "start": 0,
+                "url": "https://t.co/Q8Jj1ypc81"
+              }
+            ]
+          }
+        },
+        "id": "1128196646154768384",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2061096208970465766",
+        "name": "NordLocker",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1128196646154768384/1697788145",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1129351234253676544/m4i5YSFj_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1106,
+          "following_count": 58,
+          "like_count": 180,
+          "listed_count": 17,
+          "media_count": 54,
+          "tweet_count": 463
+        },
+        "url": "https://t.co/Q8Jj1ypc81",
+        "username": "NordLocker",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2013-08-27T14:19:12.000Z",
+        "description": "Take control over your data with European cloud storage that's secure, effortless, and always within reach.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "pcloud.com",
+                "end": 23,
+                "expanded_url": "https://www.pcloud.com/",
+                "start": 0,
+                "url": "https://t.co/6RK4h4N2JN"
+              }
+            ]
+          }
+        },
+        "id": "1704780102",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125139908423450822",
+        "name": "pCloud",
+        "pinned_tweet_id": "1537701474767183872",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1704780102/1763117272",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1989284134837997568/hIXM7dTM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13926,
+          "following_count": 29,
+          "like_count": 1567,
+          "listed_count": 187,
+          "media_count": 879,
+          "tweet_count": 5261
+        },
+        "url": "https://t.co/6RK4h4N2JN",
+        "username": "pCloudapp",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

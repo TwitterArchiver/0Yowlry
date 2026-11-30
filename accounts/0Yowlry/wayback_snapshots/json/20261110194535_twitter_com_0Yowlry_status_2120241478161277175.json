@@ -1,0 +1,347 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1839263401845075974",
+    "conversation_id": "2119210917854695910",
+    "created_at": "2026-11-10T19:45:35.000Z",
+    "display_text_range": [
+      37,
+      58
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T20:45:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120241478161277175"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1699273463465443328",
+          "start": 0,
+          "username": "AmmieColl84391"
+        },
+        {
+          "end": 24,
+          "id": "1934766733237342209",
+          "start": 16,
+          "username": "Adrawta"
+        },
+        {
+          "end": 36,
+          "id": "1805486587666644992",
+          "start": 25,
+          "username": "AKBNyohira"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120241478161277175",
+    "in_reply_to_user_id": "1699273463465443328",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 1,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119210917854695910",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@AmmieColl84391 @Adrawta @AKBNyohira 好可爱！！！（*＾-＾*） (●'◡'●)"
+  },
+  "errors": [
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2119210917854695910].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "2119210917854695910",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "2119210917854695910"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1839263401845075974",
+        "conversation_id": "2119210917854695910",
+        "created_at": "2026-11-10T19:45:35.000Z",
+        "display_text_range": [
+          37,
+          58
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T20:45:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120241478161277175"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1699273463465443328",
+              "start": 0,
+              "username": "AmmieColl84391"
+            },
+            {
+              "end": 24,
+              "id": "1934766733237342209",
+              "start": 16,
+              "username": "Adrawta"
+            },
+            {
+              "end": 36,
+              "id": "1805486587666644992",
+              "start": 25,
+              "username": "AKBNyohira"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120241478161277175",
+        "in_reply_to_user_id": "1699273463465443328",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119210917854695910",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AmmieColl84391 @Adrawta @AKBNyohira 好可爱！！！（*＾-＾*） (●'◡'●)"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-09-26T11:19:31.000Z",
+        "description": "Anime | Minecraft | GirlsBand | Game | NaturalScience | InfoTech | Journey | Aerospace | Plants vs. Zombies | Magical Girl Witch Trials | AmongUs",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "discord.gg/hVAh6DqcSt",
+                "end": 23,
+                "expanded_url": "https://discord.gg/hVAh6DqcSt",
+                "start": 0,
+                "url": "https://t.co/ZSXFRxfEp4"
+              }
+            ]
+          }
+        },
+        "id": "1839263401845075974",
+        "is_identity_verified": false,
+        "location": "Neoaurorium City",
+        "most_recent_tweet_id": "2120241478161277175",
+        "name": "𝓶𝓸𝓻𝓽𝓲𝓼ちゃんですわ",
+        "pinned_tweet_id": "2089409688328884515",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1839263401845075974/1738872464",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1971955303194546176/7EbSCYUF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2761,
+          "following_count": 4354,
+          "like_count": 97242,
+          "listed_count": 13,
+          "media_count": 831,
+          "tweet_count": 28643
+        },
+        "url": "https://t.co/ZSXFRxfEp4",
+        "username": "0Yowlry",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-09-06T04:09:05.000Z",
+        "description": "🚼里人格 · 亲友团账号｜ 🌆🔙首都@DurantRaym93677 / 🌠子账户 @AuroraYume｜ \n这里是一个人过家家用的账号 ｜ ⚠️可能会包含无聊的发言、逻辑混乱、自言自语，以及负能或错误的内容哦🥺 跟随该账户代表你接受此类内容⭕️｜ \n📮电邮：ZephyrusLuke@proton.me",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 18,
+                "username": "DurantRaym93677"
+              },
+              {
+                "end": 53,
+                "start": 42,
+                "username": "AuroraYume"
+              }
+            ]
+          }
+        },
+        "id": "1699273463465443328",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "1985692556764840345",
+        "name": "五月雨🌧️🇯🇵",
+        "pinned_tweet_id": "2110862943248388250",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1699273463465443328/1766671782",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1701877594340438016/jJsS0DtQ_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 341,
+          "following_count": 462,
+          "like_count": 5613,
+          "listed_count": 1,
+          "media_count": 108,
+          "tweet_count": 2517
+        },
+        "url": "",
+        "username": "AmmieColl84391",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-17T00:15:29.000Z",
+        "description": "🥓🍤🍟 | fleeting | Family member💙 @AKBNyohira @DurantRaym93677",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 43,
+                "start": 32,
+                "username": "AKBNyohira"
+              },
+              {
+                "end": 60,
+                "start": 44,
+                "username": "DurantRaym93677"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "example.com",
+                "end": 23,
+                "expanded_url": "http://example.com",
+                "start": 0,
+                "url": "https://t.co/MJfi4fXUw6"
+              }
+            ]
+          }
+        },
+        "id": "1934766733237342209",
+        "is_identity_verified": false,
+        "location": "大胃袋",
+        "most_recent_tweet_id": "2120152639673675938",
+        "name": "r",
+        "pinned_tweet_id": "2098760850500886563",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120017750756384768/TbCx4Q2H_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 173,
+          "following_count": 200,
+          "like_count": 17821,
+          "listed_count": 3,
+          "media_count": 700,
+          "tweet_count": 4226
+        },
+        "url": "https://t.co/MJfi4fXUw6",
+        "username": "Adrawta",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-06-25T06:22:20.000Z",
+        "description": "当你重新开始留意到生活中美好的东西，世界就会再一次开始转动！\n⥣ 家庭🏡💙💍@DurantRaym93677 💛@adrawta\n⬆︎ 親友🧑‍🧑‍🧒‍🧒@_HoshinoMarin_ @aromaticer\n⮑待避階 @Akebono6sqrt249\n⮑地下室 @OshimaKamome",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 54,
+                "start": 38,
+                "username": "DurantRaym93677"
+              },
+              {
+                "end": 64,
+                "start": 56,
+                "username": "adrawta"
+              },
+              {
+                "end": 92,
+                "start": 77,
+                "username": "_HoshinoMarin_"
+              },
+              {
+                "end": 104,
+                "start": 93,
+                "username": "aromaticer"
+              },
+              {
+                "end": 126,
+                "start": 110,
+                "username": "Akebono6sqrt249"
+              },
+              {
+                "end": 145,
+                "start": 132,
+                "username": "OshimaKamome"
+              }
+            ]
+          }
+        },
+        "id": "1805486587666644992",
+        "is_identity_verified": false,
+        "location": "銀河鉄道の夜",
+        "most_recent_tweet_id": "2119295216310218868",
+        "name": "YOHIRA ✿",
+        "pinned_tweet_id": "2118472438816366648",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1805486587666644992/1794115192",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107610076953690113/xWZHowLt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 801,
+          "following_count": 3322,
+          "like_count": 32046,
+          "listed_count": 3,
+          "media_count": 1159,
+          "tweet_count": 6766
+        },
+        "url": "",
+        "username": "AKBNyohira",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

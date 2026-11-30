@@ -1,0 +1,453 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1839263401845075974",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A video game like Overwatch",
+          "id": "71",
+          "name": "Video Game"
+        },
+        "entity": {
+          "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+          "id": "856568905648578560",
+          "name": "Grand Theft Auto"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Gaming",
+          "id": "847527650667094017",
+          "name": "Gaming"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+          "id": "856568905648578560",
+          "name": "Grand Theft Auto"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1070028159964262400",
+          "name": "Video games"
+        }
+      }
+    ],
+    "conversation_id": "2126437661879812208",
+    "created_at": "2026-11-27T22:07:00.000Z",
+    "display_text_range": [
+      0,
+      139
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T23:07:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126437661879812208"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1427767191903027201",
+          "start": 3,
+          "username": "TotalnyChampion"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126437661879812208",
+    "lang": "pl",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 82
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126096287040942149",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @TotalnyChampion: Ale przesiadka z GTA VI do Cyberpunka musi być brutalna, \n\nŚwiat CP2077 wygląda jak plastikowy projekt kolegi z ławki…"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 59162,
+        "height": 576,
+        "media_key": "13_2126096245278081024",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2126096245278081024/img/5b8FQohnuDwLcG1S.jpg",
+        "public_metrics": {
+          "view_count": 1106601
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126096245278081024/vid/avc1/480x270/a6ZfjSWg0cK1HBwd.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126096245278081024/vid/avc1/640x360/uTs2Ux3gHR1cIMrN.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126096245278081024/vid/avc1/1024x576/0JYyCh6TMGmU4B31.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2126096245278081024/pl/JdCc3stfrlM2KtI8.m3u8?v=c8b"
+          }
+        ],
+        "width": 1024
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1839263401845075974",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+              "id": "856568905648578560",
+              "name": "Grand Theft Auto"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+              "id": "856568905648578560",
+              "name": "Grand Theft Auto"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          }
+        ],
+        "conversation_id": "2126437661879812208",
+        "created_at": "2026-11-27T22:07:00.000Z",
+        "display_text_range": [
+          0,
+          139
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T23:07:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126437661879812208"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1427767191903027201",
+              "start": 3,
+              "username": "TotalnyChampion"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126437661879812208",
+        "lang": "pl",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 82
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126096287040942149",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @TotalnyChampion: Ale przesiadka z GTA VI do Cyberpunka musi być brutalna, \n\nŚwiat CP2077 wygląda jak plastikowy projekt kolegi z ławki…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2126096245278081024"
+          ]
+        },
+        "author_id": "1427767191903027201",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+              "id": "856568905648578560",
+              "name": "Grand Theft Auto"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+              "id": "856568905648578560",
+              "name": "Grand Theft Auto"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          }
+        ],
+        "conversation_id": "2126096287040942149",
+        "created_at": "2026-11-26T23:30:30.000Z",
+        "display_text_range": [
+          0,
+          207
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T00:30:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126096287040942149"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/xzzYPWOkBR",
+              "end": 231,
+              "expanded_url": "https://x.com/TotalnyChampion/status/2126096287040942149/video/1",
+              "media_key": "13_2126096245278081024",
+              "start": 208,
+              "url": "https://t.co/xzzYPWOkBR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126096287040942149",
+        "lang": "pl",
+        "media_metadata": [
+          {
+            "media_key": "13_2126096245278081024"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 922,
+          "impression_count": 2265558,
+          "like_count": 5483,
+          "quote_count": 148,
+          "reply_count": 691,
+          "retweet_count": 82
+        },
+        "reply_settings": "everyone",
+        "text": "Ale przesiadka z GTA VI do Cyberpunka musi być brutalna, \n\nŚwiat CP2077 wygląda jak plastikowy projekt kolegi z ławki na zaliczenie z informatyki w porównaniu do GTA VI jeśli chodzi o interaktywność świata 🤕 https://t.co/xzzYPWOkBR"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-09-26T11:19:31.000Z",
+        "description": "Anime | Minecraft | GirlsBand | Game | NaturalScience | InfoTech | Journey | Aerospace | Plants vs. Zombies | Magical Girl Witch Trials | AmongUs",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "discord.gg/hVAh6DqcSt",
+                "end": 23,
+                "expanded_url": "https://discord.gg/hVAh6DqcSt",
+                "start": 0,
+                "url": "https://t.co/ZSXFRxfEp4"
+              }
+            ]
+          }
+        },
+        "id": "1839263401845075974",
+        "is_identity_verified": false,
+        "location": "Neoaurorium City",
+        "most_recent_tweet_id": "2126437661879812208",
+        "name": "𝓶𝓸𝓻𝓽𝓲𝓼ちゃんですわ",
+        "pinned_tweet_id": "2089409688328884515",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1839263401845075974/1738872464",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1971955303194546176/7EbSCYUF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2779,
+          "following_count": 4459,
+          "like_count": 100546,
+          "listed_count": 13,
+          "media_count": 874,
+          "tweet_count": 29658
+        },
+        "url": "https://t.co/ZSXFRxfEp4",
+        "username": "0Yowlry",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-08-17T23:00:23.000Z",
+        "description": "Obserwuj po sukces 🫵",
+        "id": "1427767191903027201",
+        "is_identity_verified": false,
+        "location": "3828 Piermont Dr, Albuquerque",
+        "most_recent_tweet_id": "2126427963990102491",
+        "name": "TotalnyChampion 😎👊",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1427767191903027201/1745335907",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1985116487305097216/7Orxfumu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 35461,
+          "following_count": 388,
+          "like_count": 50092,
+          "listed_count": 67,
+          "media_count": 5992,
+          "tweet_count": 10963
+        },
+        "url": "",
+        "username": "TotalnyChampion",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

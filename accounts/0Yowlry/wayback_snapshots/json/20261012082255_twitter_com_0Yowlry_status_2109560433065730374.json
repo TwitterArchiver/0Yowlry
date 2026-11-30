@@ -1,0 +1,657 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1839263401845075974",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Top level entities that describe a Brands industry",
+          "id": "45",
+          "name": "Brand Vertical"
+        },
+        "entity": {
+          "id": "781974596157251587",
+          "name": "Government/Education"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "id": "781974597226729473",
+          "name": "Non-profit - Government/Education"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "description": "Global conversation about the United Nations and all related efforts.",
+          "id": "10044311823",
+          "name": "United Nations"
+        }
+      },
+      {
+        "domain": {
+          "description": "A section of a government, like The Supreme Court",
+          "id": "88",
+          "name": "Political Body"
+        },
+        "entity": {
+          "description": "Global conversation about the United Nations and all related efforts.",
+          "id": "10044311823",
+          "name": "United Nations"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Global conversation about the United Nations and all related efforts.",
+          "id": "10044311823",
+          "name": "United Nations"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politics",
+          "id": "847878884917886977",
+          "name": "Politics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Political Body",
+          "id": "1068583660914266113",
+          "name": "Government institutions"
+        }
+      }
+    ],
+    "conversation_id": "2109214661271019833",
+    "created_at": "2026-10-12T08:22:55.000Z",
+    "display_text_range": [
+      31,
+      137
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-12T09:22:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109560433065730374"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1044500015756959744",
+          "start": 0,
+          "username": "KDash_KD0063"
+        },
+        {
+          "end": 30,
+          "id": "1699273459325390848",
+          "start": 14,
+          "username": "DurantRaym93677"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "x.com/KDash_KD0063/s…",
+          "end": 54,
+          "expanded_url": "https://x.com/KDash_KD0063/status/2094356377066221833?s=20",
+          "start": 31,
+          "url": "https://t.co/Cb9IeWMVQD"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109560433065730374",
+    "in_reply_to_user_id": "1044500015756959744",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 1,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2094356377066221833",
+        "type": "quoted"
+      },
+      {
+        "id": "2109381817401024564",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@KDash_KD0063 @DurantRaym93677 https://t.co/Cb9IeWMVQD\n你还以为自己有多厉害吗，0个人在意你的看法，你在虚空索敌谁呢？现在居然还有人愿意待在中国这个高压锅和cesspit，不妨碍有些人愚笨喜欢当奴隶，确实管不着别人的事儿"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1839263401845075974",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974596157251587",
+              "name": "Government/Education"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974597226729473",
+              "name": "Non-profit - Government/Education"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "description": "Global conversation about the United Nations and all related efforts.",
+              "id": "10044311823",
+              "name": "United Nations"
+            }
+          },
+          {
+            "domain": {
+              "description": "A section of a government, like The Supreme Court",
+              "id": "88",
+              "name": "Political Body"
+            },
+            "entity": {
+              "description": "Global conversation about the United Nations and all related efforts.",
+              "id": "10044311823",
+              "name": "United Nations"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Global conversation about the United Nations and all related efforts.",
+              "id": "10044311823",
+              "name": "United Nations"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Political Body",
+              "id": "1068583660914266113",
+              "name": "Government institutions"
+            }
+          }
+        ],
+        "conversation_id": "2109214661271019833",
+        "created_at": "2026-10-12T08:22:55.000Z",
+        "display_text_range": [
+          31,
+          137
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T09:22:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109560433065730374"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1044500015756959744",
+              "start": 0,
+              "username": "KDash_KD0063"
+            },
+            {
+              "end": 30,
+              "id": "1699273459325390848",
+              "start": 14,
+              "username": "DurantRaym93677"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "x.com/KDash_KD0063/s…",
+              "end": 54,
+              "expanded_url": "https://x.com/KDash_KD0063/status/2094356377066221833?s=20",
+              "start": 31,
+              "url": "https://t.co/Cb9IeWMVQD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109560433065730374",
+        "in_reply_to_user_id": "1044500015756959744",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2094356377066221833",
+            "type": "quoted"
+          },
+          {
+            "id": "2109381817401024564",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@KDash_KD0063 @DurantRaym93677 https://t.co/Cb9IeWMVQD\n你还以为自己有多厉害吗，0个人在意你的看法，你在虚空索敌谁呢？现在居然还有人愿意待在中国这个高压锅和cesspit，不妨碍有些人愚笨喜欢当奴隶，确实管不着别人的事儿"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1044500015756959744",
+        "conversation_id": "2109214661271019833",
+        "created_at": "2026-10-11T20:33:10.000Z",
+        "display_text_range": [
+          17,
+          85
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T21:33:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109381817401024564"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1699273459325390848",
+              "start": 0,
+              "username": "DurantRaym93677"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109381817401024564",
+        "in_reply_to_user_id": "1699273459325390848",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 71,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109214661271019833",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@DurantRaym93677 我干嘛否定你喜欢日本，你喜欢待在哪不是你自己的事儿吗？你在虚空索敌谁呢\n老子就是觉得日本是粪坑，不妨碍有人喜欢吃屎，确实管不着别人的事儿"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1044500015756959744",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974596157251587",
+              "name": "Government/Education"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974597226729473",
+              "name": "Non-profit - Government/Education"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "description": "Global conversation about the United Nations and all related efforts.",
+              "id": "10044311823",
+              "name": "United Nations"
+            }
+          },
+          {
+            "domain": {
+              "description": "A section of a government, like The Supreme Court",
+              "id": "88",
+              "name": "Political Body"
+            },
+            "entity": {
+              "description": "Global conversation about the United Nations and all related efforts.",
+              "id": "10044311823",
+              "name": "United Nations"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Global conversation about the United Nations and all related efforts.",
+              "id": "10044311823",
+              "name": "United Nations"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Political Body",
+              "id": "1068583660914266113",
+              "name": "Government institutions"
+            }
+          }
+        ],
+        "conversation_id": "2094223944505024697",
+        "created_at": "2026-08-31T09:27:26.000Z",
+        "display_text_range": [
+          12,
+          288
+        ],
+        "edit_controls": {
+          "editable_until": "2026-08-31T10:27:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2094356377066221833"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1907385178684588032",
+              "start": 0,
+              "username": "cyrnosofia"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2094356377066221833",
+        "in_reply_to_user_id": "1907385178684588032",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2726,
+          "like_count": 13,
+          "quote_count": 1,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2094223944505024697",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@cyrnosofia I genuinely find it fucking hilarious. Plenty of idiots were saying decades ago—even over a century ago—that China was going to collapse. Yet here we are, still standing, and now one of the five permanent members of the UN Security Council and one of the world’s major powers."
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-09-26T11:19:31.000Z",
+        "description": "Anime|Minecraft|GirlsBand|Game|Journey|NaturalScience|InformationTech|Aerospace|AmongUs|Magical Girl Witch Trials|Plants vs. Zombies",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "mail.shungleemain.com",
+                "end": 23,
+                "expanded_url": "https://mail.shungleemain.com/",
+                "start": 0,
+                "url": "https://t.co/t6gS8jViy0"
+              }
+            ]
+          }
+        },
+        "id": "1839263401845075974",
+        "is_identity_verified": false,
+        "location": "Neoaurorium City",
+        "most_recent_tweet_id": "2109560433065730374",
+        "name": "𝓶𝓸𝓻𝓽𝓲𝓼ですわ",
+        "pinned_tweet_id": "2089409688328884515",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1839263401845075974/1738872464",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1971955303194546176/7EbSCYUF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2733,
+          "following_count": 4250,
+          "like_count": 91537,
+          "listed_count": 15,
+          "media_count": 741,
+          "tweet_count": 26781
+        },
+        "url": "https://t.co/t6gS8jViy0",
+        "username": "0Yowlry",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-09-25T08:13:04.000Z",
+        "description": "☹️",
+        "id": "1044500015756959744",
+        "is_identity_verified": false,
+        "location": "Kepler-22b",
+        "most_recent_tweet_id": "2109382813967589537",
+        "name": "K' ",
+        "pinned_tweet_id": "1584246847756828673",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1044500015756959744/1759221188",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102502625157779456/1khv0j0J_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 22,
+          "following_count": 610,
+          "like_count": 10880,
+          "listed_count": 0,
+          "media_count": 10,
+          "tweet_count": 1343
+        },
+        "url": "",
+        "username": "KDash_KD0063",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-09-06T04:09:04.000Z",
+        "description": "🍊 あぁ 闇はただ純粋で | \n🚼🔑裏: @AmmieColl84391 / 🌠サブ: @AuroraYume (フォロー大歓迎) | 💼 Speaker of the Parliament of @enchenia | 💕 @Chiyorin0908",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 36,
+                "start": 21,
+                "username": "AmmieColl84391"
+              },
+              {
+                "end": 55,
+                "start": 44,
+                "username": "AuroraYume"
+              },
+              {
+                "end": 108,
+                "start": 99,
+                "username": "enchenia"
+              },
+              {
+                "end": 126,
+                "start": 113,
+                "username": "Chiyorin0908"
+              }
+            ]
+          }
+        },
+        "id": "1699273459325390848",
+        "is_identity_verified": false,
+        "location": "Japan",
+        "most_recent_tweet_id": "2109550624232865991",
+        "name": "Luke 鈴木 さくらみ⛩️",
+        "pinned_tweet_id": "1991375034833883218",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1699273459325390848/1738540793",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2036740912668389376/LWPePSYk_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3853,
+          "following_count": 4441,
+          "like_count": 55058,
+          "listed_count": 20,
+          "media_count": 667,
+          "tweet_count": 13492
+        },
+        "url": "",
+        "username": "DurantRaym93677",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-04-02T10:50:50.000Z",
+        "description": "informática y filosofía | Lógico | Intento de matemático puro. {Católico} 🇪🇺🇻🇦 — Lo que publico suele ser lo que estoy leyendo.",
+        "id": "1907385178684588032",
+        "is_identity_verified": false,
+        "location": "Regne de València, Espanya",
+        "most_recent_tweet_id": "2109560218237477055",
+        "name": "꥟ ENTELECHEIA ꥟",
+        "pinned_tweet_id": "1918899841964327362",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1907385178684588032/1746331022",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097640832861884416/-bPj8Wdn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5267,
+          "following_count": 1662,
+          "like_count": 82043,
+          "listed_count": 20,
+          "media_count": 5047,
+          "tweet_count": 21110
+        },
+        "url": "",
+        "username": "cyrnosofia",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,416 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1839263401845075974",
+    "conversation_id": "2123329128334344515",
+    "created_at": "2026-11-19T23:15:29.000Z",
+    "display_text_range": [
+      10,
+      33
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-20T00:15:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123555794092539915"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1247054463329656832",
+          "start": 0,
+          "username": "quasarne"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "x.com/0Yowlry/status…",
+          "end": 33,
+          "expanded_url": "https://x.com/0Yowlry/status/2123264445426372685",
+          "start": 10,
+          "url": "https://t.co/dcjWR3m8PS"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123555794092539915",
+    "in_reply_to_user_id": "1247054463329656832",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123264445426372685",
+        "type": "quoted"
+      },
+      {
+        "id": "2123329128334344515",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@quasarne https://t.co/dcjWR3m8PS"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1168,
+        "media_key": "3_2123329122080595968",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXeUli7bIAAxdxW.jpg",
+        "width": 1168
+      },
+      {
+        "height": 859,
+        "media_key": "3_2123264208515301376",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXdZjFDbAAAZy89.jpg",
+        "width": 1474
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1839263401845075974",
+        "conversation_id": "2123329128334344515",
+        "created_at": "2026-11-19T23:15:29.000Z",
+        "display_text_range": [
+          10,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T00:15:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123555794092539915"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1247054463329656832",
+              "start": 0,
+              "username": "quasarne"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "x.com/0Yowlry/status…",
+              "end": 33,
+              "expanded_url": "https://x.com/0Yowlry/status/2123264445426372685",
+              "start": 10,
+              "url": "https://t.co/dcjWR3m8PS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123555794092539915",
+        "in_reply_to_user_id": "1247054463329656832",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123264445426372685",
+            "type": "quoted"
+          },
+          {
+            "id": "2123329128334344515",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@quasarne https://t.co/dcjWR3m8PS"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123329122080595968"
+          ]
+        },
+        "author_id": "1247054463329656832",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026378521",
+              "name": "Google "
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1395474411180892160",
+              "name": "Google brand conversation"
+            }
+          }
+        ],
+        "conversation_id": "2123329128334344515",
+        "created_at": "2026-11-19T08:14:48.000Z",
+        "display_text_range": [
+          0,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T09:14:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123329128334344515"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/XMNvyKYdNP",
+              "end": 57,
+              "expanded_url": "https://x.com/quasarne/status/2123329128334344515/photo/1",
+              "media_key": "3_2123329122080595968",
+              "start": 34,
+              "url": "https://t.co/XMNvyKYdNP"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123329128334344515",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123329122080595968"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1239,
+          "like_count": 26,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "何意味，Google把Gemini 4改名了吗？我的Argon呢？ https://t.co/XMNvyKYdNP"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123264208515301376"
+          ]
+        },
+        "author_id": "1839263401845075974",
+        "conversation_id": "2123264445426372685",
+        "created_at": "2026-11-19T03:57:46.000Z",
+        "display_text_range": [
+          0,
+          56
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T04:57:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123264445426372685"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/gBCc04xVGf",
+              "end": 80,
+              "expanded_url": "https://x.com/0Yowlry/status/2123264445426372685/photo/1",
+              "media_key": "3_2123264208515301376",
+              "start": 57,
+              "url": "https://t.co/gBCc04xVGf"
+            },
+            {
+              "display_url": "x.com/0Yowlry/status…",
+              "end": 104,
+              "expanded_url": "https://twitter.com/0Yowlry/status/2121257343371690460",
+              "start": 81,
+              "url": "https://t.co/yYRO3cTjgp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123264445426372685",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123264208515301376"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 589,
+          "like_count": 24,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121257343371690460",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "Gemini 又新出了一个模型叫 4Neon，应该是介于轻量 4Hydrogen 和重型 4Carbon 之间的 https://t.co/gBCc04xVGf https://t.co/yYRO3cTjgp"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-09-26T11:19:31.000Z",
+        "description": "Anime | Minecraft | GirlsBand | Game | NaturalScience | InfoTech | Journey | Aerospace | Plants vs. Zombies | Magical Girl Witch Trials | AmongUs",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "discord.gg/hVAh6DqcSt",
+                "end": 23,
+                "expanded_url": "https://discord.gg/hVAh6DqcSt",
+                "start": 0,
+                "url": "https://t.co/ZSXFRxfEp4"
+              }
+            ]
+          }
+        },
+        "id": "1839263401845075974",
+        "is_identity_verified": false,
+        "location": "Neoaurorium City",
+        "most_recent_tweet_id": "2123555794092539915",
+        "name": "𝓶𝓸𝓻𝓽𝓲𝓼ちゃんですわ",
+        "pinned_tweet_id": "2089409688328884515",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1839263401845075974/1738872464",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1971955303194546176/7EbSCYUF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2779,
+          "following_count": 4414,
+          "like_count": 98412,
+          "listed_count": 13,
+          "media_count": 849,
+          "tweet_count": 28997
+        },
+        "url": "https://t.co/ZSXFRxfEp4",
+        "username": "0Yowlry",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-04-06T07:01:04.000Z",
+        "description": "🏳️‍🌈extraSAD 中抑中焦｜想留德｜Wikipedist｜數碼/科幻/政治/Splatoon｜绝望商科牲｜🌐漢 (吳&普)/Eng (雅思刷新中)/Deu 在学｜QQ空间 🌹\n🟡里 ｜Ⓐ @jongenkim｜YAA @kyrinxo\n自介@亮點｜观察人类中",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 108,
+                "start": 98,
+                "username": "jongenkim"
+              },
+              {
+                "end": 121,
+                "start": 113,
+                "username": "kyrinxo"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/quasarne",
+                "end": 23,
+                "expanded_url": "http://t.me/quasarne",
+                "start": 0,
+                "url": "https://t.co/WxM49mywAo"
+              }
+            ]
+          }
+        },
+        "id": "1247054463329656832",
+        "is_identity_verified": false,
+        "location": "北京市西城区长安街174号",
+        "most_recent_tweet_id": "2123502508010246582",
+        "name": "неⒶστήρ 星ない",
+        "pinned_tweet_id": "2105298893189870001",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1247054463329656832/1793555816",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101611099238158336/H-lUo0Nz_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1733,
+          "following_count": 1152,
+          "like_count": 95929,
+          "listed_count": 6,
+          "media_count": 2197,
+          "tweet_count": 26162
+        },
+        "url": "https://t.co/WxM49mywAo",
+        "username": "quasarne",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

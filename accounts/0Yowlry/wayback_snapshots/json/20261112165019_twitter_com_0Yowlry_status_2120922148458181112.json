@@ -1,0 +1,193 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1839263401845075974",
+    "conversation_id": "1912884867475669379",
+    "created_at": "2026-11-12T16:50:19.000Z",
+    "display_text_range": [
+      12,
+      24
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-12T17:50:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120922148458181112"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1664188234015059968",
+          "start": 0,
+          "username": "diormywhoo"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120922148458181112",
+    "in_reply_to_user_id": "1664188234015059968",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "1912884867475669379",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@diormywhoo QQ空间、日记这些也一样"
+  },
+  "errors": [
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [1912884867475669379].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "1912884867475669379",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "1912884867475669379"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1839263401845075974",
+        "conversation_id": "1912884867475669379",
+        "created_at": "2026-11-12T16:50:19.000Z",
+        "display_text_range": [
+          12,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T17:50:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120922148458181112"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1664188234015059968",
+              "start": 0,
+              "username": "diormywhoo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120922148458181112",
+        "in_reply_to_user_id": "1664188234015059968",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1912884867475669379",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@diormywhoo QQ空间、日记这些也一样"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-09-26T11:19:31.000Z",
+        "description": "Anime | Minecraft | GirlsBand | Game | NaturalScience | InfoTech | Journey | Aerospace | Plants vs. Zombies | Magical Girl Witch Trials | AmongUs",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "discord.gg/hVAh6DqcSt",
+                "end": 23,
+                "expanded_url": "https://discord.gg/hVAh6DqcSt",
+                "start": 0,
+                "url": "https://t.co/ZSXFRxfEp4"
+              }
+            ]
+          }
+        },
+        "id": "1839263401845075974",
+        "is_identity_verified": false,
+        "location": "Neoaurorium City",
+        "most_recent_tweet_id": "2120922148458181112",
+        "name": "𝓶𝓸𝓻𝓽𝓲𝓼ちゃんですわ",
+        "pinned_tweet_id": "2089409688328884515",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1839263401845075974/1738872464",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1971955303194546176/7EbSCYUF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2769,
+          "following_count": 4366,
+          "like_count": 97429,
+          "listed_count": 13,
+          "media_count": 834,
+          "tweet_count": 28695
+        },
+        "url": "https://t.co/ZSXFRxfEp4",
+        "username": "0Yowlry",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-06-01T08:33:06.000Z",
+        "description": "真理と相反する条理に従服姿勢",
+        "id": "1664188234015059968",
+        "is_identity_verified": false,
+        "location": "Colorado, USA",
+        "most_recent_tweet_id": "2115296092858601641",
+        "name": "君ノ瞳ニ恋シテル",
+        "pinned_tweet_id": "1912884867475669379",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1664188234015059968/1793174320",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115471321421565953/Fo64NvCD_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 381,
+          "following_count": 1369,
+          "like_count": 157897,
+          "listed_count": 1,
+          "media_count": 196,
+          "tweet_count": 28807
+        },
+        "url": "",
+        "username": "diormywhoo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

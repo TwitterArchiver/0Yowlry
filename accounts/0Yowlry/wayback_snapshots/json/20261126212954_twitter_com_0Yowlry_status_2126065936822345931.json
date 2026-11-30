@@ -1,0 +1,373 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1839263401845075974",
+    "conversation_id": "2125936577084039541",
+    "created_at": "2026-11-26T21:29:54.000Z",
+    "display_text_range": [
+      10,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T22:29:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126065936822345931"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1934663702349017088",
+          "start": 0,
+          "username": "ally37to"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126065936822345931",
+    "in_reply_to_user_id": "1934663702349017088",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125936577084039541",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ally37to 就是好玩呀"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 611,
+        "media_key": "3_2125936545169588224",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYDYBi3awAAxcFr.jpg",
+        "width": 454
+      },
+      {
+        "height": 716,
+        "media_key": "3_2125936553612750848",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYDYCCUbMAA1KCN.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1504,
+        "media_key": "3_2125936563679100928",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYDYCn0bgAAKx3q.jpg",
+        "width": 1076
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1839263401845075974",
+        "conversation_id": "2125936577084039541",
+        "created_at": "2026-11-26T21:29:54.000Z",
+        "display_text_range": [
+          10,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T22:29:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126065936822345931"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1934663702349017088",
+              "start": 0,
+              "username": "ally37to"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126065936822345931",
+        "in_reply_to_user_id": "1934663702349017088",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125936577084039541",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ally37to 就是好玩呀"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125936545169588224",
+            "3_2125936553612750848",
+            "3_2125936563679100928"
+          ]
+        },
+        "author_id": "1934663702349017088",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to Banks, Credit cards, Insurance, Investments, Stocks ",
+              "id": "1557696848252391426",
+              "name": "Financial Services Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "1139229087682068480",
+              "name": "Tether cryptocurrency"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cryptocurrency",
+              "id": "913142676819648512",
+              "name": "Cryptocurrencies"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1139229087682068480",
+              "name": "Tether cryptocurrency"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1484181943616884743",
+              "name": "Cryptocoins"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cryptocurrency",
+              "id": "1492162686204854274",
+              "name": "Digital assets & cryptocurrency"
+            }
+          }
+        ],
+        "conversation_id": "2125936577084039541",
+        "created_at": "2026-11-26T12:55:52.000Z",
+        "display_text_range": [
+          0,
+          59
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T13:55:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125936577084039541"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/az7U3utswr",
+              "end": 83,
+              "expanded_url": "https://x.com/ally37to/status/2125936577084039541/photo/1",
+              "media_key": "3_2125936545169588224",
+              "start": 60,
+              "url": "https://t.co/az7U3utswr"
+            },
+            {
+              "display_url": "pic.x.com/az7U3utswr",
+              "end": 83,
+              "expanded_url": "https://x.com/ally37to/status/2125936577084039541/photo/2",
+              "media_key": "3_2125936553612750848",
+              "start": 60,
+              "url": "https://t.co/az7U3utswr"
+            },
+            {
+              "display_url": "pic.x.com/az7U3utswr",
+              "end": 83,
+              "expanded_url": "https://x.com/ally37to/status/2125936577084039541/photo/3",
+              "media_key": "3_2125936563679100928",
+              "start": 60,
+              "url": "https://t.co/az7U3utswr"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125936577084039541",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125936545169588224"
+          },
+          {
+            "media_key": "3_2125936553612750848"
+          },
+          {
+            "media_key": "3_2125936563679100928"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "为什么会有人为岛娘哭啊，但凡稍微翻一下她推文都能感受到一种扑面而来的傲慢和虚伪吧？你们手上有100k的usdt吗就哭。\n\n一个三十多岁饱经社会冷暖、该玩的都玩过经历过了的成年人，竟有人觉得她真的会整夜整夜地“解离”？Kimi的HR再傻也不会招一个精神病进公司，他是要负责的啊。整天装出一幅病弱的姿态，跟唐毓文炒作，发现势头不对又一秒跟唐毓文切割，还玩一手藕断丝连进退有度，这手段完全就是一个心智正常的成年人。在坦诚这一点上她连唐毓文都比不过，她只是享受被关注的感觉，以她的傲慢完全能说得出“替我哭，你们也配？”这种话，还在为她哭的拜托你们都清醒点吧。性别就只是性别，身份认同就只是身份认同，人家精彩的人生不会分给你们半点，把自己代入进去入脑成为狂热粉丝替偶像不值的人这辈子才是有了。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 96,
+          "impression_count": 62832,
+          "like_count": 589,
+          "quote_count": 14,
+          "reply_count": 42,
+          "retweet_count": 36
+        },
+        "reply_settings": "everyone",
+        "text": "为什么会有人为岛娘哭啊，但凡稍微翻一下她推文都能感受到一种扑面而来的傲慢和虚伪吧？你们手上有100k的usdt吗就哭。 https://t.co/az7U3utswr"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-09-26T11:19:31.000Z",
+        "description": "Anime | Minecraft | GirlsBand | Game | NaturalScience | InfoTech | Journey | Aerospace | Plants vs. Zombies | Magical Girl Witch Trials | AmongUs",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "discord.gg/hVAh6DqcSt",
+                "end": 23,
+                "expanded_url": "https://discord.gg/hVAh6DqcSt",
+                "start": 0,
+                "url": "https://t.co/ZSXFRxfEp4"
+              }
+            ]
+          }
+        },
+        "id": "1839263401845075974",
+        "is_identity_verified": false,
+        "location": "Neoaurorium City",
+        "most_recent_tweet_id": "2126065936822345931",
+        "name": "𝓶𝓸𝓻𝓽𝓲𝓼ちゃんですわ",
+        "pinned_tweet_id": "2089409688328884515",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1839263401845075974/1738872464",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1971955303194546176/7EbSCYUF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2774,
+          "following_count": 4450,
+          "like_count": 100328,
+          "listed_count": 13,
+          "media_count": 872,
+          "tweet_count": 29588
+        },
+        "url": "https://t.co/ZSXFRxfEp4",
+        "username": "0Yowlry",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-16T17:25:59.000Z",
+        "description": "因你而在的故事。",
+        "id": "1934663702349017088",
+        "is_identity_verified": false,
+        "location": "Beijing/Tianjin, CN",
+        "most_recent_tweet_id": "2125977867712631219",
+        "name": "Ally",
+        "pinned_tweet_id": "2115996780135579957",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934663702349017088/1787260514",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2074762557500633088/Vs0HWhgm_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1545,
+          "following_count": 98,
+          "like_count": 2213,
+          "listed_count": 1,
+          "media_count": 53,
+          "tweet_count": 806
+        },
+        "url": "",
+        "username": "ally37to",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

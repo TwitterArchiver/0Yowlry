@@ -1,0 +1,366 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2118733199694004224"
+      ],
+      "media_source_tweet_id": [
+        "2118733265372860826"
+      ]
+    },
+    "author_id": "1839263401845075974",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1838998617064878080",
+          "name": "developers"
+        }
+      }
+    ],
+    "conversation_id": "2120231958097920388",
+    "created_at": "2026-11-10T19:07:45.000Z",
+    "display_text_range": [
+      0,
+      70
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T20:07:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120231958097920388"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2786081990",
+          "start": 3,
+          "username": "jamesonhodge"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/ISe9IKGEsO",
+          "end": 70,
+          "expanded_url": "https://x.com/jamesonhodge/status/2118733265372860826/video/1",
+          "media_key": "13_2118733199694004224",
+          "start": 47,
+          "url": "https://t.co/ISe9IKGEsO"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120231958097920388",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "13_2118733199694004224"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 5014
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118733265372860826",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @jamesonhodge: I only make serious software https://t.co/ISe9IKGEsO"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 38608,
+        "height": 996,
+        "media_key": "13_2118733199694004224",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2118733199694004224/img/e1i7UYNwV6tc9HLv.jpg",
+        "public_metrics": {
+          "view_count": 1135228
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118733199694004224/vid/avc1/320x442/ce4-Ve6NldFUQAXK.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118733199694004224/vid/avc1/480x664/qGw8prGZwqfiOK_2.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118733199694004224/vid/avc1/720x996/8PJnVaXFMhoGNAB-.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2118733199694004224/pl/J_4vRNR8Y8tt2kv0.m3u8?v=cfc"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2118733199694004224"
+          ],
+          "media_source_tweet_id": [
+            "2118733265372860826"
+          ]
+        },
+        "author_id": "1839263401845075974",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1838998617064878080",
+              "name": "developers"
+            }
+          }
+        ],
+        "conversation_id": "2120231958097920388",
+        "created_at": "2026-11-10T19:07:45.000Z",
+        "display_text_range": [
+          0,
+          70
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T20:07:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120231958097920388"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2786081990",
+              "start": 3,
+              "username": "jamesonhodge"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/ISe9IKGEsO",
+              "end": 70,
+              "expanded_url": "https://x.com/jamesonhodge/status/2118733265372860826/video/1",
+              "media_key": "13_2118733199694004224",
+              "start": 47,
+              "url": "https://t.co/ISe9IKGEsO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120231958097920388",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2118733199694004224"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 5014
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118733265372860826",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @jamesonhodge: I only make serious software https://t.co/ISe9IKGEsO"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2118733199694004224"
+          ]
+        },
+        "author_id": "2786081990",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1838998617064878080",
+              "name": "developers"
+            }
+          }
+        ],
+        "conversation_id": "2118733265372860826",
+        "created_at": "2026-11-06T15:52:29.000Z",
+        "display_text_range": [
+          0,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T16:52:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118733265372860826"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ISe9IKGEsO",
+              "end": 52,
+              "expanded_url": "https://x.com/jamesonhodge/status/2118733265372860826/video/1",
+              "media_key": "13_2118733199694004224",
+              "start": 29,
+              "url": "https://t.co/ISe9IKGEsO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118733265372860826",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2118733199694004224"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 16005,
+          "impression_count": 4256984,
+          "like_count": 44892,
+          "quote_count": 807,
+          "reply_count": 588,
+          "retweet_count": 5014
+        },
+        "reply_settings": "everyone",
+        "text": "I only make serious software https://t.co/ISe9IKGEsO"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-09-26T11:19:31.000Z",
+        "description": "Anime | Minecraft | GirlsBand | Game | NaturalScience | InfoTech | Journey | Aerospace | Plants vs. Zombies | Magical Girl Witch Trials | AmongUs",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "discord.gg/hVAh6DqcSt",
+                "end": 23,
+                "expanded_url": "https://discord.gg/hVAh6DqcSt",
+                "start": 0,
+                "url": "https://t.co/ZSXFRxfEp4"
+              }
+            ]
+          }
+        },
+        "id": "1839263401845075974",
+        "is_identity_verified": false,
+        "location": "Neoaurorium City",
+        "most_recent_tweet_id": "2120231958097920388",
+        "name": "𝓶𝓸𝓻𝓽𝓲𝓼ちゃんですわ",
+        "pinned_tweet_id": "2089409688328884515",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1839263401845075974/1738872464",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1971955303194546176/7EbSCYUF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2761,
+          "following_count": 4351,
+          "like_count": 97128,
+          "listed_count": 13,
+          "media_count": 830,
+          "tweet_count": 28601
+        },
+        "url": "https://t.co/ZSXFRxfEp4",
+        "username": "0Yowlry",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2014-09-02T14:24:19.000Z",
+        "description": "swe, music, games",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "jamesonhodge.com",
+                "end": 23,
+                "expanded_url": "https://jamesonhodge.com",
+                "start": 0,
+                "url": "https://t.co/ijHu3GxIwT"
+              }
+            ]
+          }
+        },
+        "id": "2786081990",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120225923584983277",
+        "name": "Jameson Hodge",
+        "pinned_tweet_id": "2118733265372860826",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2786081990/1715116904",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1942911942575738881/QtQy6v75_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11263,
+          "following_count": 637,
+          "like_count": 7958,
+          "listed_count": 47,
+          "media_count": 91,
+          "tweet_count": 937
+        },
+        "url": "https://t.co/ijHu3GxIwT",
+        "username": "jamesonhodge",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,461 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1839263401845075974",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "id": "781974596752842752",
+          "name": "Services"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10027232467",
+          "name": "Microsoft"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "10027232467",
+          "name": "Microsoft"
+        }
+      }
+    ],
+    "conversation_id": "2109207418345488753",
+    "created_at": "2026-10-12T17:32:38.000Z",
+    "display_text_range": [
+      34,
+      46
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-12T18:32:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109698771160531358"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1344658586656329730",
+          "start": 0,
+          "username": "IkkyuZwei"
+        },
+        {
+          "end": 27,
+          "id": "1915099918189867008",
+          "start": 11,
+          "username": "0721SenrenBanka"
+        },
+        {
+          "end": 33,
+          "id": "1720665183188922368",
+          "start": 28,
+          "username": "grok"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109698771160531358",
+    "in_reply_to_user_id": "1344658586656329730",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109438562232099175",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@IkkyuZwei @0721SenrenBanka @grok Microsoft最严重"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1839263401845075974",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10027232467",
+              "name": "Microsoft"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10027232467",
+              "name": "Microsoft"
+            }
+          }
+        ],
+        "conversation_id": "2109207418345488753",
+        "created_at": "2026-10-12T17:32:38.000Z",
+        "display_text_range": [
+          34,
+          46
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T18:32:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109698771160531358"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1344658586656329730",
+              "start": 0,
+              "username": "IkkyuZwei"
+            },
+            {
+              "end": 27,
+              "id": "1915099918189867008",
+              "start": 11,
+              "username": "0721SenrenBanka"
+            },
+            {
+              "end": 33,
+              "id": "1720665183188922368",
+              "start": 28,
+              "username": "grok"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109698771160531358",
+        "in_reply_to_user_id": "1344658586656329730",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109438562232099175",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@IkkyuZwei @0721SenrenBanka @grok Microsoft最严重"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1344658586656329730",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026738409",
+              "name": "Sony"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026738409",
+              "name": "Sony"
+            }
+          }
+        ],
+        "conversation_id": "2109207418345488753",
+        "created_at": "2026-10-12T00:18:39.000Z",
+        "display_text_range": [
+          32,
+          96
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T01:18:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109438562232099175"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1915099918189867008",
+              "start": 0,
+              "username": "0721SenrenBanka"
+            },
+            {
+              "end": 25,
+              "id": "1839263401845075974",
+              "start": 17,
+              "username": "0Yowlry"
+            },
+            {
+              "end": 31,
+              "id": "1720665183188922368",
+              "start": 26,
+              "username": "grok"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109438562232099175",
+        "in_reply_to_user_id": "1915099918189867008",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 29,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109342504244183180",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@0721SenrenBanka @0Yowlry @grok 似乎 Alphabet 也患了大公司病\n各子公司、各部門各自為政\n不整合資源和技術, 甚至派系鬥爭\nSony 前車可鑑🤷🏻‍♂️"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-09-26T11:19:31.000Z",
+        "description": "Anime|Minecraft|GirlsBand|Game|Journey|NaturalScience|InformationTech|Aerospace|AmongUs|Magical Girl Witch Trials|Plants vs. Zombies",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "mail.shungleemain.com",
+                "end": 23,
+                "expanded_url": "https://mail.shungleemain.com/",
+                "start": 0,
+                "url": "https://t.co/t6gS8jViy0"
+              }
+            ]
+          }
+        },
+        "id": "1839263401845075974",
+        "is_identity_verified": false,
+        "location": "Neoaurorium City",
+        "most_recent_tweet_id": "2109698771160531358",
+        "name": "𝓶𝓸𝓻𝓽𝓲𝓼ですわ",
+        "pinned_tweet_id": "2089409688328884515",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1839263401845075974/1738872464",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1971955303194546176/7EbSCYUF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2732,
+          "following_count": 4249,
+          "like_count": 91572,
+          "listed_count": 15,
+          "media_count": 741,
+          "tweet_count": 26793
+        },
+        "url": "https://t.co/t6gS8jViy0",
+        "username": "0Yowlry",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-12-31T14:56:15.000Z",
+        "description": "令 和 時 代 ノ 零 和 遊 戯 🎮\n前世 → (☠️)@IkkyuZeno\n\n無性愛Cis♂ (maybe Non-binary)│He/Him/His│你/他\n友🏳️‍🌈🏳️‍⚧️⚧🍥│社会人│左下│真・香港人🎗️\nゲーム│ガジェット│政治│哲学│他\n#StandWithUkraine🇺🇦",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 146,
+                "start": 129,
+                "tag": "StandWithUkraine"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 39,
+                "start": 29,
+                "username": "IkkyuZeno"
+              }
+            ]
+          }
+        },
+        "id": "1344658586656329730",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2109652146023206928",
+        "name": "川和・一休芝諾【鍵政垢🎗️】",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1344658586656329730/1771253709",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106217491253084160/f0jxOf5l_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 210,
+          "following_count": 891,
+          "like_count": 13420,
+          "listed_count": 0,
+          "media_count": 190,
+          "tweet_count": 1782
+        },
+        "url": "",
+        "username": "IkkyuZwei",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-04-23T17:46:36.000Z",
+        "description": "🤓\n\n這是小號\n\n你知道得",
+        "id": "1915099918189867008",
+        "is_identity_verified": false,
+        "location": "Pasir Ris",
+        "most_recent_tweet_id": "2109537127918957023",
+        "name": "叢雨",
+        "pinned_tweet_id": "1916927605779165208",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1915100316514619392/lpC36_36_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 666,
+          "following_count": 1177,
+          "like_count": 22011,
+          "listed_count": 3,
+          "media_count": 20,
+          "tweet_count": 5404
+        },
+        "url": "",
+        "username": "0721SenrenBanka",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/2108973816865067008/eES3dbLy_bigger.jpg",
+          "description": "SpaceX Super Intelligence",
+          "url": "https://twitter.com/SpaceXSI",
+          "user_id": [
+            "1661523610111193088"
+          ]
+        },
+        "created_at": "2023-11-04T04:52:34.000Z",
+        "description": "@grok it",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 5,
+                "start": 0,
+                "username": "grok"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "grok.com/download",
+                "end": 23,
+                "expanded_url": "http://grok.com/download",
+                "start": 0,
+                "url": "https://t.co/fqNKQSjjG9"
+              }
+            ]
+          }
+        },
+        "id": "1720665183188922368",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109698787530744020",
+        "name": "Grok",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720665183188922368/1778202520",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2057885623374290944/lmj0pawP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9157169,
+          "following_count": 4,
+          "like_count": 145,
+          "listed_count": 7787,
+          "media_count": 4003757,
+          "tweet_count": 140523367
+        },
+        "url": "https://t.co/fqNKQSjjG9",
+        "username": "grok",
+        "verified": true,
+        "verified_type": "business"
+      }
+    ]
+  }
+}

@@ -1,0 +1,471 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1839263401845075974",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "id": "781974596752842752",
+          "name": "Services"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "description": "pixiv",
+          "id": "1038127846168780800",
+          "name": "pixiv (ピクシブ)"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "pixiv",
+          "id": "1038127846168780800",
+          "name": "pixiv (ピクシブ)"
+        }
+      },
+      {
+        "domain": {
+          "description": "for individual and types of technology, e.g., food technology, 3D printing",
+          "id": "165",
+          "name": "Technology"
+        },
+        "entity": {
+          "id": "1196446161223028736",
+          "name": "Social media"
+        }
+      },
+      {
+        "domain": {
+          "description": "A genre for books, like Fiction",
+          "id": "85",
+          "name": "Book Genre"
+        },
+        "entity": {
+          "description": "Comics",
+          "id": "847521144173350912",
+          "name": "Comics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "839544274442051584",
+          "name": "Entertainment"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Comics",
+          "id": "847521144173350912",
+          "name": "Comics"
+        }
+      }
+    ],
+    "conversation_id": "2116760066758263115",
+    "created_at": "2026-11-01T05:11:42.000Z",
+    "display_text_range": [
+      0,
+      149
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-01T06:11:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2116760066758263115"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/notrealnatsume…",
+          "end": 173,
+          "expanded_url": "https://twitter.com/notrealnatsume/status/2116139034355679578",
+          "start": 150,
+          "url": "https://t.co/mDiff8Ntfo"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116760066758263115",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 1,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116139034355679578",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "2020年澳洲封杀大量动漫(其中较知名的包括 游戏人生,刀剑神域,我的妹妹哪有这么可爱,哥布林杀手,异界少女召唤术)与所有同人漫画和里番.且任何被主观认为有擦边主观认为年龄偏小的动漫人物图片保存的相册或只是观看即构成犯罪,最高面临15年监禁.已有很多因在推特/Pixiv保存画师作品被警方扣押的案例 https://t.co/mDiff8Ntfo"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 825,
+        "media_key": "3_2116138752548675584",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV4I-9EaIAAJcua.png",
+        "width": 737
+      },
+      {
+        "height": 722,
+        "media_key": "3_2116138752552955904",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV4I-9FbcAAKV92.png",
+        "width": 788
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1839263401845075974",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "description": "pixiv",
+              "id": "1038127846168780800",
+              "name": "pixiv (ピクシブ)"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "pixiv",
+              "id": "1038127846168780800",
+              "name": "pixiv (ピクシブ)"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "id": "1196446161223028736",
+              "name": "Social media"
+            }
+          },
+          {
+            "domain": {
+              "description": "A genre for books, like Fiction",
+              "id": "85",
+              "name": "Book Genre"
+            },
+            "entity": {
+              "description": "Comics",
+              "id": "847521144173350912",
+              "name": "Comics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839544274442051584",
+              "name": "Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Comics",
+              "id": "847521144173350912",
+              "name": "Comics"
+            }
+          }
+        ],
+        "conversation_id": "2116760066758263115",
+        "created_at": "2026-11-01T05:11:42.000Z",
+        "display_text_range": [
+          0,
+          149
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T06:11:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116760066758263115"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/notrealnatsume…",
+              "end": 173,
+              "expanded_url": "https://twitter.com/notrealnatsume/status/2116139034355679578",
+              "start": 150,
+              "url": "https://t.co/mDiff8Ntfo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116760066758263115",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116139034355679578",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "2020年澳洲封杀大量动漫(其中较知名的包括 游戏人生,刀剑神域,我的妹妹哪有这么可爱,哥布林杀手,异界少女召唤术)与所有同人漫画和里番.且任何被主观认为有擦边主观认为年龄偏小的动漫人物图片保存的相册或只是观看即构成犯罪,最高面临15年监禁.已有很多因在推特/Pixiv保存画师作品被警方扣押的案例 https://t.co/mDiff8Ntfo"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116138752548675584",
+            "3_2116138752552955904"
+          ]
+        },
+        "author_id": "1978965126960287744",
+        "conversation_id": "2116139034355679578",
+        "created_at": "2026-10-30T12:03:56.000Z",
+        "display_text_range": [
+          0,
+          79
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T13:03:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116139034355679578"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/aY8IgOzE7p",
+              "end": 103,
+              "expanded_url": "https://x.com/notrealnatsume/status/2116139034355679578/photo/1",
+              "media_key": "3_2116138752548675584",
+              "start": 80,
+              "url": "https://t.co/aY8IgOzE7p"
+            },
+            {
+              "display_url": "pic.x.com/aY8IgOzE7p",
+              "end": 103,
+              "expanded_url": "https://x.com/notrealnatsume/status/2116139034355679578/photo/1",
+              "media_key": "3_2116138752552955904",
+              "start": 80,
+              "url": "https://t.co/aY8IgOzE7p"
+            },
+            {
+              "display_url": "x.com/notrealnatsume…",
+              "end": 127,
+              "expanded_url": "https://twitter.com/notrealnatsume/status/2116137448174731619",
+              "start": 104,
+              "url": "https://t.co/bJpsHZVwQf"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116139034355679578",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2116138752548675584"
+          },
+          {
+            "media_key": "3_2116138752552955904"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 38,
+          "like_count": 3,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116137448174731619",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "二轮测试, 唯一连CIVITAI都审查的国家只有澳大利亚和英国, 这两个地方的网络审查已经非常严峻且严重影响普通人的正常生活, 就连老挝和越南都可以正常访问. https://t.co/aY8IgOzE7p https://t.co/bJpsHZVwQf"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-09-26T11:19:31.000Z",
+        "description": "Anime | Minecraft | GirlsBand | Game | NaturalScience | InfoTech | Journey | Aerospace | Plants vs. Zombies | Magical Girl Witch Trials | AmongUs",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "discord.gg/hVAh6DqcSt",
+                "end": 23,
+                "expanded_url": "https://discord.gg/hVAh6DqcSt",
+                "start": 0,
+                "url": "https://t.co/ZSXFRxfEp4"
+              }
+            ]
+          }
+        },
+        "id": "1839263401845075974",
+        "is_identity_verified": false,
+        "location": "Neoaurorium City",
+        "most_recent_tweet_id": "2116760066758263115",
+        "name": "𝓶𝓸𝓻𝓽𝓲𝓼ちゃんですわ",
+        "pinned_tweet_id": "2089409688328884515",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1839263401845075974/1738872464",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1971955303194546176/7EbSCYUF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2746,
+          "following_count": 4299,
+          "like_count": 95057,
+          "listed_count": 13,
+          "media_count": 791,
+          "tweet_count": 27944
+        },
+        "url": "https://t.co/ZSXFRxfEp4",
+        "username": "0Yowlry",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-10-16T23:23:56.000Z",
+        "description": "",
+        "id": "1978965126960287744",
+        "is_identity_verified": false,
+        "location": "New Orleans, the South",
+        "most_recent_tweet_id": "2116752788315418886",
+        "name": "subnet",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1978965126960287744/1775390921",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2084170008100548608/i-WrRa6H_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 97,
+          "following_count": 115,
+          "like_count": 18815,
+          "listed_count": 0,
+          "media_count": 108,
+          "tweet_count": 2956
+        },
+        "url": "",
+        "username": "notrealnatsume",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

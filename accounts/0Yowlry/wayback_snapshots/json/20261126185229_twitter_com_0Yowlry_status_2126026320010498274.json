@@ -1,0 +1,288 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1839263401845075974",
+    "conversation_id": "2110217264675041731",
+    "created_at": "2026-11-26T18:52:29.000Z",
+    "display_text_range": [
+      17,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T19:52:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126026320010498274"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "888172653881638912",
+          "start": 0,
+          "username": "yovartija_nattv"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126026320010498274",
+    "in_reply_to_user_id": "888172653881638912",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110217264675041731",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "other",
+    "text": "@yovartija_nattv 明信片欸"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2304,
+        "media_key": "3_2110217143740661760",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUj_T9OaAAA23TX.jpg",
+        "width": 4096
+      },
+      {
+        "height": 2304,
+        "media_key": "3_2110217223134756864",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUj_Yk_bwAA8YLl.jpg",
+        "width": 4096
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1839263401845075974",
+        "conversation_id": "2110217264675041731",
+        "created_at": "2026-11-26T18:52:29.000Z",
+        "display_text_range": [
+          17,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T19:52:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126026320010498274"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "888172653881638912",
+              "start": 0,
+              "username": "yovartija_nattv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126026320010498274",
+        "in_reply_to_user_id": "888172653881638912",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110217264675041731",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "@yovartija_nattv 明信片欸"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2110217143740661760",
+            "3_2110217223134756864"
+          ]
+        },
+        "author_id": "888172653881638912",
+        "conversation_id": "2110217264675041731",
+        "created_at": "2026-10-14T03:52:56.000Z",
+        "display_text_range": [
+          0,
+          119
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T04:52:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110217264675041731"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/xbNGIyI5Nt",
+              "end": 143,
+              "expanded_url": "https://x.com/yovartija_nattv/status/2110217264675041731/photo/1",
+              "media_key": "3_2110217143740661760",
+              "start": 120,
+              "url": "https://t.co/xbNGIyI5Nt"
+            },
+            {
+              "display_url": "pic.x.com/xbNGIyI5Nt",
+              "end": 143,
+              "expanded_url": "https://x.com/yovartija_nattv/status/2110217264675041731/photo/2",
+              "media_key": "3_2110217223134756864",
+              "start": 120,
+              "url": "https://t.co/xbNGIyI5Nt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110217264675041731",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2110217143740661760"
+          },
+          {
+            "media_key": "3_2110217223134756864"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "hashtags": [
+              {
+                "end": 373,
+                "start": 368,
+                "tag": "UX18"
+              }
+            ]
+          },
+          "text": "拿我手上一张旧明信片测试了下Gemini 4.0 Argon的考据能力，我只能说非常无敌：\n这是一枚 1906年（日本明治39年）5月 由美国华盛顿州寄往日本滋贺县（旧近江国犬上郡）的明治时期旅美日侨跨国实寄邮政明信片（兼国际欠资邮品）。\n这件邮品不仅集齐了美国早期总统邮资片、美国国旗机盖戳、万国邮政联盟（UPU）欠资戳等邮政史要素，其背面的毛笔/钢笔手书信件更与正面的邮戳、转交商号严丝合缝地互证，生动还原了120年前日本“湖东移民”在美国西北深山林场务工的真实历史切片。\n以下从邮资片版式、邮政史与欠资戳记、日文尺牍全文释读、深层历史背景考证四个维度进行鉴定：\n一、 邮资片版式与基本定性\n * 邮资片名称：美国1902年版 1美分威廉·麦金莱（William McKinley）椭圆形邮资明信片（斯科特邮票目录编号：Scott #UX18）。\n * 版式特征：正面横置时，右上角（图中右下角）印有1901年9月遇刺身亡的美国第25任总统麦金莱侧面头像，环绕铭文 1843 - McKINLEY - 1901 及面值 POSTAGE ONE CENT.；左上角印有美国国徽白头海雕与星条盾徽，环绕 UNITED STATES OF AMERICA.；中央分隔线印有 POSTAL CARD. 及使用规范说明。\n二、 邮路轨迹与“20 CTMS”欠资戳考证（正面）\n1. 寄件人与收件人信息\n * 寄件人英文落款（写于中缝右侧）：\n   > from S. Kitagawa（寄件人：北川［名首字母S.］）\n   > c/o M. Furuya Co（由 M. Furuya Co.［古屋商店］转交）\n   > Tacoma Wash（华盛顿州塔科马市）\n   > P.O. Box 836 U.S.A.（美国第836号邮政信箱）\n   > \n * 收件人双语地址（写于中缝左侧及左上角）：\n   * 英文：Mr. T. [...] / c/o post office / Inukami / Omi / Japan（日本近江国犬上郡邮局转交 T. 先生收）。\n   * 日文（左上角毛笔加注，供日本国内投递员识别）：日本近江犬上郡 / 河瀬（或稲枝）郵便局...（今日本滋贺县彦根市南部一带）。\n2. 双重邮戳与邮路时间线\n * 手书日期：背面信末落款为 五月九日（5月9日）。\n * 始发局日戳（正面左下方）：加盖美国华盛顿州皮尔斯县小镇埃尔比（ELBE, WASH.）双圈带数字格（= 1 =）手工日戳，时间为 MAY 10 P.M. 1906（1906年5月10日下午）。\n * 中转局机盖戳（背面左下方）：明信片顺铁路运抵华盛顿州大港塔科马市，加盖塔科马邮局（TACOMA, WASH.）著名的“十三星美国国旗波浪纹机盖戳（American Flag Machine Cancel）”，时间为次日 MAY 11 4-PM 1906（1906年5月11日下午4时），随后装船横渡太平洋运往日本。\n3. 紫色“T / 20 CTMS”欠资戳的成因\n * 正面中央盖有醒目的紫色 T（法语 Taxe 缩写，万国邮政联盟通用的“欠资”标志）及 20 CTMS（20生丁，UPU国际邮政结算货币单位，1美分＝5生丁）印戳；国徽下方另有蓝色铅笔手写欠资标记及日本入境交换局（横滨或神户）加盖的黑色长方形检验/欠资副戳。\n * 欠资原因：\n   * 邮资不足：1906年美国国内明信片邮资为1美分，但根据万国邮政联盟（UPU）规定，寄往日本的国际明信片邮资为 2美分（10生丁），寄件人未补贴1美分邮票。\n   * 版面违规书写：在1907年10月罗马万国邮联大会放宽明信片正面书写规定之前，美国邮政严格要求正面中缝上方区域仅供加盖邮戳（明确印有 THE SPACE ABOVE IS RESERVED FOR POSTMARK. THE SPACE BELOW IS FOR THE ADDRESS ONLY.）。寄件人北川将四行英文回邮地址直接写在了禁写区，导致美国交换局按违规/欠资标准核定追缴 20生丁（到达日本后向收件人收取相应不足邮资）。\n三、 背面日文书信全文释读与翻译\n背面为典型的明治时期“候文（そうろうぶん）”毛笔尺牍，并在后半段夹杂了极具时代特色的片假名美式英语借词。自右向左逐列释读如下：\n【原文释读】（共24列）\n> 時下春暖之候ニ / 御座候處貴兄ニハ益々御 / 清健之段奉賀候 / 陳者久々御無音ニ / 打過候段平ニ御海 / 容被下度候 降而小生 / 事不相変無異消 / 光罷在候間乍他事 / 御休神被下度候 /\n> 就てハ小生事も今度 / 都合ニより表記の / 処へ転じ候間オ / ヒマもアレバ今後相変不 / 書面ニテ御通信ヲ / 乞ふ /\n> 又々面白イ事有バ / 御知らセ被下度候 / 居る処ハタコマより四十哩 / 田舎ナレドモ白人…… / ……ニ住テ居…… / 又面白イ事モ有レバ / 御知らセ申上候 /\n> 五月九日 / 北川生\n> \n【现代中文翻译】\n> 时值春暖之际，欣闻仁兄愈发康健，谨致贺忱。前此久疏问候，尚祈海涵。至于小弟我，一切如常、平安度日，虽属琐事，亦请兄台放心。\n> 此次小弟因情况变动，已转移至正面所写的地址处；兄台若有闲暇，今后仍望一如既往来信联络。\n> 此外，家乡若有任何趣事，烦请告知。我现在待的地方距离塔科马（Tacoma）有40英里，虽然是个乡下地方，但在白人……居住着…… 倘若我这边再有什么新鲜有趣的事，也会写信告诉您。\n> 五月九日　北川生\n>"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 6,
+          "impression_count": 2748,
+          "like_count": 45,
+          "quote_count": 1,
+          "reply_count": 7,
+          "retweet_count": 0
+        },
+        "reply_settings": "other",
+        "text": "拿我手上一张旧明信片测试了下Gemini 4.0 Argon的考据能力，我只能说非常无敌：\n这是一枚 1906年（日本明治39年）5月 由美国华盛顿州寄往日本滋贺县（旧近江国犬上郡）的明治时期旅美日侨跨国实寄邮政明信片（兼国际欠资邮品）。 https://t.co/xbNGIyI5Nt"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-09-26T11:19:31.000Z",
+        "description": "Anime | Minecraft | GirlsBand | Game | NaturalScience | InfoTech | Journey | Aerospace | Plants vs. Zombies | Magical Girl Witch Trials | AmongUs",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "discord.gg/hVAh6DqcSt",
+                "end": 23,
+                "expanded_url": "https://discord.gg/hVAh6DqcSt",
+                "start": 0,
+                "url": "https://t.co/ZSXFRxfEp4"
+              }
+            ]
+          }
+        },
+        "id": "1839263401845075974",
+        "is_identity_verified": false,
+        "location": "Neoaurorium City",
+        "most_recent_tweet_id": "2126026320010498274",
+        "name": "𝓶𝓸𝓻𝓽𝓲𝓼ちゃんですわ",
+        "pinned_tweet_id": "2089409688328884515",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1839263401845075974/1738872464",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1971955303194546176/7EbSCYUF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2777,
+          "following_count": 4442,
+          "like_count": 100117,
+          "listed_count": 13,
+          "media_count": 872,
+          "tweet_count": 29506
+        },
+        "url": "https://t.co/ZSXFRxfEp4",
+        "username": "0Yowlry",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-07-20T23:03:56.000Z",
+        "description": "Nonbinary of Tzeentch (她/she)\\Asexual\\North East Asia Study\\Auftragstaktik/SISU/Nihil\\Proud of what I am !\\辽北精神分析研究所\\Bluesky:@yovahti.bsky.social",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 133,
+                "start": 125,
+                "username": "yovahti"
+              }
+            ]
+          }
+        },
+        "id": "888172653881638912",
+        "is_identity_verified": false,
+        "location": "IP属地：东北亚",
+        "most_recent_tweet_id": "2125576275888853200",
+        "name": "Yö/ttevakt|sama🏴‍☠️🇫🇮🏴",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/888172653881638912/1709474645",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121491363342712832/6P_B9A1g_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10589,
+          "following_count": 853,
+          "like_count": 45135,
+          "listed_count": 43,
+          "media_count": 1655,
+          "tweet_count": 6226
+        },
+        "url": "",
+        "username": "yovartija_nattv",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

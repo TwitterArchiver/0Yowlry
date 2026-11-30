@@ -1,0 +1,387 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1839263401845075974",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "id": "781974596752842752",
+          "name": "Services"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10026378521",
+          "name": "Google "
+        }
+      },
+      {
+        "domain": {
+          "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+          "id": "48",
+          "name": "Product"
+        },
+        "entity": {
+          "id": "1395474411180892160",
+          "name": "Google brand conversation"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "10026378521",
+          "name": "Google "
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1436053202835689485",
+          "name": "Events"
+        }
+      }
+    ],
+    "conversation_id": "2122535022947410204",
+    "created_at": "2026-11-17T03:39:18.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-17T04:39:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122535022947410204"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1540271646300577792",
+          "start": 3,
+          "username": "ash_twtz"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122535022947410204",
+    "lang": "in",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 20
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121233525835989187",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ash_twtz: Google released AI models:\n\nGemini 4 Carbon\nGemini 4 Argon\nGemini 4 Hydrogen\n\nUpcoming Google AI models:\n\nGemini 4 Xenon\nGemi…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1839263401845075974",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026378521",
+              "name": "Google "
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1395474411180892160",
+              "name": "Google brand conversation"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026378521",
+              "name": "Google "
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1436053202835689485",
+              "name": "Events"
+            }
+          }
+        ],
+        "conversation_id": "2122535022947410204",
+        "created_at": "2026-11-17T03:39:18.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T04:39:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122535022947410204"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1540271646300577792",
+              "start": 3,
+              "username": "ash_twtz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122535022947410204",
+        "lang": "in",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 20
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121233525835989187",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ash_twtz: Google released AI models:\n\nGemini 4 Carbon\nGemini 4 Argon\nGemini 4 Hydrogen\n\nUpcoming Google AI models:\n\nGemini 4 Xenon\nGemi…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1540271646300577792",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026378521",
+              "name": "Google "
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1395474411180892160",
+              "name": "Google brand conversation"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026378521",
+              "name": "Google "
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1436053202835689485",
+              "name": "Events"
+            }
+          }
+        ],
+        "conversation_id": "2121233525835989187",
+        "created_at": "2026-11-13T13:27:37.000Z",
+        "display_text_range": [
+          0,
+          279
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T14:27:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121233525835989187"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2121233525835989187",
+        "lang": "in",
+        "note_tweet": {
+          "entities": {},
+          "text": "Google released AI models:\n\nGemini 4 Carbon\nGemini 4 Argon\nGemini 4 Hydrogen\n\nUpcoming Google AI models:\n\nGemini 4 Xenon\nGemini 4 Krypton\nGemini 4 Helium\nGemini 4 Lithium\nGemini 4 Beryllium\nGemini 4 Boron\nGemini 4 Nitrogen\nGemini 4 Oxygen\nGemini 4 Fluorine\nGemini 4 Neon\nGemini 4 Sodium\nGemini 4 Magnesium\nGemini 4 Aluminium\nGemini 4 Silicon\nGemini 4 Phosphorus\nGemini 4 Sulfur\nGemini 4 Chlorine\nGemini 4 Potassium\nGemini 4 Calcium\nGemini 4 Scandium\nGemini 4 Titanium\nGemini 4 Vanadium\nGemini 4 Chromium\nGemini 4 Manganese\nGemini 4 Iron\nGemini 4 Cobalt\nGemini 4 Nickel\nGemini 4 Copper\nGemini 4 Zinc\nGemini 4 Gallium\nGemini 4 Germanium\nGemini 4 Arsenic\nGemini 4 Selenium\nGemini 4 Bromine\nGemini 4 Rubidium\nGemini 4 Strontium\nGemini 4 Yttrium\nGemini 4 Zirconium\nGemini 4 Niobium\nGemini 4 Molybdenum\nGemini 4 Technetium\nGemini 4 Ruthenium\nGemini 4 Rhodium\nGemini 4 Palladium\nGemini 4 Silver\nGemini 4 Cadmium\nGemini 4 Indium\nGemini 4 Tin\nGemini 4 Antimony\nGemini 4 Tellurium\nGemini 4 Iodine\nGemini 4 Caesium\nGemini 4 Barium\nGemini 4 Lanthanum\nGemini 4 Cerium\nGemini 4 Praseodymium\nGemini 4 Neodymium\nGemini 4 Promethium\nGemini 4 Samarium\nGemini 4 Europium\nGemini 4 Gadolinium\nGemini 4 Terbium\nGemini 4 Dysprosium\nGemini 4 Holmium\nGemini 4 Erbium\nGemini 4 Thulium\nGemini 4 Ytterbium\nGemini 4 Lutetium\nGemini 4 Hafnium\nGemini 4 Tantalum\nGemini 4 Tungsten\nGemini 4 Rhenium\nGemini 4 Osmium\nGemini 4 Iridium\nGemini 4 Platinum\nGemini 4 Gold\nGemini 4 Mercury\nGemini 4 Thallium\nGemini 4 Lead\nGemini 4 Bismuth\nGemini 4 Polonium\nGemini 4 Astatine\nGemini 4 Radon\nGemini 4 Francium\nGemini 4 Radium\nGemini 4 Actinium\nGemini 4 Thorium\nGemini 4 Protactinium\nGemini 4 Uranium\nGemini 4 Neptunium\nGemini 4 Plutonium\nGemini 4 Americium\nGemini 4 Curium\nGemini 4 Berkelium\nGemini 4 Californium\nGemini 4 Einsteinium\nGemini 4 Fermium\nGemini 4 Mendelevium\nGemini 4 Nobelium\nGemini 4 Lawrencium\nGemini 4 Rutherfordium\nGemini 4 Dubnium\nGemini 4 Seaborgium\nGemini 4 Bohrium\nGemini 4 Hassium\nGemini 4 Meitnerium\nGemini 4 Darmstadtium\nGemini 4 Roentgenium\nGemini 4 Copernicium\nGemini 4 Nihonium\nGemini 4 Flerovium\nGemini 4 Moscovium\nGemini 4 Livermorium\nGemini 4 Tennessine\nGemini 4 Oganesson"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 20,
+          "impression_count": 13555,
+          "like_count": 279,
+          "quote_count": 5,
+          "reply_count": 80,
+          "retweet_count": 20
+        },
+        "reply_settings": "everyone",
+        "text": "Google released AI models:\n\nGemini 4 Carbon\nGemini 4 Argon\nGemini 4 Hydrogen\n\nUpcoming Google AI models:\n\nGemini 4 Xenon\nGemini 4 Krypton\nGemini 4 Helium\nGemini 4 Lithium\nGemini 4 Beryllium\nGemini 4 Boron\nGemini 4 Nitrogen\nGemini 4 Oxygen\nGemini 4 Fluorine\nGemini 4 Neon\nGemini 4"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-09-26T11:19:31.000Z",
+        "description": "Anime | Minecraft | GirlsBand | Game | NaturalScience | InfoTech | Journey | Aerospace | Plants vs. Zombies | Magical Girl Witch Trials | AmongUs",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "discord.gg/hVAh6DqcSt",
+                "end": 23,
+                "expanded_url": "https://discord.gg/hVAh6DqcSt",
+                "start": 0,
+                "url": "https://t.co/ZSXFRxfEp4"
+              }
+            ]
+          }
+        },
+        "id": "1839263401845075974",
+        "is_identity_verified": false,
+        "location": "Neoaurorium City",
+        "most_recent_tweet_id": "2122535022947410204",
+        "name": "𝓶𝓸𝓻𝓽𝓲𝓼ちゃんですわ",
+        "pinned_tweet_id": "2089409688328884515",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1839263401845075974/1738872464",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1971955303194546176/7EbSCYUF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2781,
+          "following_count": 4395,
+          "like_count": 98049,
+          "listed_count": 13,
+          "media_count": 843,
+          "tweet_count": 28868
+        },
+        "url": "https://t.co/ZSXFRxfEp4",
+        "username": "0Yowlry",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-06-24T09:53:28.000Z",
+        "description": "Tech | YouTuber | AI Enthusiast",
+        "id": "1540271646300577792",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122439656440750431",
+        "name": "Mr Ash",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1540271646300577792/1764864682",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1986487669950717953/O5gzMqCg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7357,
+          "following_count": 3207,
+          "like_count": 104740,
+          "listed_count": 42,
+          "media_count": 848,
+          "tweet_count": 58417
+        },
+        "url": "",
+        "username": "ash_twtz",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

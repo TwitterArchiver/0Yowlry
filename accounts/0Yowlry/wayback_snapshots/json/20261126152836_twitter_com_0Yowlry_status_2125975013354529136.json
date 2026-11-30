@@ -1,0 +1,218 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1839263401845075974",
+    "conversation_id": "2116504516317376942",
+    "created_at": "2026-11-26T15:28:36.000Z",
+    "display_text_range": [
+      17,
+      35
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T16:28:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125975013354529136"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2052797343154446337",
+          "start": 0,
+          "username": "MeTerminator666"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125975013354529136",
+    "in_reply_to_user_id": "2052797343154446337",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116504516317376942",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@MeTerminator666 天天花这么大心思给自己的公民斗智斗勇"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1839263401845075974",
+        "conversation_id": "2116504516317376942",
+        "created_at": "2026-11-26T15:28:36.000Z",
+        "display_text_range": [
+          17,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T16:28:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125975013354529136"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2052797343154446337",
+              "start": 0,
+              "username": "MeTerminator666"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125975013354529136",
+        "in_reply_to_user_id": "2052797343154446337",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116504516317376942",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@MeTerminator666 天天花这么大心思给自己的公民斗智斗勇"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2052797343154446337",
+        "conversation_id": "2116504516317376942",
+        "created_at": "2026-10-31T12:16:14.000Z",
+        "display_text_range": [
+          0,
+          155
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T13:16:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116504516317376942"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2116504516317376942",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "【奉劝大家不要用国产机翻墙，不要在国产机上安卓境外 APP】\n我某些朋友用的国产安卓手机，前不久被当地公安打电话，要求卸载 X 和 Telegram，因为我其中一个朋友的小米 14 已经 root 了，我觉得因为梯子配置不当导致的 DNS 泄露，或者别的原因，可能性不大，我就重点排查手机上会上报应用列表的应用\n\n经排查，我朋友的小米 14，HyperOS 3，其中的“系统安全组件”和“SystemHelper”，会分别把应用列表上报给小米反诈引擎（fraud-detection.engine.miui[.]com/hyperos/fraud/app/report和flash.sec.miui[.]com/detect/app）和联通的某个网址（dm.wo[.]com[.]cn:18080/register）\n\nSystemHelper 会默认统计过去 24 小时内有使用记录的应用，枚举已安装应用，关联使用统计和流量，跳过包名以 com[.]android 开头的条目。载荷的序列化实现还包含 IMEI、IMSI、ICCID 等字段，因此具备将应用情况与设备/SIM 标识关联上报的能力。\n\n系统安全组件会上报第三方应用清单、包名、版本、签名摘要、名称，另有扫描结果和仿冒应用上报；有电话/QQ/微信语音反诈、屏幕视频采集、转写文本和视频片段云检测，以及用户反馈上传原始音频的实现\n\n关于系统安全组件的录屏采集功能，分辨率 720 × 1280，24 fps，固定竖屏尺寸。相关的流程如下：\n取得系统录屏对象\n → 录制约 3 秒屏幕画面到私有缓存文件\n → 读取整段 MP4，转为 Base64\n → 加密后上传小米云端\n → 等待返回“是否风险”\n     ├─ 未命中：删除临时片段，延时 2 秒后继续录制，重复上述行为\n     └─ 命中：保留一份片段供反馈，显示警告并停止服务\n\n这些应用，SystemHelper 貌似是和 SIM 卡激活相关的，系统安全组件貌似是和反诈相关的，但是都具有高度的数据上报属性。没有 root 的机器，这些组件是无法卸载或者提取的，并且我也暂未分析这两个 APP 卸载之后，会不会自己下载回来。\n\n综上，还是建议大家，海外产业用外版 iPhone，尽量不要碰国行安卓，要用安卓机，也是刷 ASOP 使用。\n\n逆向由 GPT 完成，如有错误，敬请指正。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4505,
+          "impression_count": 2879195,
+          "like_count": 4859,
+          "quote_count": 102,
+          "reply_count": 619,
+          "retweet_count": 460
+        },
+        "reply_settings": "everyone",
+        "text": "【奉劝大家不要用国产机翻墙，不要在国产机上安卓境外 APP】\n我某些朋友用的国产安卓手机，前不久被当地公安打电话，要求卸载 X 和 Telegram，因为我其中一个朋友的小米 14 已经 root 了，我觉得因为梯子配置不当导致的 DNS 泄露，或者别的原因，可能性不大，我就重点排查手机上会上报应用列表的应用"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-09-26T11:19:31.000Z",
+        "description": "Anime | Minecraft | GirlsBand | Game | NaturalScience | InfoTech | Journey | Aerospace | Plants vs. Zombies | Magical Girl Witch Trials | AmongUs",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "discord.gg/hVAh6DqcSt",
+                "end": 23,
+                "expanded_url": "https://discord.gg/hVAh6DqcSt",
+                "start": 0,
+                "url": "https://t.co/ZSXFRxfEp4"
+              }
+            ]
+          }
+        },
+        "id": "1839263401845075974",
+        "is_identity_verified": false,
+        "location": "Neoaurorium City",
+        "most_recent_tweet_id": "2125975013354529136",
+        "name": "𝓶𝓸𝓻𝓽𝓲𝓼ちゃんですわ",
+        "pinned_tweet_id": "2089409688328884515",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1839263401845075974/1738872464",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1971955303194546176/7EbSCYUF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2776,
+          "following_count": 4439,
+          "like_count": 99940,
+          "listed_count": 13,
+          "media_count": 868,
+          "tweet_count": 29467
+        },
+        "url": "https://t.co/ZSXFRxfEp4",
+        "username": "0Yowlry",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-08T17:07:27.000Z",
+        "description": "你好哇——这里是MeT，一只🐾福瑞🐾小猫猫，Developer & CTFer，喜欢玩很多3A游戏，欢迎私信扩列owo",
+        "id": "2052797343154446337",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125626421741765021",
+        "name": "MeT",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2052797343154446337/1778261563",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116505395497984000/Y7doe6FS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1467,
+          "following_count": 600,
+          "like_count": 16390,
+          "listed_count": 3,
+          "media_count": 144,
+          "tweet_count": 668
+        },
+        "url": "",
+        "username": "MeTerminator666",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

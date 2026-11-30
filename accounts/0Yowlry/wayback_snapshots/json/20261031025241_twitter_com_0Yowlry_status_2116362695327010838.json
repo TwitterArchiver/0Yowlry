@@ -1,0 +1,267 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1839263401845075974",
+    "conversation_id": "2111084649988632849",
+    "created_at": "2026-10-31T02:52:41.000Z",
+    "display_text_range": [
+      23,
+      46
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-31T03:52:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116362695327010838"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2089549255140839424",
+          "start": 0,
+          "username": "AKARIsys"
+        },
+        {
+          "end": 22,
+          "id": "2085069272590737408",
+          "start": 10,
+          "username": "Kiririn0912"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116362695327010838",
+    "in_reply_to_user_id": "2089549255140839424",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 1,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111084649988632849",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@AKARIsys @Kiririn0912 干杯！🍻 []~(￣▽￣)~* cheers!"
+  },
+  "errors": [
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2111084649988632849].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "2111084649988632849",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "2111084649988632849"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1839263401845075974",
+        "conversation_id": "2111084649988632849",
+        "created_at": "2026-10-31T02:52:41.000Z",
+        "display_text_range": [
+          23,
+          46
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T03:52:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116362695327010838"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2089549255140839424",
+              "start": 0,
+              "username": "AKARIsys"
+            },
+            {
+              "end": 22,
+              "id": "2085069272590737408",
+              "start": 10,
+              "username": "Kiririn0912"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116362695327010838",
+        "in_reply_to_user_id": "2089549255140839424",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111084649988632849",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AKARIsys @Kiririn0912 干杯！🍻 []~(￣▽￣)~* cheers!"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-09-26T11:19:31.000Z",
+        "description": "Anime | Minecraft | GirlsBand | Game | NaturalScience | InfoTech | Journey | Aerospace | Plants vs. Zombies | Magical Girl Witch Trials | AmongUs",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "discord.gg/hVAh6DqcSt",
+                "end": 23,
+                "expanded_url": "https://discord.gg/hVAh6DqcSt",
+                "start": 0,
+                "url": "https://t.co/ZSXFRxfEp4"
+              }
+            ]
+          }
+        },
+        "id": "1839263401845075974",
+        "is_identity_verified": false,
+        "location": "Neoaurorium City",
+        "most_recent_tweet_id": "2116362695327010838",
+        "name": "𝓶𝓸𝓻𝓽𝓲𝓼ちゃんですわ",
+        "pinned_tweet_id": "2089409688328884515",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1839263401845075974/1738872464",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1971955303194546176/7EbSCYUF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2743,
+          "following_count": 4289,
+          "like_count": 94885,
+          "listed_count": 13,
+          "media_count": 789,
+          "tweet_count": 27872
+        },
+        "url": "https://t.co/ZSXFRxfEp4",
+        "username": "0Yowlry",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-18T03:07:28.000Z",
+        "description": "@Kiririn0912\n我不喜歡自己一個… 所以請更多的在意我，因為我最喜歡大家了\n歡迎互fo, 無聊也可以私信找本機玩！\n ㅤ ㅤㅤㅤㅤㅤㅤㅤ那邊的你！按按這裡↓可以問本機問題哦～\n\nKindred spirit: @lei47076",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 12,
+                "start": 0,
+                "username": "Kiririn0912"
+              },
+              {
+                "end": 119,
+                "start": 110,
+                "username": "lei47076"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/akarisys",
+                "end": 23,
+                "expanded_url": "https://ngl.link/akarisys",
+                "start": 0,
+                "url": "https://t.co/SUYAxIc3xh"
+              }
+            ]
+          }
+        },
+        "id": "2089549255140839424",
+        "is_identity_verified": false,
+        "location": "電子謠精の夢境",
+        "most_recent_tweet_id": "2110406033911042407",
+        "name": "A.K.A.R.I-灯",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2089549255140839424/1789143047",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098445850536284160/6xcj-t7a_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 123,
+          "following_count": 157,
+          "like_count": 2782,
+          "listed_count": 0,
+          "media_count": 61,
+          "tweet_count": 1060
+        },
+        "url": "https://t.co/SUYAxIc3xh",
+        "username": "AKARIsys",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-05T18:24:34.000Z",
+        "description": "嘛嘛～ 姑且算是一個普通地喜歡玩遊戲、普通地喜歡ACG、普通地帶著罪惡感永遠活下去的普通人間\n永遠不會忘記：@AKARIsys",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 63,
+                "start": 54,
+                "username": "AKARIsys"
+              }
+            ]
+          }
+        },
+        "id": "2085069272590737408",
+        "is_identity_verified": false,
+        "location": " W 175° 32' 47\"/ N 57° 02' 31\"",
+        "most_recent_tweet_id": "2116360035551129686",
+        "name": "kiririn 切凛",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2085069272590737408/1791873447",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114960044106317824/wMnK066w_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 30,
+          "following_count": 32,
+          "like_count": 279,
+          "listed_count": 0,
+          "media_count": 11,
+          "tweet_count": 179
+        },
+        "url": "",
+        "username": "Kiririn0912",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

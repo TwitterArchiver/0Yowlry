@@ -1,0 +1,307 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1839263401845075974",
+    "conversation_id": "2112610990202507582",
+    "created_at": "2026-10-24T06:39:07.000Z",
+    "display_text_range": [
+      12,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-24T07:39:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113882962668519869"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "809233214",
+          "start": 0,
+          "username": "typescript"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113882962668519869",
+    "in_reply_to_user_id": "809233214",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112610990202507582",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@typescript 🧐"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1839263401845075974",
+        "conversation_id": "2112610990202507582",
+        "created_at": "2026-10-24T06:39:07.000Z",
+        "display_text_range": [
+          12,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T07:39:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113882962668519869"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "809233214",
+              "start": 0,
+              "username": "typescript"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113882962668519869",
+        "in_reply_to_user_id": "809233214",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112610990202507582",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@typescript 🧐"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "809233214",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Computer programming",
+              "id": "848921413196984320",
+              "name": "Computer programming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Computer programming",
+              "id": "848921413196984320",
+              "name": "Computer programming"
+            }
+          }
+        ],
+        "conversation_id": "2112610990202507582",
+        "created_at": "2026-10-20T18:24:45.000Z",
+        "display_text_range": [
+          0,
+          194
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T19:24:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112610990202507582"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "Announcing TypeScript 7.1 Beta, bringing a preview API and new features, all while being faster and leaner than TypeScript 7.0.",
+              "display_url": "devblogs.microsoft.com/typescript/ann…",
+              "end": 194,
+              "expanded_url": "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-beta/",
+              "images": [
+                {
+                  "height": 350,
+                  "url": "https://pbs.twimg.com/news_img/2112603152063090688/xZwABRsO?format=png&name=orig",
+                  "width": 562
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2112603152063090688/xZwABRsO?format=png&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 171,
+              "status": 200,
+              "title": "Announcing TypeScript 7.1 Beta - TypeScript",
+              "unwound_url": "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-beta/",
+              "url": "https://t.co/kBX6lDBo18"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112610990202507582",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 184,
+          "impression_count": 218231,
+          "like_count": 1424,
+          "quote_count": 40,
+          "reply_count": 33,
+          "retweet_count": 160
+        },
+        "reply_settings": "everyone",
+        "text": "TypeScript 7.1 Beta is now available! Now with a preview API, content mapper support, new features, and some great optimizations. Give it a try and give us some feedback! https://t.co/kBX6lDBo18"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-09-26T11:19:31.000Z",
+        "description": "Anime | Minecraft | GirlsBand | Game | NaturalScience | InfoTech | Journey | Aerospace | Plants vs. Zombies | Magical Girl Witch Trials | AmongUs",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "discord.gg/hVAh6DqcSt",
+                "end": 23,
+                "expanded_url": "https://discord.gg/hVAh6DqcSt",
+                "start": 0,
+                "url": "https://t.co/ZSXFRxfEp4"
+              }
+            ]
+          }
+        },
+        "id": "1839263401845075974",
+        "is_identity_verified": false,
+        "location": "Neoaurorium City",
+        "most_recent_tweet_id": "2113882962668519869",
+        "name": "𝓶𝓸𝓻𝓽𝓲𝓼ちゃんですわ",
+        "pinned_tweet_id": "2089409688328884515",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1839263401845075974/1738872464",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1971955303194546176/7EbSCYUF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2742,
+          "following_count": 4275,
+          "like_count": 93836,
+          "listed_count": 14,
+          "media_count": 771,
+          "tweet_count": 27496
+        },
+        "url": "https://t.co/ZSXFRxfEp4",
+        "username": "0Yowlry",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2012-09-07T16:57:49.000Z",
+        "description": "TypeScript is a language for application-scale JavaScript development. It's a typed superset of JavaScript that compiles to plain JavaScript.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "typescriptlang.org",
+                "end": 23,
+                "expanded_url": "http://www.typescriptlang.org/",
+                "start": 0,
+                "url": "https://t.co/3egBqgPk14"
+              }
+            ]
+          }
+        },
+        "id": "809233214",
+        "is_identity_verified": false,
+        "location": "Redmond, WA",
+        "most_recent_tweet_id": "2112610990202507582",
+        "name": "TypeScript",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/809233214/1596555402",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1648471227416346625/v84A9gXA_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 424825,
+          "following_count": 49,
+          "like_count": 114,
+          "listed_count": 4002,
+          "media_count": 52,
+          "tweet_count": 428
+        },
+        "url": "https://t.co/3egBqgPk14",
+        "username": "typescript",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

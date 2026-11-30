@@ -1,0 +1,528 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1839263401845075974",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10041873021",
+          "name": "NVIDIA"
+        }
+      },
+      {
+        "domain": {
+          "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+          "id": "48",
+          "name": "Product"
+        },
+        "entity": {
+          "id": "10042890459",
+          "name": "NVIDIA GeForce"
+        }
+      }
+    ],
+    "conversation_id": "2118718443734319602",
+    "created_at": "2026-11-07T16:08:28.000Z",
+    "display_text_range": [
+      15,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-07T17:08:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119099678453338470"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "86395621",
+          "start": 0,
+          "username": "NVIDIAGeForce"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119099678453338470",
+    "in_reply_to_user_id": "86395621",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118718443734319602",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@NVIDIAGeForce 😭"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2643,
+        "media_key": "3_2118718185390358528",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWcy9tNaQAAHRbk.jpg",
+        "width": 4096
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1839263401845075974",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10041873021",
+              "name": "NVIDIA"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "10042890459",
+              "name": "NVIDIA GeForce"
+            }
+          }
+        ],
+        "conversation_id": "2118718443734319602",
+        "created_at": "2026-11-07T16:08:28.000Z",
+        "display_text_range": [
+          15,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T17:08:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119099678453338470"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "86395621",
+              "start": 0,
+              "username": "NVIDIAGeForce"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119099678453338470",
+        "in_reply_to_user_id": "86395621",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118718443734319602",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@NVIDIAGeForce 😭"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118718185390358528"
+          ]
+        },
+        "author_id": "86395621",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1504508656372445184",
+              "name": "Hogwarts Legacy"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+              "id": "933033311844286464",
+              "name": "Harry Potter"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839544274442051584",
+              "name": "Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+              "id": "933033311844286464",
+              "name": "Harry Potter"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1197907410582532096",
+              "name": "Roleplaying games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491899346412994570",
+              "name": "Open world games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1504508656372445184",
+              "name": "Hogwarts Legacy"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1541880308336713728",
+              "name": "Action games"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10041873021",
+              "name": "NVIDIA"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "10042890459",
+              "name": "NVIDIA GeForce"
+            }
+          },
+          {
+            "domain": {
+              "description": "Video Game Hardware",
+              "id": "79",
+              "name": "Video Game Hardware"
+            },
+            "entity": {
+              "id": "10041873021",
+              "name": "NVIDIA"
+            }
+          }
+        ],
+        "conversation_id": "2118718443734319602",
+        "created_at": "2026-11-06T14:53:35.000Z",
+        "display_text_range": [
+          0,
+          215
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T15:53:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118718443734319602"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 168,
+              "start": 162,
+              "tag": "RTXON"
+            }
+          ],
+          "urls": [
+            {
+              "description": "Hogwarts Legacy DLSS 5 Launch Sweepstakes — Official Rules",
+              "display_url": "nvidia.com/en-us/geforce/…",
+              "end": 215,
+              "expanded_url": "https://www.nvidia.com/en-us/geforce/contests/hogwarts-legacy-dlss-5-launch-giveaway/",
+              "start": 192,
+              "status": 200,
+              "title": "NVIDIA",
+              "unwound_url": "https://www.nvidia.com/en-us/geforce/contests/hogwarts-legacy-dlss-5-launch-giveaway/",
+              "url": "https://t.co/45T3R732hf"
+            },
+            {
+              "display_url": "pic.x.com/PMFPcb0T10",
+              "end": 239,
+              "expanded_url": "https://x.com/NVIDIAGeForce/status/2118718443734319602/photo/1",
+              "media_key": "3_2118718185390358528",
+              "start": 216,
+              "url": "https://t.co/PMFPcb0T10"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118718443734319602",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2118718185390358528"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 7277,
+          "impression_count": 4959345,
+          "like_count": 61420,
+          "quote_count": 6226,
+          "reply_count": 73897,
+          "retweet_count": 63055
+        },
+        "reply_settings": "everyone",
+        "text": "We're giving away a Hogwarts Legacy custom wrapped NVIDIA GeForce RTX 5090 to celebrate its official release with DLSS 5 🪄\n\nTo enter:\n🟢 Share this post\n🟢 Comment #RTXON\n\nTerms and Conditions: https://t.co/45T3R732hf https://t.co/PMFPcb0T10"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-09-26T11:19:31.000Z",
+        "description": "Anime | Minecraft | GirlsBand | Game | NaturalScience | InfoTech | Journey | Aerospace | Plants vs. Zombies | Magical Girl Witch Trials | AmongUs",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "discord.gg/hVAh6DqcSt",
+                "end": 23,
+                "expanded_url": "https://discord.gg/hVAh6DqcSt",
+                "start": 0,
+                "url": "https://t.co/ZSXFRxfEp4"
+              }
+            ]
+          }
+        },
+        "id": "1839263401845075974",
+        "is_identity_verified": false,
+        "location": "Neoaurorium City",
+        "most_recent_tweet_id": "2119099678453338470",
+        "name": "𝓶𝓸𝓻𝓽𝓲𝓼ちゃんですわ",
+        "pinned_tweet_id": "2089409688328884515",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1839263401845075974/1738872464",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1971955303194546176/7EbSCYUF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2748,
+          "following_count": 4324,
+          "like_count": 96160,
+          "listed_count": 13,
+          "media_count": 818,
+          "tweet_count": 28329
+        },
+        "url": "https://t.co/ZSXFRxfEp4",
+        "username": "0Yowlry",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/1828904711124078593/SRvCZSfQ_bigger.jpg",
+          "description": "NVIDIA",
+          "url": "https://twitter.com/nvidia",
+          "user_id": [
+            "61559439"
+          ]
+        },
+        "created_at": "2009-10-30T21:01:49.000Z",
+        "description": "Introducing GeForce RTX 50 Series graphics cards & laptops, powered by NVIDIA Blackwell and AI.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/nvidiageforce",
+                "end": 23,
+                "expanded_url": "https://linktr.ee/nvidiageforce",
+                "start": 0,
+                "url": "https://t.co/Ph5zTEZ53L"
+              }
+            ]
+          }
+        },
+        "id": "86395621",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118810779227193548",
+        "name": "NVIDIA GeForce",
+        "pinned_tweet_id": "2094772262545363122",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/86395621/1788556715",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095984894623281152/UriQsWx-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3113684,
+          "following_count": 958,
+          "like_count": 7005,
+          "listed_count": 5597,
+          "media_count": 8922,
+          "tweet_count": 19405
+        },
+        "url": "https://t.co/Ph5zTEZ53L",
+        "username": "NVIDIAGeForce",
+        "verified": true,
+        "verified_type": "business"
+      }
+    ]
+  }
+}

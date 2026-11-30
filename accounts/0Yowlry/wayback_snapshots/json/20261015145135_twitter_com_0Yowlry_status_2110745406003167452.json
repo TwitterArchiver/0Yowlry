@@ -1,0 +1,370 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1839263401845075974",
+    "conversation_id": "2110745406003167452",
+    "created_at": "2026-10-15T14:51:35.000Z",
+    "display_text_range": [
+      0,
+      186
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-15T15:51:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2110745406003167452"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 152,
+          "id": "1720665183188922368",
+          "start": 147,
+          "username": "grok"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "x.com/0Yowlry/status…",
+          "end": 210,
+          "expanded_url": "https://twitter.com/0Yowlry/status/2110371612512166148",
+          "start": 187,
+          "url": "https://t.co/vH5ztOatBm"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110745406003167452",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110371612512166148",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "这个 4Argon 有点厉害啊，一次性生成超过 90 k  token 的330 KB+ 的 .md 文件，我暂时收回以前骂谷歌的话\n\n我宣布现在\nClaude Opus 5.5 \nGPT-6 Astra \nGemini 4 Argon \n是目前世界上最强的三个大模型\n\n你什么时候也升级一下 @grok ，现在你除了没有严格的限制、说话最想真人以外其他任何能力都非常一般 https://t.co/vH5ztOatBm"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 865,
+        "media_key": "3_2110367092222672897",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUmHsG2bQAEWlFi.jpg",
+        "width": 1434
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1839263401845075974",
+        "conversation_id": "2110745406003167452",
+        "created_at": "2026-10-15T14:51:35.000Z",
+        "display_text_range": [
+          0,
+          186
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T15:51:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110745406003167452"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 152,
+              "id": "1720665183188922368",
+              "start": 147,
+              "username": "grok"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "x.com/0Yowlry/status…",
+              "end": 210,
+              "expanded_url": "https://twitter.com/0Yowlry/status/2110371612512166148",
+              "start": 187,
+              "url": "https://t.co/vH5ztOatBm"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110745406003167452",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110371612512166148",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "这个 4Argon 有点厉害啊，一次性生成超过 90 k  token 的330 KB+ 的 .md 文件，我暂时收回以前骂谷歌的话\n\n我宣布现在\nClaude Opus 5.5 \nGPT-6 Astra \nGemini 4 Argon \n是目前世界上最强的三个大模型\n\n你什么时候也升级一下 @grok ，现在你除了没有严格的限制、说话最想真人以外其他任何能力都非常一般 https://t.co/vH5ztOatBm"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2110367092222672897"
+          ]
+        },
+        "author_id": "1839263401845075974",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026378521",
+              "name": "Google "
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1395474411180892160",
+              "name": "Google brand conversation"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026378521",
+              "name": "Google "
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1436053202835689485",
+              "name": "Events"
+            }
+          }
+        ],
+        "conversation_id": "2110371612512166148",
+        "created_at": "2026-10-14T14:06:15.000Z",
+        "display_text_range": [
+          0,
+          97
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T15:06:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110371612512166148"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 90,
+              "id": "1720665183188922368",
+              "start": 85,
+              "username": "grok"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/6SoJgYDD4G",
+              "end": 121,
+              "expanded_url": "https://x.com/0Yowlry/status/2110371612512166148/photo/1",
+              "media_key": "3_2110367092222672897",
+              "start": 98,
+              "url": "https://t.co/6SoJgYDD4G"
+            },
+            {
+              "display_url": "x.com/0Yowlry/status…",
+              "end": 145,
+              "expanded_url": "https://twitter.com/0Yowlry/status/2108919093323776042",
+              "start": 122,
+              "url": "https://t.co/IQXTQpb03W"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110371612512166148",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2110367092222672897"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 328,
+          "like_count": 6,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108919093323776042",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "Gemini本次更新新增了 4Argon 模型，宣传中单次输出的上限可达 1 M Token，这个可是比之前的单次输出上限 64k Token 翻了整整15.625倍。 @grok 这是真的假的 https://t.co/6SoJgYDD4G https://t.co/IQXTQpb03W"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-09-26T11:19:31.000Z",
+        "description": "Anime|Minecraft|GirlsBand|Game|Journey|NaturalScience|InformationTech|Aerospace|AmongUs|Magical Girl Witch Trials|Plants vs. Zombies",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "mail.shungleemain.com",
+                "end": 23,
+                "expanded_url": "https://mail.shungleemain.com/",
+                "start": 0,
+                "url": "https://t.co/t6gS8jViy0"
+              }
+            ]
+          }
+        },
+        "id": "1839263401845075974",
+        "is_identity_verified": false,
+        "location": "Neoaurorium City",
+        "most_recent_tweet_id": "2110745406003167452",
+        "name": "𝓶𝓸𝓻𝓽𝓲𝓼ですわ",
+        "pinned_tweet_id": "2089409688328884515",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1839263401845075974/1738872464",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1971955303194546176/7EbSCYUF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2738,
+          "following_count": 4252,
+          "like_count": 92216,
+          "listed_count": 15,
+          "media_count": 753,
+          "tweet_count": 27001
+        },
+        "url": "https://t.co/t6gS8jViy0",
+        "username": "0Yowlry",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/2108973816865067008/eES3dbLy_bigger.jpg",
+          "description": "SpaceX Super Intelligence",
+          "url": "https://twitter.com/SpaceXSI",
+          "user_id": [
+            "1661523610111193088"
+          ]
+        },
+        "created_at": "2023-11-04T04:52:34.000Z",
+        "description": "@grok it",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 5,
+                "start": 0,
+                "username": "grok"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "grok.com/download",
+                "end": 23,
+                "expanded_url": "http://grok.com/download",
+                "start": 0,
+                "url": "https://t.co/fqNKQSjjG9"
+              }
+            ]
+          }
+        },
+        "id": "1720665183188922368",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2110745420229902642",
+        "name": "Grok",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720665183188922368/1778202520",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2057885623374290944/lmj0pawP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9166650,
+          "following_count": 4,
+          "like_count": 146,
+          "listed_count": 7833,
+          "media_count": 4011415,
+          "tweet_count": 141152083
+        },
+        "url": "https://t.co/fqNKQSjjG9",
+        "username": "grok",
+        "verified": true,
+        "verified_type": "business"
+      }
+    ]
+  }
+}

@@ -1,0 +1,351 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2113692429190828032",
+        "3_2113692460660797440"
+      ]
+    },
+    "author_id": "1839263401845075974",
+    "conversation_id": "2113270512613028065",
+    "created_at": "2026-10-23T18:02:09.000Z",
+    "display_text_range": [
+      26,
+      26
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-23T19:02:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113692466448875918"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1820440442560974848",
+          "start": 0,
+          "username": "ouetu_yamanobe"
+        },
+        {
+          "end": 26,
+          "id": "1844810496937197568",
+          "start": 16,
+          "username": "cloudfags"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/i1Ytp9cz71",
+          "end": 50,
+          "expanded_url": "https://x.com/0Yowlry/status/2113692466448875918/photo/1",
+          "media_key": "3_2113692429190828032",
+          "start": 27,
+          "url": "https://t.co/i1Ytp9cz71"
+        },
+        {
+          "display_url": "pic.x.com/i1Ytp9cz71",
+          "end": 50,
+          "expanded_url": "https://x.com/0Yowlry/status/2113692466448875918/photo/1",
+          "media_key": "3_2113692460660797440",
+          "start": 27,
+          "url": "https://t.co/i1Ytp9cz71"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113692466448875918",
+    "in_reply_to_user_id": "1820440442560974848",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2113692429190828032"
+      },
+      {
+        "media_key": "3_2113692460660797440"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 1,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113635154195619955",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ouetu_yamanobe @cloudfags https://t.co/i1Ytp9cz71"
+  },
+  "errors": [
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2113635154195619955].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "2113635154195619955",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "2113635154195619955"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "height": 278,
+        "media_key": "3_2113692429190828032",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVVYEMZaEAAN6lX.jpg",
+        "width": 278
+      },
+      {
+        "height": 631,
+        "media_key": "3_2113692460660797440",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVVYGBobsAAqi0r.jpg",
+        "width": 723
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113692429190828032",
+            "3_2113692460660797440"
+          ]
+        },
+        "author_id": "1839263401845075974",
+        "conversation_id": "2113270512613028065",
+        "created_at": "2026-10-23T18:02:09.000Z",
+        "display_text_range": [
+          26,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T19:02:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113692466448875918"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1820440442560974848",
+              "start": 0,
+              "username": "ouetu_yamanobe"
+            },
+            {
+              "end": 26,
+              "id": "1844810496937197568",
+              "start": 16,
+              "username": "cloudfags"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/i1Ytp9cz71",
+              "end": 50,
+              "expanded_url": "https://x.com/0Yowlry/status/2113692466448875918/photo/1",
+              "media_key": "3_2113692429190828032",
+              "start": 27,
+              "url": "https://t.co/i1Ytp9cz71"
+            },
+            {
+              "display_url": "pic.x.com/i1Ytp9cz71",
+              "end": 50,
+              "expanded_url": "https://x.com/0Yowlry/status/2113692466448875918/photo/1",
+              "media_key": "3_2113692460660797440",
+              "start": 27,
+              "url": "https://t.co/i1Ytp9cz71"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113692466448875918",
+        "in_reply_to_user_id": "1820440442560974848",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2113692429190828032"
+          },
+          {
+            "media_key": "3_2113692460660797440"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113635154195619955",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ouetu_yamanobe @cloudfags https://t.co/i1Ytp9cz71"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-09-26T11:19:31.000Z",
+        "description": "Anime | Minecraft | GirlsBand | Game | NaturalScience | InfoTech | Journey | Aerospace | Plants vs. Zombies | Magical Girl Witch Trials | AmongUs",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "discord.gg/hVAh6DqcSt",
+                "end": 23,
+                "expanded_url": "https://discord.gg/hVAh6DqcSt",
+                "start": 0,
+                "url": "https://t.co/ZSXFRxfEp4"
+              }
+            ]
+          }
+        },
+        "id": "1839263401845075974",
+        "is_identity_verified": false,
+        "location": "Neoaurorium City",
+        "most_recent_tweet_id": "2113692466448875918",
+        "name": "𝓶𝓸𝓻𝓽𝓲𝓼ちゃんですわ",
+        "pinned_tweet_id": "2089409688328884515",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1839263401845075974/1738872464",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1971955303194546176/7EbSCYUF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2740,
+          "following_count": 4274,
+          "like_count": 93551,
+          "listed_count": 14,
+          "media_count": 768,
+          "tweet_count": 27410
+        },
+        "url": "https://t.co/ZSXFRxfEp4",
+        "username": "0Yowlry",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-08-05T12:43:56.000Z",
+        "description": "18 / 高3\n山形県山形市生まれ山辺町育ちのツイ廃界隈4年目✨️\n主な得意分野は地理🗾、鉄道🚃、農業🌾、音楽🎶、地震🚨❗️\n平和に、自由に、もちもちつぶやきま〜す！ (ノ)・ω・(ヾ)よろしくお願いします！！！\n\n私の複垢→@JNSL_japan002\nアイコン制作者様→@panda060600",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 127,
+                "start": 113,
+                "username": "JNSL_japan002"
+              },
+              {
+                "end": 149,
+                "start": 137,
+                "username": "panda060600"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "marshmallow-qa.com/q2xm8ow7r9bdie…",
+                "end": 23,
+                "expanded_url": "https://marshmallow-qa.com/q2xm8ow7r9bdiez?t=e8mSlS&utm_medium=url_text&utm_source=promotion",
+                "start": 0,
+                "url": "https://t.co/5wopWrVlOQ"
+              }
+            ]
+          }
+        },
+        "id": "1820440442560974848",
+        "is_identity_verified": false,
+        "location": "山形県東村山郡山辺町",
+        "most_recent_tweet_id": "2113635594815656033",
+        "name": "おううえつ（奥羽越） ✡❄ ＠かもしか3号",
+        "pinned_tweet_id": "2110357748273791097",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1820440442560974848/1781700359",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2067227251364814848/W5EIi7ar_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 4146,
+          "following_count": 4259,
+          "like_count": 244315,
+          "listed_count": 19,
+          "media_count": 1877,
+          "tweet_count": 71067
+        },
+        "url": "https://t.co/5wopWrVlOQ",
+        "username": "ouetu_yamanobe",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-10-11T18:41:29.000Z",
+        "description": "i hate jungle",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/trash_cant",
+                "end": 23,
+                "expanded_url": "https://t.me/trash_cant",
+                "start": 0,
+                "url": "https://t.co/mNnvp3aT9x"
+              }
+            ]
+          }
+        },
+        "id": "1844810496937197568",
+        "is_identity_verified": false,
+        "location": "murmansk",
+        "most_recent_tweet_id": "2113683345599271413",
+        "name": "cloudfags",
+        "pinned_tweet_id": "2089394102253089147",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1844810496937197568/1728672886",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1844813905790451787/Mq6qdEXQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1082,
+          "following_count": 289,
+          "like_count": 2575,
+          "listed_count": 9,
+          "media_count": 225,
+          "tweet_count": 1838
+        },
+        "url": "https://t.co/mNnvp3aT9x",
+        "username": "cloudfags",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

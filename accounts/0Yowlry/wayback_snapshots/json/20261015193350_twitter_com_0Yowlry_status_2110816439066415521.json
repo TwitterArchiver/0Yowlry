@@ -1,0 +1,297 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1839263401845075974",
+    "conversation_id": "1875540664143978938",
+    "created_at": "2026-10-15T19:33:50.000Z",
+    "display_text_range": [
+      19,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-15T20:33:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110816439066415521"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1663066129923981312",
+          "start": 0,
+          "username": "k1uchanQ"
+        },
+        {
+          "end": 18,
+          "id": "1725134739907211264",
+          "start": 10,
+          "username": "tbh2317"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110816439066415521",
+    "in_reply_to_user_id": "1663066129923981312",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "1875540664143978938",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@k1uchanQ @tbh2317 还没吗"
+  },
+  "errors": [
+    {
+      "detail": "User has been suspended: [tbh2317].",
+      "parameter": "entities.mentions.username",
+      "resource_id": "tbh2317",
+      "resource_type": "user",
+      "title": "Forbidden",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "tbh2317"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "height": 1244,
+        "media_key": "3_1875540660981567488",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/GgdCS0ubkAAiGsZ.jpg",
+        "width": 1079
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1839263401845075974",
+        "conversation_id": "1875540664143978938",
+        "created_at": "2026-10-15T19:33:50.000Z",
+        "display_text_range": [
+          19,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T20:33:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110816439066415521"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1663066129923981312",
+              "start": 0,
+              "username": "k1uchanQ"
+            },
+            {
+              "end": 18,
+              "id": "1725134739907211264",
+              "start": 10,
+              "username": "tbh2317"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110816439066415521",
+        "in_reply_to_user_id": "1663066129923981312",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1875540664143978938",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@k1uchanQ @tbh2317 还没吗"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_1875540660981567488"
+          ]
+        },
+        "author_id": "1663066129923981312",
+        "conversation_id": "1875540664143978938",
+        "created_at": "2025-01-04T13:51:54.000Z",
+        "display_text_range": [
+          0,
+          63
+        ],
+        "edit_controls": {
+          "editable_until": "2025-01-04T14:51:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "1875540664143978938"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 7,
+              "start": 0,
+              "tag": "推友情況通報"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 38,
+              "id": "1725134739907211264",
+              "start": 30,
+              "username": "tbh2317"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/6MiN7cCy24",
+              "end": 87,
+              "expanded_url": "https://x.com/Ak1raQ_love/status/1875540664143978938/photo/1",
+              "media_key": "3_1875540660981567488",
+              "start": 64,
+              "url": "https://t.co/6MiN7cCy24"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1875540664143978938",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_1875540660981567488"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4382,
+          "like_count": 15,
+          "quote_count": 0,
+          "reply_count": 6,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "#推友情況通報\n乇乇 momo （糖商）🍥 🏳️‍⚧️⚧️（@tbh2317）账号被冻结/Account suspended. https://t.co/6MiN7cCy24"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-09-26T11:19:31.000Z",
+        "description": "Anime|Minecraft|GirlsBand|Game|Journey|NaturalScience|InformationTech|Aerospace|AmongUs|Magical Girl Witch Trials|Plants vs. Zombies",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "mail.shungleemain.com",
+                "end": 23,
+                "expanded_url": "https://mail.shungleemain.com/",
+                "start": 0,
+                "url": "https://t.co/t6gS8jViy0"
+              }
+            ]
+          }
+        },
+        "id": "1839263401845075974",
+        "is_identity_verified": false,
+        "location": "Neoaurorium City",
+        "most_recent_tweet_id": "2110816439066415521",
+        "name": "𝓶𝓸𝓻𝓽𝓲𝓼ですわ",
+        "pinned_tweet_id": "2089409688328884515",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1839263401845075974/1738872464",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1971955303194546176/7EbSCYUF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2737,
+          "following_count": 4252,
+          "like_count": 92288,
+          "listed_count": 15,
+          "media_count": 756,
+          "tweet_count": 27018
+        },
+        "url": "https://t.co/t6gS8jViy0",
+        "username": "0Yowlry",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-05-29T06:14:23.000Z",
+        "description": "弃羽Kiu-chan💫/🩵🩷🤍🩷🩵/生活日常/废话内容/技术分享/原创文案/负面情绪/秋月喵 @qiuylove/请与我互动！",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 57,
+                "start": 48,
+                "username": "qiuylove"
+              }
+            ]
+          }
+        },
+        "id": "1663066129923981312",
+        "is_identity_verified": true,
+        "location": "📍TSN / XMN / Suzhou",
+        "most_recent_tweet_id": "2110751458660639130",
+        "name": "🍥きうちゃん🍰",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1663066129923981312/1791855100",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109793177343610880/5s6kyuE8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8878,
+          "following_count": 1327,
+          "like_count": 231500,
+          "listed_count": 6,
+          "media_count": 1432,
+          "tweet_count": 10353
+        },
+        "url": "",
+        "username": "k1uchanQ",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

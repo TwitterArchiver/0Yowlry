@@ -1,0 +1,567 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1839263401845075974",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10026364281",
+          "name": "Apple"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "10026364281",
+          "name": "Apple"
+        }
+      }
+    ],
+    "conversation_id": "2109728984154165337",
+    "created_at": "2026-10-13T13:56:31.000Z",
+    "display_text_range": [
+      0,
+      34
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-13T14:56:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110006775097508073"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 29,
+          "id": "1720665183188922368",
+          "start": 24,
+          "username": "grok"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "x.com/Shioochicqwq/s…",
+          "end": 23,
+          "expanded_url": "https://x.com/Shioochicqwq/status/2109938988169736639?s=20",
+          "start": 0,
+          "url": "https://t.co/bHQsbI3CZk"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110006775097508073",
+    "in_reply_to_user_id": "1839263401845075974",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109938988169736639",
+        "type": "quoted"
+      },
+      {
+        "id": "2109728984154165337",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "https://t.co/bHQsbI3CZk\n@grok 可不可以"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2775,
+        "media_key": "3_2109728750795669504",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUdDHvuawAAmjPI.jpg",
+        "width": 4096
+      },
+      {
+        "height": 1402,
+        "media_key": "3_2109938968666198016",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUgCUCUaUAAUDvb.jpg",
+        "width": 1122
+      },
+      {
+        "height": 1313,
+        "media_key": "3_2109938978682277888",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUgCUnobkAAaMlE.jpg",
+        "width": 1198
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1839263401845075974",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          }
+        ],
+        "conversation_id": "2109728984154165337",
+        "created_at": "2026-10-13T13:56:31.000Z",
+        "display_text_range": [
+          0,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T14:56:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110006775097508073"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 29,
+              "id": "1720665183188922368",
+              "start": 24,
+              "username": "grok"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "x.com/Shioochicqwq/s…",
+              "end": 23,
+              "expanded_url": "https://x.com/Shioochicqwq/status/2109938988169736639?s=20",
+              "start": 0,
+              "url": "https://t.co/bHQsbI3CZk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110006775097508073",
+        "in_reply_to_user_id": "1839263401845075974",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109938988169736639",
+            "type": "quoted"
+          },
+          {
+            "id": "2109728984154165337",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "https://t.co/bHQsbI3CZk\n@grok 可不可以"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109728750795669504"
+          ]
+        },
+        "author_id": "1839263401845075974",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          }
+        ],
+        "conversation_id": "2109728984154165337",
+        "created_at": "2026-10-12T19:32:41.000Z",
+        "display_text_range": [
+          0,
+          196
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T20:32:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109728984154165337"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "apple.com.cn/retail/storeli…",
+              "end": 23,
+              "expanded_url": "https://www.apple.com.cn/retail/storelist",
+              "start": 0,
+              "status": 200,
+              "unwound_url": "https://www.apple.com.cn/retail/storelist",
+              "url": "https://t.co/AzihTWZj4o"
+            },
+            {
+              "description": "Browse a list of every Apple Store throughout the world and view store hours, get directions, and more.",
+              "display_url": "apple.com/retail/storeli…",
+              "end": 47,
+              "expanded_url": "https://www.apple.com/retail/storelist",
+              "images": [
+                {
+                  "height": 630,
+                  "url": "https://pbs.twimg.com/news_img/2106056746100015104/Uy4Vi9rx?format=png&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2106056746100015104/Uy4Vi9rx?format=png&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 24,
+              "status": 200,
+              "title": "Apple Retail Store - Store List",
+              "unwound_url": "https://www.apple.com/retail/storelist",
+              "url": "https://t.co/7gHW3UdZWl"
+            },
+            {
+              "display_url": "pic.x.com/elRIP3CVfr",
+              "end": 220,
+              "expanded_url": "https://x.com/0Yowlry/status/2109728984154165337/photo/1",
+              "media_key": "3_2109728750795669504",
+              "start": 197,
+              "url": "https://t.co/elRIP3CVfr"
+            },
+            {
+              "display_url": "x.com/YukinonCC/stat…",
+              "end": 244,
+              "expanded_url": "https://twitter.com/YukinonCC/status/2107341115108311395",
+              "start": 221,
+              "url": "https://t.co/15nphT0CiL"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109728984154165337",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2109728750795669504"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 9644,
+          "like_count": 34,
+          "quote_count": 0,
+          "reply_count": 10,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107341115108311395",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "https://t.co/AzihTWZj4o\nhttps://t.co/7gHW3UdZWl\n中国共49家Apple Store\n图示分布：\n上海8家\n北京6家\n天津3家\n重庆3家\n南京3家\n深圳3家\n广州2家\n成都2家\n沈阳2家\n杭州2家\n大连1家\n宁波1家\n温州1家\n苏州1家\n无锡1家\n厦门1家\n福州1家\n青岛1家\n济南1家\n武汉1家\n郑州1家\n长沙1家\n合肥1家\n南宁1家\n昆明1家 https://t.co/elRIP3CVfr https://t.co/15nphT0CiL"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109938968666198016",
+            "3_2109938978682277888"
+          ]
+        },
+        "author_id": "2060050991370891265",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          }
+        ],
+        "conversation_id": "2109938988169736639",
+        "created_at": "2026-10-13T09:27:10.000Z",
+        "display_text_range": [
+          0,
+          130
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T10:27:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109938988169736639"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/LaU3ekP7JD",
+              "end": 154,
+              "expanded_url": "https://x.com/Shioochicqwq/status/2109938988169736639/photo/1",
+              "media_key": "3_2109938968666198016",
+              "start": 131,
+              "url": "https://t.co/LaU3ekP7JD"
+            },
+            {
+              "display_url": "pic.x.com/LaU3ekP7JD",
+              "end": 154,
+              "expanded_url": "https://x.com/Shioochicqwq/status/2109938988169736639/photo/1",
+              "media_key": "3_2109938978682277888",
+              "start": 131,
+              "url": "https://t.co/LaU3ekP7JD"
+            },
+            {
+              "display_url": "x.com/0Yowlry/status…",
+              "end": 178,
+              "expanded_url": "https://twitter.com/0Yowlry/status/2109728984154165337",
+              "start": 155,
+              "url": "https://t.co/RkjSwJJp1X"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109938988169736639",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2109938968666198016"
+          },
+          {
+            "media_key": "3_2109938978682277888"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 12,
+          "impression_count": 6348,
+          "like_count": 49,
+          "quote_count": 0,
+          "reply_count": 9,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109728984154165337",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "隆重推出新的发展水平指数🎉\n\n「ASI 苹果发达指数」❗\n\n计算每百万人平均拥有多少家 Apple Store 直营店\n\n建议联合国人类发展指数 HDI 正式引入 ASI（Apple Store Index），与预期寿命、受教育年限、人均国民收入并列。\n\n🤓👆 https://t.co/LaU3ekP7JD https://t.co/RkjSwJJp1X"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-09-26T11:19:31.000Z",
+        "description": "Anime|Minecraft|GirlsBand|Game|Journey|NaturalScience|InformationTech|Aerospace|AmongUs|Magical Girl Witch Trials|Plants vs. Zombies",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "mail.shungleemain.com",
+                "end": 23,
+                "expanded_url": "https://mail.shungleemain.com/",
+                "start": 0,
+                "url": "https://t.co/t6gS8jViy0"
+              }
+            ]
+          }
+        },
+        "id": "1839263401845075974",
+        "is_identity_verified": false,
+        "location": "Neoaurorium City",
+        "most_recent_tweet_id": "2110006775097508073",
+        "name": "𝓶𝓸𝓻𝓽𝓲𝓼ですわ",
+        "pinned_tweet_id": "2089409688328884515",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1839263401845075974/1738872464",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1971955303194546176/7EbSCYUF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2735,
+          "following_count": 4252,
+          "like_count": 91955,
+          "listed_count": 15,
+          "media_count": 745,
+          "tweet_count": 26914
+        },
+        "url": "https://t.co/t6gS8jViy0",
+        "username": "0Yowlry",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-28T17:32:35.000Z",
+        "description": "0819阻止了那一天的到来，所以我要努力找回去",
+        "id": "2060050991370891265",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2110006316119056669",
+        "name": "汐落",
+        "pinned_tweet_id": "2096454987463197004",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2060050991370891265/1789803040",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2060051875358261249/Bpop1uMR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1067,
+          "following_count": 885,
+          "like_count": 1964,
+          "listed_count": 2,
+          "media_count": 181,
+          "tweet_count": 2055
+        },
+        "url": "",
+        "username": "Shioochicqwq",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/2108973816865067008/eES3dbLy_bigger.jpg",
+          "description": "SpaceX Super Intelligence",
+          "url": "https://twitter.com/SpaceXSI",
+          "user_id": [
+            "1661523610111193088"
+          ]
+        },
+        "created_at": "2023-11-04T04:52:34.000Z",
+        "description": "@grok it",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 5,
+                "start": 0,
+                "username": "grok"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "grok.com/download",
+                "end": 23,
+                "expanded_url": "http://grok.com/download",
+                "start": 0,
+                "url": "https://t.co/fqNKQSjjG9"
+              }
+            ]
+          }
+        },
+        "id": "1720665183188922368",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2110006790150603184",
+        "name": "Grok",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720665183188922368/1778202520",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2057885623374290944/lmj0pawP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9159704,
+          "following_count": 4,
+          "like_count": 145,
+          "listed_count": 7790,
+          "media_count": 4005918,
+          "tweet_count": 140705496
+        },
+        "url": "https://t.co/fqNKQSjjG9",
+        "username": "grok",
+        "verified": true,
+        "verified_type": "business"
+      }
+    ]
+  }
+}

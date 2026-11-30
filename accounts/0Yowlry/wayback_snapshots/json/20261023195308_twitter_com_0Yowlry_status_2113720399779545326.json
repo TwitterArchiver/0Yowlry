@@ -1,0 +1,296 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1839263401845075974",
+    "conversation_id": "2112581066037109068",
+    "created_at": "2026-10-23T19:53:08.000Z",
+    "display_text_range": [
+      12,
+      35
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-23T20:53:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113720399779545326"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1597945043251187712",
+          "start": 0,
+          "username": "Poetanexus"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "x.com/zhweaa/status/…",
+          "end": 35,
+          "expanded_url": "https://x.com/zhweaa/status/2113500355497718253?s=20",
+          "start": 12,
+          "url": "https://t.co/awLMeA1EjM"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113720399779545326",
+    "in_reply_to_user_id": "1597945043251187712",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113500355497718253",
+        "type": "quoted"
+      },
+      {
+        "id": "2112581066037109068",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Poetanexus https://t.co/awLMeA1EjM"
+  },
+  "errors": [
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2112581066037109068].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "2112581066037109068",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "2112581066037109068"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1839263401845075974",
+        "conversation_id": "2112581066037109068",
+        "created_at": "2026-10-23T19:53:08.000Z",
+        "display_text_range": [
+          12,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T20:53:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113720399779545326"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1597945043251187712",
+              "start": 0,
+              "username": "Poetanexus"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "x.com/zhweaa/status/…",
+              "end": 35,
+              "expanded_url": "https://x.com/zhweaa/status/2113500355497718253?s=20",
+              "start": 12,
+              "url": "https://t.co/awLMeA1EjM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113720399779545326",
+        "in_reply_to_user_id": "1597945043251187712",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113500355497718253",
+            "type": "quoted"
+          },
+          {
+            "id": "2112581066037109068",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Poetanexus https://t.co/awLMeA1EjM"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1690570637499154432",
+        "conversation_id": "2113500355497718253",
+        "created_at": "2026-10-23T05:18:46.000Z",
+        "display_text_range": [
+          0,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T06:18:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113500355497718253"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2113500355497718253",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 3027,
+          "like_count": 76,
+          "quote_count": 1,
+          "reply_count": 8,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "网约车司机：你说话怎么跟一个男的说话一样"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-09-26T11:19:31.000Z",
+        "description": "Anime | Minecraft | GirlsBand | Game | NaturalScience | InfoTech | Journey | Aerospace | Plants vs. Zombies | Magical Girl Witch Trials | AmongUs",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "discord.gg/hVAh6DqcSt",
+                "end": 23,
+                "expanded_url": "https://discord.gg/hVAh6DqcSt",
+                "start": 0,
+                "url": "https://t.co/ZSXFRxfEp4"
+              }
+            ]
+          }
+        },
+        "id": "1839263401845075974",
+        "is_identity_verified": false,
+        "location": "Neoaurorium City",
+        "most_recent_tweet_id": "2113720399779545326",
+        "name": "𝓶𝓸𝓻𝓽𝓲𝓼ちゃんですわ",
+        "pinned_tweet_id": "2089409688328884515",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1839263401845075974/1738872464",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1971955303194546176/7EbSCYUF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2739,
+          "following_count": 4276,
+          "like_count": 93717,
+          "listed_count": 14,
+          "media_count": 771,
+          "tweet_count": 27459
+        },
+        "url": "https://t.co/ZSXFRxfEp4",
+        "username": "0Yowlry",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-11-30T13:26:10.000Z",
+        "description": "跨出",
+        "id": "1597945043251187712",
+        "is_identity_verified": false,
+        "location": "广东",
+        "most_recent_tweet_id": "2113609997087396075",
+        "name": "普依塔",
+        "pinned_tweet_id": "2111527849622724827",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1597945043251187712/1708975978",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111079140455833600/mLfU-4Vo_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 2053,
+          "following_count": 668,
+          "like_count": 72956,
+          "listed_count": 6,
+          "media_count": 1562,
+          "tweet_count": 21816
+        },
+        "url": "",
+        "username": "Poetanexus",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-08-13T03:47:17.000Z",
+        "description": "Zhi Wei 🤗｜精益求精 不虚此行｜🗺️ 力成大旅行家 ✈️｜☝️Builder of OneLauncher 🏗️\n生活日记本在下面 🔜⤵️ ；我的项目在这里👇",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/zhweaa",
+                "end": 23,
+                "expanded_url": "http://github.com/zhweaa",
+                "start": 0,
+                "url": "https://t.co/MtaZw36Xsf"
+              }
+            ]
+          }
+        },
+        "id": "1690570637499154432",
+        "is_identity_verified": false,
+        "location": "🌐 → Yangtze Delta Region 🌏",
+        "most_recent_tweet_id": "2113684642956243438",
+        "name": "Zhi Wei 🥥🧊",
+        "pinned_tweet_id": "2045171291104403596",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1690570637499154432/1790169870",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102751600225968128/Je3rVd9S_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8636,
+          "following_count": 448,
+          "like_count": 33785,
+          "listed_count": 23,
+          "media_count": 3029,
+          "tweet_count": 22772
+        },
+        "url": "https://t.co/MtaZw36Xsf",
+        "username": "zhweaa",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

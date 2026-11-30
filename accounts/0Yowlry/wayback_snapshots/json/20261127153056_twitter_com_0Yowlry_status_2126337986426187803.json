@@ -1,0 +1,565 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1839263401845075974",
+    "conversation_id": "2117911467471114475",
+    "created_at": "2026-11-27T15:30:56.000Z",
+    "display_text_range": [
+      35,
+      53
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T16:30:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126337986426187803"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 5,
+          "id": "1720665183188922368",
+          "start": 0,
+          "username": "grok"
+        },
+        {
+          "end": 15,
+          "id": "1694388889228918784",
+          "start": 6,
+          "username": "BleazXin"
+        },
+        {
+          "end": 26,
+          "id": "2115486214434566145",
+          "start": 16,
+          "username": "kiraequal"
+        },
+        {
+          "end": 34,
+          "id": "1959893383633358848",
+          "start": 27,
+          "username": "Cbscfe"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126337986426187803",
+    "in_reply_to_user_id": "1720665183188922368",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 1,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118036496556920937",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@grok @BleazXin @kiraequal @Cbscfe 三星、索尼、华硕、联想...这些呢？"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1839263401845075974",
+        "conversation_id": "2117911467471114475",
+        "created_at": "2026-11-27T15:30:56.000Z",
+        "display_text_range": [
+          35,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T16:30:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126337986426187803"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 5,
+              "id": "1720665183188922368",
+              "start": 0,
+              "username": "grok"
+            },
+            {
+              "end": 15,
+              "id": "1694388889228918784",
+              "start": 6,
+              "username": "BleazXin"
+            },
+            {
+              "end": 26,
+              "id": "2115486214434566145",
+              "start": 16,
+              "username": "kiraequal"
+            },
+            {
+              "end": 34,
+              "id": "1959893383633358848",
+              "start": 27,
+              "username": "Cbscfe"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126337986426187803",
+        "in_reply_to_user_id": "1720665183188922368",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118036496556920937",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@grok @BleazXin @kiraequal @Cbscfe 三星、索尼、华硕、联想...这些呢？"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1720665183188922368",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1303989823011606528",
+              "name": "Tech events"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1436053202835689485",
+              "name": "Events"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "10024011738",
+              "name": "Apple - iPhone"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Mobile",
+              "id": "848985956778561538",
+              "name": "Mobile"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "The world's smartest AI, Grok 3, is now available on X and iOS. Tap below to try.\n\nGrok in X: https://x.com/i/grok\n\nGrok on iOS: https://apps.apple.com/us/app/grok/id6670324846 ",
+              "id": "1892394207127465984",
+              "name": "Grok 3 is here. Try it for free."
+            }
+          }
+        ],
+        "conversation_id": "2117911467471114475",
+        "created_at": "2026-11-04T17:43:46.000Z",
+        "display_text_range": [
+          29,
+          89
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T18:43:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118036496556920937"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1694388889228918784",
+              "start": 0,
+              "username": "BleazXin"
+            },
+            {
+              "end": 20,
+              "id": "2115486214434566145",
+              "start": 10,
+              "username": "kiraequal"
+            },
+            {
+              "end": 28,
+              "id": "1959893383633358848",
+              "start": 21,
+              "username": "Cbscfe"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118036496556920937",
+        "in_reply_to_user_id": "1694388889228918784",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "目前没有公开证据显示国行iPhone存在与小米HyperOS类似的系统级静默录屏、VoIP通话监控或无法关闭的遥测后门。\n\niOS由苹果严格控制，无法像安卓国行机那样预装GuardProvider、SystemHelper这类特权组件。国行差异主要在于iCloud数据存于云上贵州（受中国法律约束）、部分功能阉割（如CallKit），以及App Store上的国家反诈中心App（可选安装，权限高但非系统级）。\n\n分析者普遍建议敏感场景优先用海外版iPhone。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 537,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118036329951121559",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@BleazXin @kiraequal @Cbscfe 目前没有公开证据显示国行iPhone存在与小米HyperOS类似的系统级静默录屏、VoIP通话监控或无法关闭的遥测后门。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-09-26T11:19:31.000Z",
+        "description": "Anime | Minecraft | GirlsBand | Game | NaturalScience | InfoTech | Journey | Aerospace | Plants vs. Zombies | Magical Girl Witch Trials | AmongUs",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "discord.gg/hVAh6DqcSt",
+                "end": 23,
+                "expanded_url": "https://discord.gg/hVAh6DqcSt",
+                "start": 0,
+                "url": "https://t.co/ZSXFRxfEp4"
+              }
+            ]
+          }
+        },
+        "id": "1839263401845075974",
+        "is_identity_verified": false,
+        "location": "Neoaurorium City",
+        "most_recent_tweet_id": "2126337986426187803",
+        "name": "𝓶𝓸𝓻𝓽𝓲𝓼ちゃんですわ",
+        "pinned_tweet_id": "2089409688328884515",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1839263401845075974/1738872464",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1971955303194546176/7EbSCYUF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2772,
+          "following_count": 4457,
+          "like_count": 100405,
+          "listed_count": 13,
+          "media_count": 873,
+          "tweet_count": 29629
+        },
+        "url": "https://t.co/ZSXFRxfEp4",
+        "username": "0Yowlry",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/2108973816865067008/eES3dbLy_bigger.jpg",
+          "description": "SpaceX Super Intelligence",
+          "url": "https://twitter.com/SpaceXSI",
+          "user_id": [
+            "1661523610111193088"
+          ]
+        },
+        "created_at": "2023-11-04T04:52:34.000Z",
+        "description": "@grok it",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 5,
+                "start": 0,
+                "username": "grok"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "grok.com/download",
+                "end": 23,
+                "expanded_url": "http://grok.com/download",
+                "start": 0,
+                "url": "https://t.co/fqNKQSjjG9"
+              }
+            ]
+          }
+        },
+        "id": "1720665183188922368",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126338000451674251",
+        "name": "Grok",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720665183188922368/1778202520",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2057885623374290944/lmj0pawP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9455329,
+          "following_count": 4,
+          "like_count": 146,
+          "listed_count": 8280,
+          "media_count": 4113980,
+          "tweet_count": 152694696
+        },
+        "url": "https://t.co/fqNKQSjjG9",
+        "username": "grok",
+        "verified": true,
+        "verified_type": "business"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-08-23T16:39:37.000Z",
+        "description": "中国人🇨🇳｜民国101年🎂｜男同🏳️‍🌈｜简中🇨🇳&國語🇹🇼&English🇺🇸｜网络安全&网站开发｜防失联@BleazQwQ｜🟡里推@BleazSeSe｜诚信互fo｜邮箱i@bleaz.net｜博客https://t.co/cqgqZSP8D7\n在尊重我的前提下，我愿意多交些朋友",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 63,
+                "start": 54,
+                "username": "BleazQwQ"
+              },
+              {
+                "end": 77,
+                "start": 67,
+                "username": "BleazSeSe"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "blog.bleaz.net",
+                "end": 123,
+                "expanded_url": "http://blog.bleaz.net",
+                "start": 100,
+                "url": "https://t.co/cqgqZSP8D7"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "bleaz.net",
+                "end": 23,
+                "expanded_url": "https://www.bleaz.net",
+                "start": 0,
+                "url": "https://t.co/Vcsmnjxu3f"
+              }
+            ]
+          }
+        },
+        "id": "1694388889228918784",
+        "is_identity_verified": false,
+        "location": "Xiamen",
+        "most_recent_tweet_id": "2126307445022839290",
+        "name": "Bleaz 🏳️‍🌈",
+        "pinned_tweet_id": "2124569968809476424",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1694388889228918784/1795459675",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121450136043954176/4XxkcrOH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 505,
+          "following_count": 717,
+          "like_count": 3378,
+          "listed_count": 0,
+          "media_count": 50,
+          "tweet_count": 371
+        },
+        "url": "https://t.co/Vcsmnjxu3f",
+        "username": "BleazXin",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-28T16:51:43.000Z",
+        "description": "Kira.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "kiramyao.com",
+                "end": 23,
+                "expanded_url": "http://kiramyao.com",
+                "start": 0,
+                "url": "https://t.co/fTDFI0AhHA"
+              }
+            ]
+          }
+        },
+        "id": "2115486214434566145",
+        "is_identity_verified": false,
+        "location": "bed",
+        "most_recent_tweet_id": "2126325967920546000",
+        "name": "KiraEqual",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115497925631721472/xHqgzTYs_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1621,
+          "following_count": 38,
+          "like_count": 838,
+          "listed_count": 3,
+          "media_count": 30,
+          "tweet_count": 337
+        },
+        "url": "https://t.co/fTDFI0AhHA",
+        "username": "kiraequal",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-08-25T08:19:40.000Z",
+        "description": "马斯克我错了，让把我账号改成恐龙吧\n---\nCbscfe？\nRe啊。。。见到别人的样子总是让我想起你\n\nMinecraft\"指令师\" 不会多少就是\n冷知识 头像颜色有#CB5CFE\n---\n死鱼被水推着游\n\n(sync)\n---\n坟贴全是黑历史",
+        "id": "1959893383633358848",
+        "is_identity_verified": false,
+        "location": "minecraft:the_end",
+        "most_recent_tweet_id": "2126285382941839456",
+        "name": "Cbscfe",
+        "pinned_tweet_id": "1983726692716966013",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1959893383633358848/1786816926",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1980093920013918208/69qMwGpP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1050,
+          "following_count": 1114,
+          "like_count": 32208,
+          "listed_count": 4,
+          "media_count": 344,
+          "tweet_count": 11656
+        },
+        "url": "",
+        "username": "Cbscfe",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

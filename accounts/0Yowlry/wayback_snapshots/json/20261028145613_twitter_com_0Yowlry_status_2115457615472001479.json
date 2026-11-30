@@ -1,0 +1,619 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1839263401845075974",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "id": "781974596752842752",
+          "name": "Services"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10026378521",
+          "name": "Google "
+        }
+      },
+      {
+        "domain": {
+          "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+          "id": "48",
+          "name": "Product"
+        },
+        "entity": {
+          "id": "1395474411180892160",
+          "name": "Google brand conversation"
+        }
+      },
+      {
+        "domain": {
+          "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+          "id": "48",
+          "name": "Product"
+        },
+        "entity": {
+          "id": "1412579054855671809",
+          "name": "Google Innovation"
+        }
+      }
+    ],
+    "conversation_id": "2115299808101728764",
+    "created_at": "2026-10-28T14:56:13.000Z",
+    "display_text_range": [
+      40,
+      120
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-28T15:56:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115457615472001479"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2050253104935997440",
+          "start": 0,
+          "username": "auspiceshirley"
+        },
+        {
+          "end": 24,
+          "id": "605805760",
+          "start": 16,
+          "username": "Outlook"
+        },
+        {
+          "end": 31,
+          "id": "38679388",
+          "start": 25,
+          "username": "gmail"
+        },
+        {
+          "end": 39,
+          "id": "6564542",
+          "start": 32,
+          "username": "proton"
+        },
+        {
+          "end": 55,
+          "id": "2050253104935997440",
+          "start": 40,
+          "username": "auspiceshirley"
+        },
+        {
+          "end": 76,
+          "id": "2050253104935997440",
+          "start": 61,
+          "username": "auspiceshirley"
+        },
+        {
+          "end": 95,
+          "id": "2050253104935997440",
+          "start": 80,
+          "username": "auspiceshirley"
+        },
+        {
+          "end": 115,
+          "id": "2050253104935997440",
+          "start": 100,
+          "username": "auspiceshirley"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115457615472001479",
+    "in_reply_to_user_id": "2050253104935997440",
+    "lang": "in",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 1,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115299808101728764",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@auspiceshirley @Outlook @gmail @proton @auspiceshirley.info\n@auspiceshirley.io\n@auspiceshirley.org\n@auspiceshirley.tech"
+  },
+  "errors": [
+    {
+      "detail": "User has been suspended: [proton].",
+      "parameter": "entities.mentions.username",
+      "resource_id": "proton",
+      "resource_type": "user",
+      "title": "Forbidden",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "proton"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1839263401845075974",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026378521",
+              "name": "Google "
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1395474411180892160",
+              "name": "Google brand conversation"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1412579054855671809",
+              "name": "Google Innovation"
+            }
+          }
+        ],
+        "conversation_id": "2115299808101728764",
+        "created_at": "2026-10-28T14:56:13.000Z",
+        "display_text_range": [
+          40,
+          120
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T15:56:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115457615472001479"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2050253104935997440",
+              "start": 0,
+              "username": "auspiceshirley"
+            },
+            {
+              "end": 24,
+              "id": "605805760",
+              "start": 16,
+              "username": "Outlook"
+            },
+            {
+              "end": 31,
+              "id": "38679388",
+              "start": 25,
+              "username": "gmail"
+            },
+            {
+              "end": 39,
+              "id": "6564542",
+              "start": 32,
+              "username": "proton"
+            },
+            {
+              "end": 55,
+              "id": "2050253104935997440",
+              "start": 40,
+              "username": "auspiceshirley"
+            },
+            {
+              "end": 76,
+              "id": "2050253104935997440",
+              "start": 61,
+              "username": "auspiceshirley"
+            },
+            {
+              "end": 95,
+              "id": "2050253104935997440",
+              "start": 80,
+              "username": "auspiceshirley"
+            },
+            {
+              "end": 115,
+              "id": "2050253104935997440",
+              "start": 100,
+              "username": "auspiceshirley"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115457615472001479",
+        "in_reply_to_user_id": "2050253104935997440",
+        "lang": "in",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115299808101728764",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@auspiceshirley @Outlook @gmail @proton @auspiceshirley.info\n@auspiceshirley.io\n@auspiceshirley.org\n@auspiceshirley.tech"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2050253104935997440",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026378521",
+              "name": "Google "
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1395474411180892160",
+              "name": "Google brand conversation"
+            }
+          }
+        ],
+        "conversation_id": "2115299808101728764",
+        "created_at": "2026-10-28T04:29:09.000Z",
+        "display_text_range": [
+          0,
+          107
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T05:29:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115299808101728764"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2050253104935997440",
+              "start": 0,
+              "username": "auspiceshirley"
+            },
+            {
+              "end": 35,
+              "id": "2050253104935997440",
+              "start": 20,
+              "username": "auspiceshirley"
+            },
+            {
+              "end": 55,
+              "id": "2050253104935997440",
+              "start": 40,
+              "username": "auspiceshirley"
+            },
+            {
+              "end": 68,
+              "id": "605805760",
+              "start": 60,
+              "username": "Outlook"
+            },
+            {
+              "end": 92,
+              "id": "38679388",
+              "start": 86,
+              "username": "gmail"
+            },
+            {
+              "end": 104,
+              "id": "6564542",
+              "start": 97,
+              "username": "proton"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "x.com/0Yowlry/status…",
+              "end": 131,
+              "expanded_url": "https://twitter.com/0Yowlry/status/2096694547665584590",
+              "start": 108,
+              "url": "https://t.co/dW5VJR0K4F"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115299808101728764",
+        "in_reply_to_user_id": "2050253104935997440",
+        "lang": "pt",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 82,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2096694547665584590",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@auspiceshirley.com\n@auspiceshirley.dev\n@auspiceshirley.org\n@outlook.com\n@hotmail.com\n@gmail.com\n@proton.me https://t.co/dW5VJR0K4F"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-09-26T11:19:31.000Z",
+        "description": "Anime | Minecraft | GirlsBand | Game | NaturalScience | InfoTech | Journey | Aerospace | Plants vs. Zombies | Magical Girl Witch Trials | AmongUs",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "discord.gg/hVAh6DqcSt",
+                "end": 23,
+                "expanded_url": "https://discord.gg/hVAh6DqcSt",
+                "start": 0,
+                "url": "https://t.co/ZSXFRxfEp4"
+              }
+            ]
+          }
+        },
+        "id": "1839263401845075974",
+        "is_identity_verified": false,
+        "location": "Neoaurorium City",
+        "most_recent_tweet_id": "2115457615472001479",
+        "name": "𝓶𝓸𝓻𝓽𝓲𝓼ちゃんですわ",
+        "pinned_tweet_id": "2089409688328884515",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1839263401845075974/1738872464",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1971955303194546176/7EbSCYUF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2742,
+          "following_count": 4285,
+          "like_count": 94662,
+          "listed_count": 13,
+          "media_count": 782,
+          "tweet_count": 27779
+        },
+        "url": "https://t.co/ZSXFRxfEp4",
+        "username": "0Yowlry",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-01T16:38:27.000Z",
+        "description": "I think I might have fallen in love with a girl I've imagined.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "me.auspiceshirley.dev",
+                "end": 23,
+                "expanded_url": "https://me.auspiceshirley.dev",
+                "start": 0,
+                "url": "https://t.co/1qfE6dIPvx"
+              }
+            ]
+          }
+        },
+        "id": "2050253104935997440",
+        "is_identity_verified": false,
+        "location": "UTC+8",
+        "most_recent_tweet_id": "2115451341078516153",
+        "name": "Shirley Auspice",
+        "pinned_tweet_id": "2115112962201641322",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2050253104935997440/1780333609",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2050253824372412417/h-oCtpG6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1104,
+          "following_count": 325,
+          "like_count": 3125,
+          "listed_count": 4,
+          "media_count": 972,
+          "tweet_count": 6262
+        },
+        "url": "https://t.co/1qfE6dIPvx",
+        "username": "auspiceshirley",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/2102444721419485184/NCrN1V_3_bigger.jpg",
+          "description": "Microsoft Copilot",
+          "url": "https://twitter.com/MSFTCopilot",
+          "user_id": [
+            "898250146797846528"
+          ]
+        },
+        "created_at": "2012-06-11T22:34:55.000Z",
+        "description": "News and tips from the Microsoft #Outlook team.\nSupport: https://t.co/avkFjz1rex or @MicrosoftHelps",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 41,
+                "start": 33,
+                "tag": "Outlook"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 99,
+                "start": 84,
+                "username": "MicrosoftHelps"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "Support.microsoft.com/Outlook",
+                "end": 80,
+                "expanded_url": "http://Support.microsoft.com/Outlook",
+                "start": 57,
+                "url": "https://t.co/avkFjz1rex"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "Outlook.com",
+                "end": 23,
+                "expanded_url": "http://Outlook.com",
+                "start": 0,
+                "url": "https://t.co/BYhpPGXxca"
+              }
+            ]
+          }
+        },
+        "id": "605805760",
+        "is_identity_verified": false,
+        "location": "Redmond, WA",
+        "most_recent_tweet_id": "2114666509821751496",
+        "name": "Microsoft Outlook",
+        "pinned_tweet_id": "2048849699994492930",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/605805760/1759343080",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1973454025598423040/fIFOu08p_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1118765,
+          "following_count": 14,
+          "like_count": 1592,
+          "listed_count": 4181,
+          "media_count": 1521,
+          "tweet_count": 127464
+        },
+        "url": "https://t.co/BYhpPGXxca",
+        "username": "Outlook",
+        "verified": true,
+        "verified_type": "business"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2009-05-08T14:53:10.000Z",
+        "description": "News, tips and tricks from the Gmail team. Need help? Fly on over to our Help Center or forum.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "gmail.com",
+                "end": 23,
+                "expanded_url": "http://www.gmail.com",
+                "start": 0,
+                "url": "https://t.co/blxQVt1MOk"
+              }
+            ]
+          }
+        },
+        "id": "38679388",
+        "is_identity_verified": false,
+        "location": "Mountain View, CA",
+        "most_recent_tweet_id": "2115443604302799237",
+        "name": "Gmail",
+        "pinned_tweet_id": "2112221487008796917",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/38679388/1556811427",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2056831771652526080/ioKbIYou_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6359191,
+          "following_count": 112,
+          "like_count": 878,
+          "listed_count": 17359,
+          "media_count": 978,
+          "tweet_count": 373798
+        },
+        "url": "https://t.co/blxQVt1MOk",
+        "username": "gmail",
+        "verified": true,
+        "verified_type": "business"
+      }
+    ]
+  }
+}

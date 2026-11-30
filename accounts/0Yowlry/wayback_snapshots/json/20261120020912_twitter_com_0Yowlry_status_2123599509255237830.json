@@ -1,0 +1,352 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1839263401845075974",
+    "conversation_id": "2123341687657583034",
+    "created_at": "2026-11-20T02:09:12.000Z",
+    "display_text_range": [
+      17,
+      40
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-20T03:09:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123599509255237830"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1224250039100309506",
+          "start": 0,
+          "username": "Huahua479429851"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "x.com/0Yowlry/status…",
+          "end": 40,
+          "expanded_url": "https://x.com/0Yowlry/status/2123356743749288013",
+          "start": 17,
+          "url": "https://t.co/PN7eYpXhnT"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123599509255237830",
+    "in_reply_to_user_id": "1224250039100309506",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123356743749288013",
+        "type": "quoted"
+      },
+      {
+        "id": "2123593313475600615",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Huahua479429851 https://t.co/PN7eYpXhnT"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1839263401845075974",
+        "conversation_id": "2123341687657583034",
+        "created_at": "2026-11-20T02:09:12.000Z",
+        "display_text_range": [
+          17,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T03:09:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123599509255237830"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1224250039100309506",
+              "start": 0,
+              "username": "Huahua479429851"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "x.com/0Yowlry/status…",
+              "end": 40,
+              "expanded_url": "https://x.com/0Yowlry/status/2123356743749288013",
+              "start": 17,
+              "url": "https://t.co/PN7eYpXhnT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123599509255237830",
+        "in_reply_to_user_id": "1224250039100309506",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123356743749288013",
+            "type": "quoted"
+          },
+          {
+            "id": "2123593313475600615",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Huahua479429851 https://t.co/PN7eYpXhnT"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1224250039100309506",
+        "conversation_id": "2123341687657583034",
+        "created_at": "2026-11-20T01:44:35.000Z",
+        "display_text_range": [
+          9,
+          55
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T02:44:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123593313475600615"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1839263401845075974",
+              "start": 0,
+              "username": "0Yowlry"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123593313475600615",
+        "in_reply_to_user_id": "1839263401845075974",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 17,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123341687657583034",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@0Yowlry 我倒是觉得翻译的很准确，LLM输出就不是字而是一个一个词，然后是最小单位，用元，组合起来词元"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1839263401845075974",
+        "conversation_id": "2123341687657583034",
+        "created_at": "2026-11-19T10:04:32.000Z",
+        "display_text_range": [
+          11,
+          152
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T11:04:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123356743749288013"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "4810524492",
+              "start": 0,
+              "username": "JesseLiOH"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123356743749288013",
+        "in_reply_to_user_id": "4810524492",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 3775,
+          "like_count": 28,
+          "quote_count": 1,
+          "reply_count": 4,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123354689953829172",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@JesseLiOH 除了文本，图片、音频、视频、动作也都是“词”吗。并且token本就不是语言学上的\"word\"，而是计算序列的基本向量槽位，输入数据经过各自模态的编码器压缩映射后排成一维序列送入自注意力机制进行矩阵运算的单个向量单元。就算是text token，也是大规模语料库中的字符串共现统计频率"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-09-26T11:19:31.000Z",
+        "description": "Anime | Minecraft | GirlsBand | Game | NaturalScience | InfoTech | Journey | Aerospace | Plants vs. Zombies | Magical Girl Witch Trials | AmongUs",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "discord.gg/hVAh6DqcSt",
+                "end": 23,
+                "expanded_url": "https://discord.gg/hVAh6DqcSt",
+                "start": 0,
+                "url": "https://t.co/ZSXFRxfEp4"
+              }
+            ]
+          }
+        },
+        "id": "1839263401845075974",
+        "is_identity_verified": false,
+        "location": "Neoaurorium City",
+        "most_recent_tweet_id": "2123599509255237830",
+        "name": "𝓶𝓸𝓻𝓽𝓲𝓼ちゃんですわ",
+        "pinned_tweet_id": "2089409688328884515",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1839263401845075974/1738872464",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1971955303194546176/7EbSCYUF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2778,
+          "following_count": 4414,
+          "like_count": 98502,
+          "listed_count": 13,
+          "media_count": 850,
+          "tweet_count": 29028
+        },
+        "url": "https://t.co/ZSXFRxfEp4",
+        "username": "0Yowlry",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-02-03T08:36:05.000Z",
+        "description": "玩玩",
+        "id": "1224250039100309506",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123593930310889712",
+        "name": "Huahua",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1224250039100309506/1583772197",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1237056053407186946/n8cXvj1W_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4,
+          "following_count": 21,
+          "like_count": 1,
+          "listed_count": 0,
+          "media_count": 16,
+          "tweet_count": 359
+        },
+        "url": "",
+        "username": "Huahua479429851",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-01-25T04:15:00.000Z",
+        "description": "(he/him) FrSCN｜硫氰酸钫🉑\nLife is flying, maths and Touhou. SE - AC*G\n普通话 | English | 日本語 | français",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "my.flightradar24.com/ForeverZZR_666",
+                "end": 23,
+                "expanded_url": "https://my.flightradar24.com/ForeverZZR_666",
+                "start": 0,
+                "url": "https://t.co/Vwzjqpf9R8"
+              }
+            ]
+          }
+        },
+        "id": "4810524492",
+        "is_identity_verified": false,
+        "location": "Calgary, Alberta",
+        "most_recent_tweet_id": "2123598975630725309",
+        "name": "🇨🇦 CYYCの假车万入",
+        "pinned_tweet_id": "2065679351367291321",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/4810524492/1677862355",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1739637897207398400/ifL0uran_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1195,
+          "following_count": 1899,
+          "like_count": 11913,
+          "listed_count": 5,
+          "media_count": 3754,
+          "tweet_count": 15101
+        },
+        "url": "https://t.co/Vwzjqpf9R8",
+        "username": "JesseLiOH",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

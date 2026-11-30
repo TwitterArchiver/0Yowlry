@@ -1,0 +1,312 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1839263401845075974",
+    "conversation_id": "2119079502131392819",
+    "created_at": "2026-11-07T14:48:18.000Z",
+    "display_text_range": [
+      0,
+      142
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-07T15:48:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119079502131392819"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2087143202486718464",
+          "start": 3,
+          "username": "make_claude"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119079502131392819",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1350
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115501814090969583",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @make_claude: 中国社区逆向拆解了Claude的封号机制。以下是他们的发现\n\nClaude使用积分制。注册时账号获得初始分数，之后根据行为加分或扣分。低于阈值直接封号。回分很难\n\n影响分数的因素:\n\n注册\n&gt; 干净IP是最重要的因素。不一定要家宽，但必须干净…"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 18000,
+        "height": 1920,
+        "media_key": "13_2115501663548997632",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2115501663548997632/img/vJqM8Y8e_aydwKLp.jpg",
+        "public_metrics": {
+          "view_count": 778603
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115501663548997632/vid/avc1/720x1280/gwGPIZRivrBtuRQt.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2115501663548997632/pl/OF-hOUKAYbGCTOzl.m3u8"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115501663548997632/vid/avc1/1080x1920/2dwa7K1XP3yvITI6.mp4"
+          },
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115501663548997632/vid/avc1/320x568/qy_IUBBRtxubb3Qa.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115501663548997632/vid/avc1/480x852/pOPdiDwMcmqV5pre.mp4"
+          }
+        ],
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1839263401845075974",
+        "conversation_id": "2119079502131392819",
+        "created_at": "2026-11-07T14:48:18.000Z",
+        "display_text_range": [
+          0,
+          142
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T15:48:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119079502131392819"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2087143202486718464",
+              "start": 3,
+              "username": "make_claude"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119079502131392819",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1350
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115501814090969583",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @make_claude: 中国社区逆向拆解了Claude的封号机制。以下是他们的发现\n\nClaude使用积分制。注册时账号获得初始分数，之后根据行为加分或扣分。低于阈值直接封号。回分很难\n\n影响分数的因素:\n\n注册\n&gt; 干净IP是最重要的因素。不一定要家宽，但必须干净…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2115501663548997632"
+          ]
+        },
+        "author_id": "2087143202486718464",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1412579054855671809",
+              "name": "Google Innovation"
+            }
+          }
+        ],
+        "conversation_id": "2115501814090969583",
+        "created_at": "2026-10-28T17:51:51.000Z",
+        "display_text_range": [
+          0,
+          158
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T18:51:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115501814090969583"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/6IbKs7VGRw",
+              "end": 182,
+              "expanded_url": "https://x.com/make_claude/status/2115501814090969583/video/1",
+              "media_key": "13_2115501663548997632",
+              "start": 159,
+              "url": "https://t.co/6IbKs7VGRw"
+            },
+            {
+              "display_url": "x.com/make_claude/st…",
+              "end": 206,
+              "expanded_url": "https://twitter.com/make_claude/status/2094501037138952381",
+              "start": 183,
+              "url": "https://t.co/kOGPStmQ9C"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115501814090969583",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2115501663548997632"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "中国社区逆向拆解了Claude的封号机制。以下是他们的发现\n\nClaude使用积分制。注册时账号获得初始分数，之后根据行为加分或扣分。低于阈值直接封号。回分很难\n\n影响分数的因素:\n\n注册\n> 干净IP是最重要的因素。不一定要家宽，但必须干净\n> Gmail已经不是最优选，有权重更高的邮箱服务\n> 注册时直接弹KYC的号可以扔了\n> 用手机App注册会加分\n\n支付\n> 刚注册就订阅会扣分\n> 直接上Max会大幅扣分。最好等两天先订Pro\n> 支付时弹KYC说明账号在考察期，但不一定会封\n> 国外实体银行卡加分。Google Play也行。虚拟卡扣分\n\n使用\n> 不要一次把限额用完。宁可两个号轮换也不要一个号撸到底\n> Desktop客户端有少量加分。尽量少用网页端\n> 手机端也有少量加分\n> 开启记忆功能加分。记忆文件越多分越高\n\nIP和设备\n> 稳定性是关键。不要跳IP，尽量一直用同一个\n> 代理必须全局模式并开启TUN\n> 多设备登录大幅扣分。理想状态是一台电脑一个客户端\n> 频繁换IP、频繁登录、高并发都会大幅扣分\n\n账号年龄\n> 老号有巨大的容错空间。2023年的号明显更高\n> 分数随时间增长，但很慢\n\n其他\n> Windows和macOS没区别。Linux会扣分\n> 时区和语言基本不影响。不会因为北京时间就封号\n> 跟Claude说自己是中国人没问题，记忆不会触发封号\n> 大量使用Fable会扣分\n> 升级Max大概率进入观察期，除非是高权重老号\n\n观察期和封号\n> 接近阈值时账号可能进入观察期。典型特征是掉登录\n> 观察期继续扣分就会封号\n> 高分号可以扛过多次观察期\n\n关注我，拆解你每天在用的服务背后到底怎么运作的"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 14944,
+          "impression_count": 2094536,
+          "like_count": 14402,
+          "quote_count": 312,
+          "reply_count": 533,
+          "retweet_count": 1350
+        },
+        "referenced_tweets": [
+          {
+            "id": "2094501037138952381",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "中国社区逆向拆解了Claude的封号机制。以下是他们的发现\n\nClaude使用积分制。注册时账号获得初始分数，之后根据行为加分或扣分。低于阈值直接封号。回分很难\n\n影响分数的因素:\n\n注册\n&gt; 干净IP是最重要的因素。不一定要家宽，但必须干净\n&gt; Gmail已经不是最优选，有权重更高的邮箱服务\n&gt; https://t.co/6IbKs7VGRw https://t.co/kOGPStmQ9C"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-09-26T11:19:31.000Z",
+        "description": "Anime | Minecraft | GirlsBand | Game | NaturalScience | InfoTech | Journey | Aerospace | Plants vs. Zombies | Magical Girl Witch Trials | AmongUs",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "discord.gg/hVAh6DqcSt",
+                "end": 23,
+                "expanded_url": "https://discord.gg/hVAh6DqcSt",
+                "start": 0,
+                "url": "https://t.co/ZSXFRxfEp4"
+              }
+            ]
+          }
+        },
+        "id": "1839263401845075974",
+        "is_identity_verified": false,
+        "location": "Neoaurorium City",
+        "most_recent_tweet_id": "2119079502131392819",
+        "name": "𝓶𝓸𝓻𝓽𝓲𝓼ちゃんですわ",
+        "pinned_tweet_id": "2089409688328884515",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1839263401845075974/1738872464",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1971955303194546176/7EbSCYUF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2748,
+          "following_count": 4317,
+          "like_count": 95897,
+          "listed_count": 13,
+          "media_count": 814,
+          "tweet_count": 28235
+        },
+        "url": "https://t.co/ZSXFRxfEp4",
+        "username": "0Yowlry",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-11T11:47:19.000Z",
+        "description": "",
+        "id": "2087143202486718464",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118726546743599471",
+        "name": "make claude",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2087143202486718464/1787148876",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090079984790462464/o4z-co-Q_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4003,
+          "following_count": 56,
+          "like_count": 274,
+          "listed_count": 30,
+          "media_count": 68,
+          "tweet_count": 91
+        },
+        "url": "",
+        "username": "make_claude",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
