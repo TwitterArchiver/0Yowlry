@@ -1,0 +1,649 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1839263401845075974",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "1168499224297656321",
+          "name": "Discord"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1168499224297656321",
+          "name": "Discord"
+        }
+      },
+      {
+        "domain": {
+          "description": "for individual and types of technology, e.g., food technology, 3D printing",
+          "id": "165",
+          "name": "Technology"
+        },
+        "entity": {
+          "id": "1196446161223028736",
+          "name": "Social media"
+        }
+      }
+    ],
+    "conversation_id": "2129721972552823142",
+    "created_at": "2026-12-08T08:35:48.000Z",
+    "display_text_range": [
+      118,
+      128
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-08T09:35:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130219782289109103"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1699273459325390848",
+          "start": 0,
+          "username": "DurantRaym93677"
+        },
+        {
+          "end": 27,
+          "id": "2092667492531605504",
+          "start": 17,
+          "username": "aginlab12"
+        },
+        {
+          "end": 40,
+          "id": "2057345121834946560",
+          "start": 28,
+          "username": "maybe_fuckU"
+        },
+        {
+          "end": 56,
+          "id": "1452704189709176832",
+          "start": 41,
+          "username": "Ren_LinshiJidi"
+        },
+        {
+          "end": 68,
+          "id": "2126356904792506368",
+          "start": 57,
+          "username": "RenDeJieju"
+        },
+        {
+          "end": 81,
+          "id": "1980140172726673408",
+          "start": 69,
+          "username": "RenChan_VmV"
+        },
+        {
+          "end": 93,
+          "id": "2037575598730584064",
+          "start": 82,
+          "username": "RenChanT_T"
+        },
+        {
+          "end": 105,
+          "id": "2065814331250651136",
+          "start": 94,
+          "username": "RenChanXoX"
+        },
+        {
+          "end": 117,
+          "id": "2088463275289968640",
+          "start": 106,
+          "username": "RenChanOwO"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130219782289109103",
+    "in_reply_to_user_id": "1699273459325390848",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129754604892271064",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@DurantRaym93677 @aginlab12 @maybe_fuckU @Ren_LinshiJidi @RenDeJieju @RenChan_VmV @RenChanT_T @RenChanXoX @RenChanOwO 可以加discord"
+  },
+  "errors": [
+    {
+      "detail": "User has been suspended: [RenChan_VmV].",
+      "parameter": "entities.mentions.username",
+      "resource_id": "RenChan_VmV",
+      "resource_type": "user",
+      "title": "Forbidden",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "RenChan_VmV"
+    },
+    {
+      "detail": "User has been suspended: [RenChanT_T].",
+      "parameter": "entities.mentions.username",
+      "resource_id": "RenChanT_T",
+      "resource_type": "user",
+      "title": "Forbidden",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "RenChanT_T"
+    },
+    {
+      "detail": "User has been suspended: [RenChanXoX].",
+      "parameter": "entities.mentions.username",
+      "resource_id": "RenChanXoX",
+      "resource_type": "user",
+      "title": "Forbidden",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "RenChanXoX"
+    },
+    {
+      "detail": "User has been suspended: [RenChanOwO].",
+      "parameter": "entities.mentions.username",
+      "resource_id": "RenChanOwO",
+      "resource_type": "user",
+      "title": "Forbidden",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "RenChanOwO"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1839263401845075974",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1168499224297656321",
+              "name": "Discord"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1168499224297656321",
+              "name": "Discord"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "id": "1196446161223028736",
+              "name": "Social media"
+            }
+          }
+        ],
+        "conversation_id": "2129721972552823142",
+        "created_at": "2026-12-08T08:35:48.000Z",
+        "display_text_range": [
+          118,
+          128
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T09:35:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130219782289109103"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1699273459325390848",
+              "start": 0,
+              "username": "DurantRaym93677"
+            },
+            {
+              "end": 27,
+              "id": "2092667492531605504",
+              "start": 17,
+              "username": "aginlab12"
+            },
+            {
+              "end": 40,
+              "id": "2057345121834946560",
+              "start": 28,
+              "username": "maybe_fuckU"
+            },
+            {
+              "end": 56,
+              "id": "1452704189709176832",
+              "start": 41,
+              "username": "Ren_LinshiJidi"
+            },
+            {
+              "end": 68,
+              "id": "2126356904792506368",
+              "start": 57,
+              "username": "RenDeJieju"
+            },
+            {
+              "end": 81,
+              "id": "1980140172726673408",
+              "start": 69,
+              "username": "RenChan_VmV"
+            },
+            {
+              "end": 93,
+              "id": "2037575598730584064",
+              "start": 82,
+              "username": "RenChanT_T"
+            },
+            {
+              "end": 105,
+              "id": "2065814331250651136",
+              "start": 94,
+              "username": "RenChanXoX"
+            },
+            {
+              "end": 117,
+              "id": "2088463275289968640",
+              "start": 106,
+              "username": "RenChanOwO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130219782289109103",
+        "in_reply_to_user_id": "1699273459325390848",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129754604892271064",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@DurantRaym93677 @aginlab12 @maybe_fuckU @Ren_LinshiJidi @RenDeJieju @RenChan_VmV @RenChanT_T @RenChanXoX @RenChanOwO 可以加discord"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1699273459325390848",
+        "conversation_id": "2129721972552823142",
+        "created_at": "2026-12-07T01:47:21.000Z",
+        "display_text_range": [
+          101,
+          125
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T02:47:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129754604892271064"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2092667492531605504",
+              "start": 0,
+              "username": "aginlab12"
+            },
+            {
+              "end": 23,
+              "id": "2057345121834946560",
+              "start": 11,
+              "username": "maybe_fuckU"
+            },
+            {
+              "end": 39,
+              "id": "1452704189709176832",
+              "start": 24,
+              "username": "Ren_LinshiJidi"
+            },
+            {
+              "end": 51,
+              "id": "2126356904792506368",
+              "start": 40,
+              "username": "RenDeJieju"
+            },
+            {
+              "end": 64,
+              "id": "1980140172726673408",
+              "start": 52,
+              "username": "RenChan_VmV"
+            },
+            {
+              "end": 76,
+              "id": "2037575598730584064",
+              "start": 65,
+              "username": "RenChanT_T"
+            },
+            {
+              "end": 88,
+              "id": "2065814331250651136",
+              "start": 77,
+              "username": "RenChanXoX"
+            },
+            {
+              "end": 100,
+              "id": "2088463275289968640",
+              "start": 89,
+              "username": "RenChanOwO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129754604892271064",
+        "in_reply_to_user_id": "2092667492531605504",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 381,
+          "like_count": 9,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129721972552823142",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@aginlab12 @maybe_fuckU @Ren_LinshiJidi @RenDeJieju @RenChan_VmV @RenChanT_T @RenChanXoX @RenChanOwO 莲花酥用tg之类的吗🥺🥺 我们爱着你并且会想你的"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-09-26T11:19:31.000Z",
+        "description": "Anime | Minecraft | GirlsBand | Game | NaturalScience | InfoTech | Journey | Aerospace | Plants vs. Zombies | Magical Girl Witch Trials | AmongUs",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "discord.gg/hVAh6DqcSt",
+                "end": 23,
+                "expanded_url": "https://discord.gg/hVAh6DqcSt",
+                "start": 0,
+                "url": "https://t.co/ZSXFRxfEp4"
+              }
+            ]
+          }
+        },
+        "id": "1839263401845075974",
+        "is_identity_verified": false,
+        "location": "Neoaurorium City",
+        "most_recent_tweet_id": "2130219782289109103",
+        "name": "𝓶𝓸𝓻𝓽𝓲𝓼ちゃんですわ",
+        "pinned_tweet_id": "2089409688328884515",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1839263401845075974/1738872464",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1971955303194546176/7EbSCYUF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2799,
+          "following_count": 4502,
+          "like_count": 101777,
+          "listed_count": 12,
+          "media_count": 883,
+          "tweet_count": 30018
+        },
+        "url": "https://t.co/ZSXFRxfEp4",
+        "username": "0Yowlry",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-09-06T04:09:04.000Z",
+        "description": "🍊 あぁ 闇はただ純粋で | \n🚼🔑裏: @AmmieColl84391 / 🌠サブ: @AuroraYume (フォロー大歓迎) | 💼 Speaker of the Parliament of @enchenia | 💕 @Chiyorin0908",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 36,
+                "start": 21,
+                "username": "AmmieColl84391"
+              },
+              {
+                "end": 55,
+                "start": 44,
+                "username": "AuroraYume"
+              },
+              {
+                "end": 108,
+                "start": 99,
+                "username": "enchenia"
+              },
+              {
+                "end": 126,
+                "start": 113,
+                "username": "Chiyorin0908"
+              }
+            ]
+          }
+        },
+        "id": "1699273459325390848",
+        "is_identity_verified": false,
+        "location": "Japan",
+        "most_recent_tweet_id": "2130198538651070813",
+        "name": "Luke 鈴木 さくらみ⛩️",
+        "pinned_tweet_id": "1991375034833883218",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1699273459325390848/1738540793",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2036740912668389376/LWPePSYk_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4037,
+          "following_count": 4653,
+          "like_count": 56998,
+          "listed_count": 20,
+          "media_count": 694,
+          "tweet_count": 14353
+        },
+        "url": "",
+        "username": "DurantRaym93677",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-26T17:37:45.000Z",
+        "description": "May we meet again in the sunlight\n🩵🩷🤍💛💜🖤INFP\n里推@Lanbmiiww @rinolan12\nMtX/F•non-binary｜LGBTQ➕｜民国99年组装出厂｜she/her｜天残也不年龄党｜queer\n小证hrt：26.6.16",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 57,
+                "start": 47,
+                "username": "Lanbmiiww"
+              },
+              {
+                "end": 68,
+                "start": 58,
+                "username": "rinolan12"
+              }
+            ]
+          }
+        },
+        "id": "2092667492531605504",
+        "is_identity_verified": false,
+        "location": "康米天国",
+        "most_recent_tweet_id": "2130140745176883340",
+        "name": "兰维妮娅🏳️‍⚧️☭🏳️‍🌈",
+        "pinned_tweet_id": "2106861676662493388",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2092667492531605504/1793355253",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111365457693552640/gUmIOrxC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1927,
+          "following_count": 1739,
+          "like_count": 35254,
+          "listed_count": 12,
+          "media_count": 54,
+          "tweet_count": 4957
+        },
+        "url": "",
+        "username": "aginlab12",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-21T06:18:04.000Z",
+        "description": "When Adam delved and Eve span, who was then the gentleman?",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "x.com/i/chat/group_j…",
+                "end": 23,
+                "expanded_url": "https://x.com/i/chat/group_join/g2109840693258764436/1RruO03aAm",
+                "start": 0,
+                "url": "https://t.co/hilFMHiruM"
+              }
+            ]
+          }
+        },
+        "id": "2057345121834946560",
+        "is_identity_verified": false,
+        "location": "Brisbane,Australia",
+        "most_recent_tweet_id": "2129477151565185447",
+        "name": "王梦圆🏳️‍🌈🏳️‍⚧️🇦🇺🇨🇦",
+        "pinned_tweet_id": "2127945075305111646",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2057345121834946560/1790997205",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118360582378102784/q_OZvR2t_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 1110,
+          "following_count": 595,
+          "like_count": 879,
+          "listed_count": 1,
+          "media_count": 214,
+          "tweet_count": 1854
+        },
+        "url": "https://t.co/hilFMHiruM",
+        "username": "maybe_fuckU",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-10-25T18:30:53.000Z",
+        "description": "憧憬成为可爱的男孩子(≧◡≦)如你所见这里是15岁男初碎碎念的地方呀～|\n那啥其实我昵称第一个字才是我真正的昵称|\n嗯对就是这个人很命苦所以请follow他 以及马斯克清汤大老爷能不能还给我1600fo大号|\nIch Liebe Deutschland🇩🇪🇪🇺❤️|\n@RenDeJieju 是六号机 请fo😘",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 145,
+                "start": 134,
+                "username": "RenDeJieju"
+              }
+            ]
+          }
+        },
+        "id": "1452704189709176832",
+        "is_identity_verified": false,
+        "location": "四川省南充市精神衛生中心",
+        "most_recent_tweet_id": "2130219737288487255",
+        "name": "（蓮）苏晓怜🏳️‍🌈🇺🇳🌹五代目/平权友爱TV",
+        "pinned_tweet_id": "2129774563135537289",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1452704189709176832/1795942378",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2129693825732136960/CBF86mIM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 202,
+          "following_count": 338,
+          "like_count": 4169,
+          "listed_count": 0,
+          "media_count": 4,
+          "tweet_count": 333
+        },
+        "url": "",
+        "username": "Ren_LinshiJidi",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-27T16:50:09.000Z",
+        "description": "是我",
+        "id": "2126356904792506368",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2130154544441311310",
+        "name": "漣小朋",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2130153581785530369/cOvJRa86_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 70,
+          "following_count": 20,
+          "like_count": 32,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 10
+        },
+        "url": "",
+        "username": "RenDeJieju",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

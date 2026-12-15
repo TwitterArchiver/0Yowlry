@@ -1,0 +1,407 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1839263401845075974",
+    "conversation_id": "1640738227358412800",
+    "created_at": "2026-12-10T18:13:10.000Z",
+    "display_text_range": [
+      15,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-10T19:13:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131089858672365873"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "3018975387",
+          "start": 0,
+          "username": "hanawa_hinata"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131089858672365873",
+    "in_reply_to_user_id": "3018975387",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "1640738227358412800",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@hanawa_hinata 诺基亚现在停产了"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1536,
+        "media_key": "3_1640738208227917827",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/FsUStRbWAAMolHN.jpg",
+        "width": 2048
+      },
+      {
+        "height": 400,
+        "media_key": "3_1640738213697314817",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/FsUStlzWYAEEHQN.jpg",
+        "width": 838
+      },
+      {
+        "height": 640,
+        "media_key": "3_1640738218600550402",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/FsUSt4EX0AIdVB1.jpg",
+        "width": 916
+      },
+      {
+        "height": 702,
+        "media_key": "3_1640738222476083207",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/FsUSuGgXwAcZBWV.jpg",
+        "width": 782
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1839263401845075974",
+        "conversation_id": "1640738227358412800",
+        "created_at": "2026-12-10T18:13:10.000Z",
+        "display_text_range": [
+          15,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T19:13:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131089858672365873"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "3018975387",
+              "start": 0,
+              "username": "hanawa_hinata"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131089858672365873",
+        "in_reply_to_user_id": "3018975387",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1640738227358412800",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@hanawa_hinata 诺基亚现在停产了"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_1640738208227917827",
+            "3_1640738213697314817",
+            "3_1640738218600550402",
+            "3_1640738222476083207"
+          ]
+        },
+        "author_id": "3018975387",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "description": "Firefox",
+              "id": "10052778495",
+              "name": "Firefox"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "description": "Mozilla",
+              "id": "10052778505",
+              "name": "Mozilla"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Firefox",
+              "id": "10052778495",
+              "name": "Firefox"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1196446727181500416",
+              "name": "Tech industry"
+            }
+          }
+        ],
+        "conversation_id": "1640738227358412800",
+        "created_at": "2023-03-28T15:30:51.000Z",
+        "display_text_range": [
+          0,
+          123
+        ],
+        "edit_controls": {
+          "editable_until": "2023-03-28T16:00:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "1640738227358412800"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/hXNhF9H9Zc",
+              "end": 147,
+              "expanded_url": "https://x.com/hanawa_hinata/status/1640738227358412800/photo/1",
+              "media_key": "3_1640738208227917827",
+              "start": 124,
+              "url": "https://t.co/hXNhF9H9Zc"
+            },
+            {
+              "display_url": "pic.x.com/hXNhF9H9Zc",
+              "end": 147,
+              "expanded_url": "https://x.com/hanawa_hinata/status/1640738227358412800/photo/2",
+              "media_key": "3_1640738213697314817",
+              "start": 124,
+              "url": "https://t.co/hXNhF9H9Zc"
+            },
+            {
+              "display_url": "pic.x.com/hXNhF9H9Zc",
+              "end": 147,
+              "expanded_url": "https://x.com/hanawa_hinata/status/1640738227358412800/photo/3",
+              "media_key": "3_1640738218600550402",
+              "start": 124,
+              "url": "https://t.co/hXNhF9H9Zc"
+            },
+            {
+              "display_url": "pic.x.com/hXNhF9H9Zc",
+              "end": 147,
+              "expanded_url": "https://x.com/hanawa_hinata/status/1640738227358412800/photo/4",
+              "media_key": "3_1640738222476083207",
+              "start": 124,
+              "url": "https://t.co/hXNhF9H9Zc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1640738227358412800",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_1640738208227917827"
+          },
+          {
+            "media_key": "3_1640738213697314817"
+          },
+          {
+            "media_key": "3_1640738218600550402"
+          },
+          {
+            "media_key": "3_1640738222476083207"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "最近整了一台诺基亚 6300 4G 版，系统是 KaiOS 2.5。KaiOS 的前身是 Mozilla Firefox OS ，基于 Gecko 引擎开发。买来以后基本就当 MP3 用，今天打算折腾一把，于是去 KaiOS 官网了解了一下流程。\n\n要连接电脑，首先得在手机启用开发模式，可是手机设置没有这个选项。后来搜了一下才知道是用“*#*#33284#*#*”直接打开。\n\n然后就是用 USB 连接电脑，文档清清楚楚写的用 ADB 工具连接，我再三确认，它官网的链接确实指向了谷歌……通过 ADB 连接以后，使用 adb shell 还可以进入命令行，文件结构就是 Linux 的命令结构（图2），top、ps -ef 命令都可以用（图3）。维基百科看了一眼，Firefox OS 也是 Linux 内核，所以没什么好大惊小怪的。只是用 ADB 来连接确实生草。\n\n因为 Firefox OS 是 Mozilla 已经抛弃的项目，因此要进行调试只能依赖旧版 Firefox 浏览器（KaiOS 2.5 的文档要求使用 Firefox 59.0 并且关闭自动更新，新版浏览器没有 WebIDE这个工具，旧版的对 manifest 文件不兼容），因此我对 PC 上装了两个火狐浏览器感到难过。\n\n然后运行了一下他们官方提供的应用示例。因为是 Web 内核，因此整个应用项目是 NodeJS 项目。令我震惊的是它的顶部标题栏和底部的提示按钮部分都是应用自己绘制的界面，而按键监听是通过 DOM 实现的（图4），我一直以为是系统自带的通过API实现的组件。这保证了开发者可以最大程度上自定义界面的自由。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 14251,
+          "like_count": 82,
+          "quote_count": 1,
+          "reply_count": 13,
+          "retweet_count": 5
+        },
+        "reply_settings": "everyone",
+        "text": "最近整了一台诺基亚 6300 4G 版，系统是 KaiOS 2.5。KaiOS 的前身是 Mozilla Firefox OS ，基于 Gecko 引擎开发。买来以后基本就当 MP3 用，今天打算折腾一把，于是去 KaiOS 官网了解了一下流程。 https://t.co/hXNhF9H9Zc"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-09-26T11:19:31.000Z",
+        "description": "Anime | Minecraft | GirlsBand | Game | NaturalScience | InfoTech | Journey | Aerospace | Plants vs. Zombies | Magical Girl Witch Trials | AmongUs",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "discord.gg/hVAh6DqcSt",
+                "end": 23,
+                "expanded_url": "https://discord.gg/hVAh6DqcSt",
+                "start": 0,
+                "url": "https://t.co/ZSXFRxfEp4"
+              }
+            ]
+          }
+        },
+        "id": "1839263401845075974",
+        "is_identity_verified": false,
+        "location": "Neoaurorium City",
+        "most_recent_tweet_id": "2131089858672365873",
+        "name": "𝓶𝓸𝓻𝓽𝓲𝓼ちゃんですわ",
+        "pinned_tweet_id": "2089409688328884515",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1839263401845075974/1738872464",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1971955303194546176/7EbSCYUF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2816,
+          "following_count": 4509,
+          "like_count": 102076,
+          "listed_count": 12,
+          "media_count": 889,
+          "tweet_count": 30121
+        },
+        "url": "https://t.co/ZSXFRxfEp4",
+        "username": "0Yowlry",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2015-02-04T23:58:21.000Z",
+        "description": "心弦之音，余韵寥寥。The founder of @nebula_soft",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 37,
+                "start": 25,
+                "username": "nebula_soft"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "hanawa.me",
+                "end": 23,
+                "expanded_url": "https://hanawa.me",
+                "start": 0,
+                "url": "https://t.co/wz4zjqKiRT"
+              }
+            ]
+          }
+        },
+        "id": "3018975387",
+        "is_identity_verified": false,
+        "location": "万达广场",
+        "most_recent_tweet_id": "2130842712115184104",
+        "name": "日向花和 Hanawa Hinata",
+        "pinned_tweet_id": "1967131247333044249",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/3018975387/1781081489",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004354883609415681/o7a20K81_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13500,
+          "following_count": 2080,
+          "like_count": 136268,
+          "listed_count": 47,
+          "media_count": 6903,
+          "tweet_count": 44496
+        },
+        "url": "https://t.co/wz4zjqKiRT",
+        "username": "hanawa_hinata",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

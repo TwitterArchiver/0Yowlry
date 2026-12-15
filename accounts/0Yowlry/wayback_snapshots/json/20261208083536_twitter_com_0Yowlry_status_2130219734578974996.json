@@ -1,0 +1,484 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1839263401845075974",
+    "conversation_id": "2130219734578974996",
+    "created_at": "2026-12-08T08:35:36.000Z",
+    "display_text_range": [
+      0,
+      139
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-08T09:35:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130219734578974996"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2092667492531605504",
+          "start": 3,
+          "username": "aginlab12"
+        },
+        {
+          "end": 37,
+          "id": "1452704189709176832",
+          "start": 22,
+          "username": "Ren_LinshiJidi"
+        },
+        {
+          "end": 49,
+          "id": "2126356904792506368",
+          "start": 38,
+          "username": "RenDeJieju"
+        },
+        {
+          "end": 89,
+          "id": "1980140172726673408",
+          "start": 77,
+          "username": "RenChan_VmV"
+        },
+        {
+          "end": 107,
+          "id": "2037575598730584064",
+          "start": 96,
+          "username": "RenChanT_T"
+        },
+        {
+          "end": 123,
+          "id": "2065814331250651136",
+          "start": 112,
+          "username": "RenChanXoX"
+        },
+        {
+          "end": 138,
+          "id": "2088463275289968640",
+          "start": 127,
+          "username": "RenChanOwO"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130219734578974996",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 20
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129721972552823142",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @aginlab12: 以下是代莲花酥@Ren_LinshiJidi @RenDeJieju发表的声明\n\n致各位推友：\n        在经历大号 @RenChan_VmV 、临时大号 @RenChanT_T 、三号 @RenChanXoX、四号 @RenChanOwO…"
+  },
+  "errors": [
+    {
+      "detail": "User has been suspended: [RenChan_VmV].",
+      "parameter": "entities.mentions.username",
+      "resource_id": "RenChan_VmV",
+      "resource_type": "user",
+      "title": "Forbidden",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "RenChan_VmV"
+    },
+    {
+      "detail": "User has been suspended: [RenChanT_T].",
+      "parameter": "entities.mentions.username",
+      "resource_id": "RenChanT_T",
+      "resource_type": "user",
+      "title": "Forbidden",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "RenChanT_T"
+    },
+    {
+      "detail": "User has been suspended: [RenChanXoX].",
+      "parameter": "entities.mentions.username",
+      "resource_id": "RenChanXoX",
+      "resource_type": "user",
+      "title": "Forbidden",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "RenChanXoX"
+    },
+    {
+      "detail": "User has been suspended: [RenChanOwO].",
+      "parameter": "entities.mentions.username",
+      "resource_id": "RenChanOwO",
+      "resource_type": "user",
+      "title": "Forbidden",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "RenChanOwO"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1839263401845075974",
+        "conversation_id": "2130219734578974996",
+        "created_at": "2026-12-08T08:35:36.000Z",
+        "display_text_range": [
+          0,
+          139
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T09:35:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130219734578974996"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2092667492531605504",
+              "start": 3,
+              "username": "aginlab12"
+            },
+            {
+              "end": 37,
+              "id": "1452704189709176832",
+              "start": 22,
+              "username": "Ren_LinshiJidi"
+            },
+            {
+              "end": 49,
+              "id": "2126356904792506368",
+              "start": 38,
+              "username": "RenDeJieju"
+            },
+            {
+              "end": 89,
+              "id": "1980140172726673408",
+              "start": 77,
+              "username": "RenChan_VmV"
+            },
+            {
+              "end": 107,
+              "id": "2037575598730584064",
+              "start": 96,
+              "username": "RenChanT_T"
+            },
+            {
+              "end": 123,
+              "id": "2065814331250651136",
+              "start": 112,
+              "username": "RenChanXoX"
+            },
+            {
+              "end": 138,
+              "id": "2088463275289968640",
+              "start": 127,
+              "username": "RenChanOwO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130219734578974996",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 20
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129721972552823142",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @aginlab12: 以下是代莲花酥@Ren_LinshiJidi @RenDeJieju发表的声明\n\n致各位推友：\n        在经历大号 @RenChan_VmV 、临时大号 @RenChanT_T 、三号 @RenChanXoX、四号 @RenChanOwO…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2092667492531605504",
+        "conversation_id": "2129721972552823142",
+        "created_at": "2026-12-06T23:37:41.000Z",
+        "display_text_range": [
+          0,
+          184
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T00:32:44.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129720727150686710",
+          "2129721972552823142"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 22,
+              "id": "1452704189709176832",
+              "start": 7,
+              "username": "Ren_LinshiJidi"
+            },
+            {
+              "end": 34,
+              "id": "2126356904792506368",
+              "start": 23,
+              "username": "RenDeJieju"
+            },
+            {
+              "end": 74,
+              "id": "1980140172726673408",
+              "start": 62,
+              "username": "RenChan_VmV"
+            },
+            {
+              "end": 92,
+              "id": "2037575598730584064",
+              "start": 81,
+              "username": "RenChanT_T"
+            },
+            {
+              "end": 108,
+              "id": "2065814331250651136",
+              "start": 97,
+              "username": "RenChanXoX"
+            },
+            {
+              "end": 123,
+              "id": "2088463275289968640",
+              "start": 112,
+              "username": "RenChanOwO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129721972552823142",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {
+            "mentions": [
+              {
+                "end": 22,
+                "id": "1452704189709176832",
+                "start": 7,
+                "username": "Ren_LinshiJidi"
+              },
+              {
+                "end": 34,
+                "id": "2126356904792506368",
+                "start": 23,
+                "username": "RenDeJieju"
+              },
+              {
+                "end": 74,
+                "id": "1980140172726673408",
+                "start": 62,
+                "username": "RenChan_VmV"
+              },
+              {
+                "end": 92,
+                "id": "2037575598730584064",
+                "start": 81,
+                "username": "RenChanT_T"
+              },
+              {
+                "end": 108,
+                "id": "2065814331250651136",
+                "start": 97,
+                "username": "RenChanXoX"
+              },
+              {
+                "end": 123,
+                "id": "2088463275289968640",
+                "start": 112,
+                "username": "RenChanOwO"
+              }
+            ]
+          },
+          "text": "以下是代莲花酥@Ren_LinshiJidi @RenDeJieju发表的声明\n\n致各位推友：\n        在经历大号 @RenChan_VmV 、临时大号 @RenChanT_T 、三号 @RenChanXoX、四号 @RenChanOwO 屡次遭某些人士恶意举报封禁后 加之本人精神状态不断恶化 以及出于对本人学业的考量\n        本人最终作出如下决定：\n        即日起 本人将淡出在X（原Twitter）平台上的一切活动 并至少持续到2027年1月26日前 直到本人恢复本人账号功能（或者另有安排）为止\n\n        本人自2025年10月起创建X账号开始 历经数次波折 玩推生涯可谓是跌宕起伏 .在这个软件里 我认识了许多有趣的伙伴 与他们交流、分享喜悦 带给了我现实社交无法替代的慰藉 在此我由衷地感谢每一位陪伴在我身边的推友……\n        事实上 我1800+fo的大号早在今年6月24日就遭恶意举报被永久封禁 这无疑是一大挫折 但我最终选择重新站起来 继续经营我的另外几个账号；可是在9月末时 我却又被卷进一场本不必要的纷争 并最终导致11月21日本人大号和三号、12月6日本人四号的永久封禁这一系列沉重的打击.由此 我也开始思考是否还有留在推特上的必要……\n        今年4月 我跟随我的家长前往精神卫生中心进行治疗 结果显示我患有中度抑郁 并且我还有较为严重的躁狂倾向……这半年时间内 过多沉迷网络无疑是更加加剧了我精神状态的恶化 甚至令我出现了自c*n和轻s***g的欲望.也许 暂时远离SNS是一个不错的选择……\n        各位应该记得我现在是初三休学中吧？不出所料 明年的6月我就要参加中考了.因此 我更需要以良好的状态来应对这场考验.在我不在的这段日子里 我希望我将全力以赴 争取早日返校 以及给自己三年的中学生活作一个交代\n        当然 暂时的离开不代表我就会退出中推圈 我仍然会視姦各位的近况 只是大大减少刷推的频率和时间啦QwQ.如果各位想要联系我的话 也可以添加我的联系方式哦(^_^)如果有人知道如何解封我的账号也请与我联系ww\n        \n        最后的最后 也奉劝有关人士不要妄想可以趁机对本人进行无底线的造谣与诽谤\n        有关人士长期对本人及本人的友人们进行侮辱、谩骂和恐吓 对本人及他人都造成了极其负面的影响 而本人及其他受害者也全部都有保存证据\n        倘若以上情景发生 本人及本人的友人们将坚决予以回击 希望各位好自为之\n                                                                                                                              钦此\n                                                                                                                     東/汪/車洋蓮花酥\n                                                                                                                     2026年12月7日 星期一"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 9,
+          "impression_count": 4410,
+          "like_count": 89,
+          "quote_count": 3,
+          "reply_count": 16,
+          "retweet_count": 20
+        },
+        "reply_settings": "everyone",
+        "text": "以下是代莲花酥@Ren_LinshiJidi @RenDeJieju发表的声明\n\n致各位推友：\n        在经历大号 @RenChan_VmV 、临时大号 @RenChanT_T 、三号 @RenChanXoX、四号 @RenChanOwO 屡次遭某些人士恶意举报封禁后 加之本人精神状态不断恶化 以及出于对本人学业的考量\n        本人最终作出如下决定："
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-09-26T11:19:31.000Z",
+        "description": "Anime | Minecraft | GirlsBand | Game | NaturalScience | InfoTech | Journey | Aerospace | Plants vs. Zombies | Magical Girl Witch Trials | AmongUs",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "discord.gg/hVAh6DqcSt",
+                "end": 23,
+                "expanded_url": "https://discord.gg/hVAh6DqcSt",
+                "start": 0,
+                "url": "https://t.co/ZSXFRxfEp4"
+              }
+            ]
+          }
+        },
+        "id": "1839263401845075974",
+        "is_identity_verified": false,
+        "location": "Neoaurorium City",
+        "most_recent_tweet_id": "2130219734578974996",
+        "name": "𝓶𝓸𝓻𝓽𝓲𝓼ちゃんですわ",
+        "pinned_tweet_id": "2089409688328884515",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1839263401845075974/1738872464",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1971955303194546176/7EbSCYUF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2799,
+          "following_count": 4502,
+          "like_count": 101777,
+          "listed_count": 12,
+          "media_count": 883,
+          "tweet_count": 30017
+        },
+        "url": "https://t.co/ZSXFRxfEp4",
+        "username": "0Yowlry",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-26T17:37:45.000Z",
+        "description": "May we meet again in the sunlight\n🩵🩷🤍💛💜🖤INFP\n里推@Lanbmiiww @rinolan12\nMtX/F•non-binary｜LGBTQ➕｜民国99年组装出厂｜she/her｜天残也不年龄党｜queer\n小证hrt：26.6.16",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 57,
+                "start": 47,
+                "username": "Lanbmiiww"
+              },
+              {
+                "end": 68,
+                "start": 58,
+                "username": "rinolan12"
+              }
+            ]
+          }
+        },
+        "id": "2092667492531605504",
+        "is_identity_verified": false,
+        "location": "康米天国",
+        "most_recent_tweet_id": "2130140745176883340",
+        "name": "兰维妮娅🏳️‍⚧️☭🏳️‍🌈",
+        "pinned_tweet_id": "2106861676662493388",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2092667492531605504/1793355253",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111365457693552640/gUmIOrxC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1927,
+          "following_count": 1739,
+          "like_count": 35254,
+          "listed_count": 12,
+          "media_count": 54,
+          "tweet_count": 4957
+        },
+        "url": "",
+        "username": "aginlab12",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-10-25T18:30:53.000Z",
+        "description": "憧憬成为可爱的男孩子(≧◡≦)如你所见这里是15岁男初碎碎念的地方呀～|\n那啥其实我昵称第一个字才是我真正的昵称|\n嗯对就是这个人很命苦所以请follow他 以及马斯克清汤大老爷能不能还给我1600fo大号|\nIch Liebe Deutschland🇩🇪🇪🇺❤️|\n@RenDeJieju 是六号机 请fo😘",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 145,
+                "start": 134,
+                "username": "RenDeJieju"
+              }
+            ]
+          }
+        },
+        "id": "1452704189709176832",
+        "is_identity_verified": false,
+        "location": "四川省南充市精神衛生中心",
+        "most_recent_tweet_id": "2130219737288487255",
+        "name": "（蓮）苏晓怜🏳️‍🌈🇺🇳🌹五代目/平权友爱TV",
+        "pinned_tweet_id": "2129774563135537289",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1452704189709176832/1795942378",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2129693825732136960/CBF86mIM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 202,
+          "following_count": 338,
+          "like_count": 4169,
+          "listed_count": 0,
+          "media_count": 4,
+          "tweet_count": 333
+        },
+        "url": "",
+        "username": "Ren_LinshiJidi",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-27T16:50:09.000Z",
+        "description": "是我",
+        "id": "2126356904792506368",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2130154544441311310",
+        "name": "漣小朋",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2130153581785530369/cOvJRa86_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 70,
+          "following_count": 20,
+          "like_count": 32,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 10
+        },
+        "url": "",
+        "username": "RenDeJieju",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

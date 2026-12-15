@@ -1,0 +1,354 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1839263401845075974",
+    "conversation_id": "2127036165442216428",
+    "created_at": "2026-11-30T22:20:42.000Z",
+    "display_text_range": [
+      17,
+      24
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T23:20:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127528272133320888"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1586332050528915457",
+          "start": 0,
+          "username": "lilaoshizuikeai"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127528272133320888",
+    "in_reply_to_user_id": "1586332050528915457",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 1,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127036165442216428",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@lilaoshizuikeai 我一个也不认识"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 141120,
+        "height": 720,
+        "media_key": "13_2127032657477300224",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2127032657477300224/img/dCyzL5gH_l6njdkZ.jpg",
+        "public_metrics": {
+          "view_count": 345296
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2127032657477300224/vid/avc1/480x270/Jf-2ewC4x_JjtQpG.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2127032657477300224/vid/avc1/640x360/oYrF-yuz4Vhiu-7S.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2127032657477300224/vid/avc1/1280x720/G-Eom51Nr6p4Kuxi.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2127032657477300224/pl/otKFYaOfS19Kt1u4.m3u8?v=cfc"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1839263401845075974",
+        "conversation_id": "2127036165442216428",
+        "created_at": "2026-11-30T22:20:42.000Z",
+        "display_text_range": [
+          17,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T23:20:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127528272133320888"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1586332050528915457",
+              "start": 0,
+              "username": "lilaoshizuikeai"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127528272133320888",
+        "in_reply_to_user_id": "1586332050528915457",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127036165442216428",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@lilaoshizuikeai 我一个也不认识"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2127032657477300224"
+          ]
+        },
+        "author_id": "1586332050528915457",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "Xi Jinping",
+              "id": "852769182315761664",
+              "name": "Xi Jinping"
+            }
+          },
+          {
+            "domain": {
+              "description": "Politicians in the world, like Joe Biden",
+              "id": "35",
+              "name": "Politician"
+            },
+            "entity": {
+              "description": "Xi Jinping",
+              "id": "852769182315761664",
+              "name": "Xi Jinping"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Xi Jinping",
+              "id": "852769182315761664",
+              "name": "Xi Jinping"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politician",
+              "id": "1070032753834438656",
+              "name": "Political figures"
+            }
+          }
+        ],
+        "conversation_id": "2127036165442216428",
+        "created_at": "2026-11-29T13:45:14.000Z",
+        "display_text_range": [
+          0,
+          125
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T14:45:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127036165442216428"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "全过程民主.com",
+              "end": 115,
+              "expanded_url": "https://xn--tiq30f9x7a5ym3tz.com",
+              "start": 92,
+              "unwound_url": "https://xn--tiq30f9x7a5ym3tz.com",
+              "url": "https://t.co/yVj8wdWVV0"
+            },
+            {
+              "display_url": "pic.x.com/RO9SV1XCVu",
+              "end": 149,
+              "expanded_url": "https://x.com/lilaoshizuikeai/status/2127036165442216428/video/1",
+              "media_key": "13_2127032657477300224",
+              "start": 126,
+              "url": "https://t.co/RO9SV1XCVu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127036165442216428",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2127032657477300224"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "urls": [
+              {
+                "display_url": "全过程民主.com",
+                "end": 115,
+                "expanded_url": "https://xn--tiq30f9x7a5ym3tz.com",
+                "start": 92,
+                "url": "https://t.co/OMvHNjqGQo"
+              }
+            ]
+          },
+          "text": "最近中国各地都在进行人大代表选举，但是从网友的投稿中我们看到，人们被强制要求给指定的候选人投票，却根本不知道这个人是谁。\n所以我们找来了全国几万个人大代表的公开资料和政见，做了一个  https://t.co/OMvHNjqGQo  ，来助力习近平。\n大家可以进入自己的城市，找到自己的代表，以及他们都代表你们做过什么。\n你不仅可以选择ta是否可以代表你，还可以选择罢免他。\n100天后，我们会在这里和两会同步开票，选举国家主席。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1867,
+          "impression_count": 692084,
+          "like_count": 3941,
+          "quote_count": 67,
+          "reply_count": 162,
+          "retweet_count": 409
+        },
+        "reply_settings": "everyone",
+        "text": "最近中国各地都在进行人大代表选举，但是从网友的投稿中我们看到，人们被强制要求给指定的候选人投票，却根本不知道这个人是谁。\n所以我们找来了全国几万个人大代表的公开资料和政见，做了一个  https://t.co/yVj8wdWVV0  ，来助力习近平。 https://t.co/RO9SV1XCVu"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-09-26T11:19:31.000Z",
+        "description": "Anime | Minecraft | GirlsBand | Game | NaturalScience | InfoTech | Journey | Aerospace | Plants vs. Zombies | Magical Girl Witch Trials | AmongUs",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "discord.gg/hVAh6DqcSt",
+                "end": 23,
+                "expanded_url": "https://discord.gg/hVAh6DqcSt",
+                "start": 0,
+                "url": "https://t.co/ZSXFRxfEp4"
+              }
+            ]
+          }
+        },
+        "id": "1839263401845075974",
+        "is_identity_verified": false,
+        "location": "Neoaurorium City",
+        "most_recent_tweet_id": "2127528272133320888",
+        "name": "𝓶𝓸𝓻𝓽𝓲𝓼ちゃんですわ",
+        "pinned_tweet_id": "2089409688328884515",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1839263401845075974/1738872464",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1971955303194546176/7EbSCYUF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2788,
+          "following_count": 4470,
+          "like_count": 100819,
+          "listed_count": 12,
+          "media_count": 879,
+          "tweet_count": 29730
+        },
+        "url": "https://t.co/ZSXFRxfEp4",
+        "username": "0Yowlry",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-10-29T12:20:25.000Z",
+        "description": "与你进退也共鸣",
+        "id": "1586332050528915457",
+        "is_identity_verified": false,
+        "location": "猴管",
+        "most_recent_tweet_id": "2127433856894849317",
+        "name": "Lee1ng",
+        "pinned_tweet_id": "1657814793439289346",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1586332050528915457/1699195104",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004333954157989888/FRDtrJk8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 258831,
+          "following_count": 805,
+          "like_count": 6621,
+          "listed_count": 1390,
+          "media_count": 1473,
+          "tweet_count": 7777
+        },
+        "url": "",
+        "username": "lilaoshizuikeai",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

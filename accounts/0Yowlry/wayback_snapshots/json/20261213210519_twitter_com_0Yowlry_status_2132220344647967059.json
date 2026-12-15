@@ -1,0 +1,386 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1839263401845075974",
+    "conversation_id": "2130749606204203514",
+    "created_at": "2026-12-13T21:05:19.000Z",
+    "display_text_range": [
+      10,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-13T22:05:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132220344647967059"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "19834403",
+          "start": 0,
+          "username": "NYCMayor"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132220344647967059",
+    "in_reply_to_user_id": "19834403",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130749606204203514",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@NYCMayor 🥹🥹🥹🙏🙏🙏"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1839263401845075974",
+        "conversation_id": "2130749606204203514",
+        "created_at": "2026-12-13T21:05:19.000Z",
+        "display_text_range": [
+          10,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T22:05:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132220344647967059"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "19834403",
+              "start": 0,
+              "username": "NYCMayor"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132220344647967059",
+        "in_reply_to_user_id": "19834403",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130749606204203514",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@NYCMayor 🥹🥹🥹🙏🙏🙏"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "19834403",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "Mayor of New York City Bill de Blasio",
+              "id": "881893945545957377",
+              "name": "Bill de Blasio"
+            }
+          },
+          {
+            "domain": {
+              "description": "Politicians in the world, like Joe Biden",
+              "id": "35",
+              "name": "Politician"
+            },
+            "entity": {
+              "description": "Mayor of New York City Bill de Blasio",
+              "id": "881893945545957377",
+              "name": "Bill de Blasio"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Mayor of New York City Bill de Blasio",
+              "id": "881893945545957377",
+              "name": "Bill de Blasio"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politician",
+              "id": "1070032753834438656",
+              "name": "Political figures"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1243191799197233153",
+              "name": "New York City"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1265136644987871232",
+              "name": "New York State"
+            }
+          },
+          {
+            "domain": {
+              "description": "For local-level news entities",
+              "id": "171",
+              "name": "Local News"
+            },
+            "entity": {
+              "id": "1243191799197233153",
+              "name": "New York City"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "description": "Family and Life Stages",
+              "id": "864925500627484672",
+              "name": "Family and life stages"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Veterans",
+              "id": "847546079042093056",
+              "name": "Veterans"
+            }
+          },
+          {
+            "domain": {
+              "description": "A section of a government, like The Supreme Court",
+              "id": "88",
+              "name": "Political Body"
+            },
+            "entity": {
+              "description": "New York City Police Department",
+              "id": "854851734442721280",
+              "name": "New York City Police Department"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "New York City Police Department",
+              "id": "854851734442721280",
+              "name": "New York City Police Department"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Law Enforcement",
+              "id": "1095368797517533184",
+              "name": "Law Enforcement"
+            }
+          }
+        ],
+        "conversation_id": "2130749606204203514",
+        "created_at": "2026-12-09T19:41:08.000Z",
+        "display_text_range": [
+          0,
+          279
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T20:41:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130749606204203514"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2130749606204203514",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {},
+          "text": "The attack on Angel Loiang inside her Lower East Side salon was reprehensible and has no place in our city.\n\nI'm grateful to Keith Fang — a Marine Corps veteran who stepped in, the NYPD who responded, and to Selena Palmer—a friend and customer who stood by Angel. That is the New York I know: when a neighbor is in danger, we show up.\n\nThe NYPD has investigated and confirmed this as a hate crime.\n\nAsian American and Chinese American New Yorkers deserve to know they are safe, that they belong, and that they are cherished. Our administration is committed to doing everything in our power to deliver exactly that."
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1067,
+          "impression_count": 2058297,
+          "like_count": 17855,
+          "quote_count": 235,
+          "reply_count": 2260,
+          "retweet_count": 1255
+        },
+        "reply_settings": "everyone",
+        "text": "The attack on Angel Loiang inside her Lower East Side salon was reprehensible and has no place in our city.\n\nI'm grateful to Keith Fang — a Marine Corps veteran who stepped in, the NYPD who responded, and to Selena Palmer—a friend and customer who stood by Angel. That is the New"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-09-26T11:19:31.000Z",
+        "description": "Anime | Minecraft | GirlsBand | Game | NaturalScience | InfoTech | Journey | Aerospace | Plants vs. Zombies | Magical Girl Witch Trials | AmongUs",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "discord.gg/hVAh6DqcSt",
+                "end": 23,
+                "expanded_url": "https://discord.gg/hVAh6DqcSt",
+                "start": 0,
+                "url": "https://t.co/ZSXFRxfEp4"
+              }
+            ]
+          }
+        },
+        "id": "1839263401845075974",
+        "is_identity_verified": false,
+        "location": "Neoaurorium City",
+        "most_recent_tweet_id": "2132220344647967059",
+        "name": "𝓶𝓸𝓻𝓽𝓲𝓼ちゃんですわ",
+        "pinned_tweet_id": "2089409688328884515",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1839263401845075974/1738872464",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1971955303194546176/7EbSCYUF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2819,
+          "following_count": 4520,
+          "like_count": 102469,
+          "listed_count": 12,
+          "media_count": 892,
+          "tweet_count": 30244
+        },
+        "url": "https://t.co/ZSXFRxfEp4",
+        "username": "0Yowlry",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2009-01-31T22:10:26.000Z",
+        "description": "Fighting every day to deliver a city that working New Yorkers can actually afford. Mayor of New York City.",
+        "id": "19834403",
+        "is_identity_verified": false,
+        "location": "New York, NY",
+        "most_recent_tweet_id": "2132220144227061837",
+        "name": "Mayor Zohran Kwame Mamdani",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/19834403/1767245884",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2006600789297422336/YMdJHVNE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2894881,
+          "following_count": 108,
+          "like_count": 1390,
+          "listed_count": 6825,
+          "media_count": 11996,
+          "tweet_count": 41501
+        },
+        "url": "",
+        "username": "NYCMayor",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,529 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1839263401845075974",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1196446161223028736",
+          "name": "Social media"
+        }
+      },
+      {
+        "domain": {
+          "description": "for individual and types of technology, e.g., food technology, 3D printing",
+          "id": "165",
+          "name": "Technology"
+        },
+        "entity": {
+          "id": "1196446161223028736",
+          "name": "Social media"
+        }
+      }
+    ],
+    "conversation_id": "2127380875881128183",
+    "created_at": "2026-12-03T00:02:02.000Z",
+    "display_text_range": [
+      36,
+      59
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-03T01:02:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128278550260428931"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "95110055",
+          "start": 0,
+          "username": "knife77"
+        },
+        {
+          "end": 21,
+          "id": "381879488",
+          "start": 9,
+          "username": "zhangkun086"
+        },
+        {
+          "end": 35,
+          "id": "17306975",
+          "start": 22,
+          "username": "livedoornews"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "x.com/livedoornews/s…",
+          "end": 59,
+          "expanded_url": "https://x.com/livedoornews/status/1938397981021221030",
+          "start": 36,
+          "url": "https://t.co/U8jzrRo01t"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128278550260428931",
+    "in_reply_to_user_id": "95110055",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "1938397981021221030",
+        "type": "quoted"
+      },
+      {
+        "id": "2127573778691772669",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@knife77 @zhangkun086 @livedoornews https://t.co/U8jzrRo01t"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 349,
+        "media_key": "3_1938397870086070272",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/GuaSl7_aoAAgwYV.png",
+        "width": 620
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1839263401845075974",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1196446161223028736",
+              "name": "Social media"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "id": "1196446161223028736",
+              "name": "Social media"
+            }
+          }
+        ],
+        "conversation_id": "2127380875881128183",
+        "created_at": "2026-12-03T00:02:02.000Z",
+        "display_text_range": [
+          36,
+          59
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T01:02:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128278550260428931"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "95110055",
+              "start": 0,
+              "username": "knife77"
+            },
+            {
+              "end": 21,
+              "id": "381879488",
+              "start": 9,
+              "username": "zhangkun086"
+            },
+            {
+              "end": 35,
+              "id": "17306975",
+              "start": 22,
+              "username": "livedoornews"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "x.com/livedoornews/s…",
+              "end": 59,
+              "expanded_url": "https://x.com/livedoornews/status/1938397981021221030",
+              "start": 36,
+              "url": "https://t.co/U8jzrRo01t"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128278550260428931",
+        "in_reply_to_user_id": "95110055",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1938397981021221030",
+            "type": "quoted"
+          },
+          {
+            "id": "2127573778691772669",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@knife77 @zhangkun086 @livedoornews https://t.co/U8jzrRo01t"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "95110055",
+        "conversation_id": "2127380875881128183",
+        "created_at": "2026-12-01T01:21:31.000Z",
+        "display_text_range": [
+          27,
+          103
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T02:21:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127573778691772669"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "381879488",
+              "start": 0,
+              "username": "zhangkun086"
+            },
+            {
+              "end": 26,
+              "id": "17306975",
+              "start": 13,
+              "username": "livedoornews"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127573778691772669",
+        "in_reply_to_user_id": "381879488",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 7734,
+          "like_count": 29,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127428575871832458",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@zhangkun086 @livedoornews 残念ながら日本では多分死刑にはならないんですよ。中国で裁いてもらいたいくらいだ(-_-;)中国だったら死刑判決の可能性もあって執行も直ぐされますからね。"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_1938397870086070272"
+          ]
+        },
+        "author_id": "17306975",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "id": "1196446161223028736",
+              "name": "Social media"
+            }
+          }
+        ],
+        "conversation_id": "1938397981021221030",
+        "created_at": "2025-06-27T00:44:27.000Z",
+        "display_text_range": [
+          0,
+          148
+        ],
+        "edit_controls": {
+          "editable_until": "2025-06-27T01:44:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "1938397981021221030"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "2017年、神奈川県座間市のアパートで切断された9人の遺体が見つかった事件。法務省は27日、死刑囚の死刑を執行した。死刑囚は強盗・強制性交殺人などの罪で死刑が確定していた",
+              "display_url": "news.livedoor.com/article/detail…",
+              "end": 50,
+              "expanded_url": "https://news.livedoor.com/article/detail/29047933/",
+              "images": [
+                {
+                  "height": 600,
+                  "url": "https://pbs.twimg.com/news_img/2126739307352465408/QOta95uk?format=png&name=orig",
+                  "width": 600
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2126739307352465408/QOta95uk?format=png&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 27,
+              "status": 200,
+              "title": "神奈川・座間市のアパートでの男女9人殺害事件、法務省が死刑囚に死刑執行",
+              "unwound_url": "https://news.livedoor.com/article/detail/29047933/",
+              "url": "https://t.co/8176WYzvh6"
+            },
+            {
+              "display_url": "pic.x.com/Xhv2PC7Zhu",
+              "end": 172,
+              "expanded_url": "https://x.com/livedoornews/status/1938397981021221030/photo/1",
+              "media_key": "3_1938397870086070272",
+              "start": 149,
+              "url": "https://t.co/Xhv2PC7Zhu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1938397981021221030",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_1938397870086070272"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 786,
+          "impression_count": 4632776,
+          "like_count": 10043,
+          "quote_count": 1010,
+          "reply_count": 419,
+          "retweet_count": 1984
+        },
+        "reply_settings": "everyone",
+        "text": "【速報】座間・男女9人殺害、白石隆浩死刑囚に死刑執行\nhttps://t.co/8176WYzvh6\n\n2017年、座間市の自宅アパートでSNSなどで知り合った15歳から26歳の男女9人を殺害して現金を奪うなどしたとして、強盗・強制性交殺人、死体損壊などの罪に問われ、死刑判決を言い渡されていた。 https://t.co/Xhv2PC7Zhu"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-09-26T11:19:31.000Z",
+        "description": "Anime | Minecraft | GirlsBand | Game | NaturalScience | InfoTech | Journey | Aerospace | Plants vs. Zombies | Magical Girl Witch Trials | AmongUs",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "discord.gg/hVAh6DqcSt",
+                "end": 23,
+                "expanded_url": "https://discord.gg/hVAh6DqcSt",
+                "start": 0,
+                "url": "https://t.co/ZSXFRxfEp4"
+              }
+            ]
+          }
+        },
+        "id": "1839263401845075974",
+        "is_identity_verified": false,
+        "location": "Neoaurorium City",
+        "most_recent_tweet_id": "2128278550260428931",
+        "name": "𝓶𝓸𝓻𝓽𝓲𝓼ちゃんですわ",
+        "pinned_tweet_id": "2089409688328884515",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1839263401845075974/1738872464",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1971955303194546176/7EbSCYUF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2803,
+          "following_count": 4491,
+          "like_count": 101218,
+          "listed_count": 12,
+          "media_count": 881,
+          "tweet_count": 29860
+        },
+        "url": "https://t.co/ZSXFRxfEp4",
+        "username": "0Yowlry",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2009-12-07T01:30:43.000Z",
+        "description": "富山から東京に単身赴任中\nwhen things get tough the tough gets going\n三叉路があればクネクネの路を行く\n今日が一番若い",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "facebook.com/groups/9477500…",
+                "end": 23,
+                "expanded_url": "https://www.facebook.com/groups/947750067126665",
+                "start": 0,
+                "url": "https://t.co/N9RkqRnOVG"
+              }
+            ]
+          }
+        },
+        "id": "95110055",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128020691404587104",
+        "name": "「還暦+++++の若者ライダー」（東京単身赴任中の富山県民ライダーです）",
+        "pinned_tweet_id": "2050456756313268406",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/95110055/1732685741",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1861645890244747266/nrTWQVGz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1600,
+          "following_count": 2368,
+          "like_count": 9752,
+          "listed_count": 6,
+          "media_count": 1564,
+          "tweet_count": 8684
+        },
+        "url": "https://t.co/N9RkqRnOVG",
+        "username": "knife77",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2011-09-29T03:05:39.000Z",
+        "description": "",
+        "id": "381879488",
+        "is_identity_verified": false,
+        "location": "东京",
+        "most_recent_tweet_id": "2127618694050443468",
+        "name": "cyclical",
+        "pinned_tweet_id": "1588695114909896705",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/381879488/1793970576",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118692072018579456/JqEwA0JA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 38,
+          "following_count": 544,
+          "like_count": 824,
+          "listed_count": 0,
+          "media_count": 171,
+          "tweet_count": 341
+        },
+        "url": "",
+        "username": "zhangkun086",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2008-11-11T09:56:31.000Z",
+        "description": "国内・海外のニュースや芸能情報、ネットで話題の小ネタまで、幅広いジャンルのニュースをいち早くお伝えします。また、Amazonや楽天などのおトクなお買い物情報も発信中です。 ■公式アプリhttps://t.co/mboL5a5cKL",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "onl.la/JHuxZ3v",
+                "end": 115,
+                "expanded_url": "http://onl.la/JHuxZ3v",
+                "start": 92,
+                "url": "https://t.co/mboL5a5cKL"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "news.livedoor.com",
+                "end": 23,
+                "expanded_url": "http://news.livedoor.com/",
+                "start": 0,
+                "url": "https://t.co/wgqBLjY4vo"
+              }
+            ]
+          }
+        },
+        "id": "17306975",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128276459601154485",
+        "name": "ライブドアニュース",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/17306975/1693883446",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1698896423025270784/GhIkQiXi_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2212045,
+          "following_count": 108,
+          "like_count": 2275,
+          "listed_count": 14038,
+          "media_count": 300369,
+          "tweet_count": 483953
+        },
+        "url": "https://t.co/wgqBLjY4vo",
+        "username": "livedoornews",
+        "verified": true,
+        "verified_type": "business"
+      }
+    ]
+  }
+}
